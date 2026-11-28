@@ -1,0 +1,2128 @@
+#ifndef GUARD_CONSTANTS_SPECIES_H
+#define GUARD_CONSTANTS_SPECIES_H
+
+#define SPECIES_NONE                                    0
+#define SPECIES_BULBASAUR                               1
+#define SPECIES_IVYSAUR                                 2
+#define SPECIES_VENUSAUR                                3
+#define SPECIES_CHARMANDER                              4
+#define SPECIES_CHARMELEON                              5
+#define SPECIES_CHARIZARD                               6
+#define SPECIES_SQUIRTLE                                7
+#define SPECIES_WARTORTLE                               8
+#define SPECIES_BLASTOISE                               9
+#define SPECIES_CATERPIE                                10
+#define SPECIES_METAPOD                                 11
+#define SPECIES_BUTTERFREE                              12
+#define SPECIES_WEEDLE                                  13
+#define SPECIES_KAKUNA                                  14
+#define SPECIES_BEEDRILL                                15
+#define SPECIES_PIDGEY                                  16
+#define SPECIES_PIDGEOTTO                               17
+#define SPECIES_PIDGEOT                                 18
+#define SPECIES_RATTATA                                 19
+#define SPECIES_RATICATE                                20
+#define SPECIES_SPEAROW                                 21
+#define SPECIES_FEAROW                                  22
+#define SPECIES_EKANS                                   23
+#define SPECIES_ARBOK                                   24
+#define SPECIES_PIKACHU                                 25
+#define SPECIES_RAICHU                                  26
+#define SPECIES_SANDSHREW                               27
+#define SPECIES_SANDSLASH                               28
+#define SPECIES_NIDORAN_F                               29
+#define SPECIES_NIDORINA                                30
+#define SPECIES_NIDOQUEEN                               31
+#define SPECIES_NIDORAN_M                               32
+#define SPECIES_NIDORINO                                33
+#define SPECIES_NIDOKING                                34
+#define SPECIES_CLEFAIRY                                35
+#define SPECIES_CLEFABLE                                36
+#define SPECIES_VULPIX                                  37
+#define SPECIES_NINETALES                               38
+#define SPECIES_JIGGLYPUFF                              39
+#define SPECIES_WIGGLYTUFF                              40
+#define SPECIES_ZUBAT                                   41
+#define SPECIES_GOLBAT                                  42
+#define SPECIES_ODDISH                                  43
+#define SPECIES_GLOOM                                   44
+#define SPECIES_VILEPLUME                               45
+#define SPECIES_PARAS                                   46
+#define SPECIES_PARASECT                                47
+#define SPECIES_VENONAT                                 48
+#define SPECIES_VENOMOTH                                49
+#define SPECIES_DIGLETT                                 50
+#define SPECIES_DUGTRIO                                 51
+#define SPECIES_MEOWTH                                  52
+#define SPECIES_PERSIAN                                 53
+#define SPECIES_PSYDUCK                                 54
+#define SPECIES_GOLDUCK                                 55
+#define SPECIES_MANKEY                                  56
+#define SPECIES_PRIMEAPE                                57
+#define SPECIES_GROWLITHE                               58
+#define SPECIES_ARCANINE                                59
+#define SPECIES_POLIWAG                                 60
+#define SPECIES_POLIWHIRL                               61
+#define SPECIES_POLIWRATH                               62
+#define SPECIES_ABRA                                    63
+#define SPECIES_KADABRA                                 64
+#define SPECIES_ALAKAZAM                                65
+#define SPECIES_MACHOP                                  66
+#define SPECIES_MACHOKE                                 67
+#define SPECIES_MACHAMP                                 68
+#define SPECIES_BELLSPROUT                              69
+#define SPECIES_WEEPINBELL                              70
+#define SPECIES_VICTREEBEL                              71
+#define SPECIES_TENTACOOL                               72
+#define SPECIES_TENTACRUEL                              73
+#define SPECIES_GEODUDE                                 74
+#define SPECIES_GRAVELER                                75
+#define SPECIES_GOLEM                                   76
+#define SPECIES_PONYTA                                  77
+#define SPECIES_RAPIDASH                                78
+#define SPECIES_SLOWPOKE                                79
+#define SPECIES_SLOWBRO                                 80
+#define SPECIES_MAGNEMITE                               81
+#define SPECIES_MAGNETON                                82
+#define SPECIES_FARFETCHD                               83
+#define SPECIES_DODUO                                   84
+#define SPECIES_DODRIO                                  85
+#define SPECIES_SEEL                                    86
+#define SPECIES_DEWGONG                                 87
+#define SPECIES_GRIMER                                  88
+#define SPECIES_MUK                                     89
+#define SPECIES_SHELLDER                                90
+#define SPECIES_CLOYSTER                                91
+#define SPECIES_GASTLY                                  92
+#define SPECIES_HAUNTER                                 93
+#define SPECIES_GENGAR                                  94
+#define SPECIES_ONIX                                    95
+#define SPECIES_DROWZEE                                 96
+#define SPECIES_HYPNO                                   97
+#define SPECIES_KRABBY                                  98
+#define SPECIES_KINGLER                                 99
+#define SPECIES_VOLTORB                                 100
+#define SPECIES_ELECTRODE                               101
+#define SPECIES_EXEGGCUTE                               102
+#define SPECIES_EXEGGUTOR                               103
+#define SPECIES_CUBONE                                  104
+#define SPECIES_MAROWAK                                 105
+#define SPECIES_HITMONLEE                               106
+#define SPECIES_HITMONCHAN                              107
+#define SPECIES_LICKITUNG                               108
+#define SPECIES_KOFFING                                 109
+#define SPECIES_WEEZING                                 110
+#define SPECIES_RHYHORN                                 111
+#define SPECIES_RHYDON                                  112
+#define SPECIES_CHANSEY                                 113
+#define SPECIES_TANGELA                                 114
+#define SPECIES_KANGASKHAN                              115
+#define SPECIES_HORSEA                                  116
+#define SPECIES_SEADRA                                  117
+#define SPECIES_GOLDEEN                                 118
+#define SPECIES_SEAKING                                 119
+#define SPECIES_STARYU                                  120
+#define SPECIES_STARMIE                                 121
+#define SPECIES_MR_MIME                                 122
+#define SPECIES_SCYTHER                                 123
+#define SPECIES_JYNX                                    124
+#define SPECIES_ELECTABUZZ                              125
+#define SPECIES_MAGMAR                                  126
+#define SPECIES_PINSIR                                  127
+#define SPECIES_TAUROS                                  128
+#define SPECIES_MAGIKARP                                129
+#define SPECIES_GYARADOS                                130
+#define SPECIES_LAPRAS                                  131
+#define SPECIES_DITTO                                   132
+#define SPECIES_EEVEE                                   133
+#define SPECIES_VAPOREON                                134
+#define SPECIES_JOLTEON                                 135
+#define SPECIES_FLAREON                                 136
+#define SPECIES_PORYGON                                 137
+#define SPECIES_OMANYTE                                 138
+#define SPECIES_OMASTAR                                 139
+#define SPECIES_KABUTO                                  140
+#define SPECIES_KABUTOPS                                141
+#define SPECIES_AERODACTYL                              142
+#define SPECIES_SNORLAX                                 143
+#define SPECIES_ARTICUNO                                144
+#define SPECIES_ZAPDOS                                  145
+#define SPECIES_MOLTRES                                 146
+#define SPECIES_DRATINI                                 147
+#define SPECIES_DRAGONAIR                               148
+#define SPECIES_DRAGONITE                               149
+#define SPECIES_MEWTWO                                  150
+#define SPECIES_MEW                                     151
+#define SPECIES_CHIKORITA                               152
+#define SPECIES_BAYLEEF                                 153
+#define SPECIES_MEGANIUM                                154
+#define SPECIES_CYNDAQUIL                               155
+#define SPECIES_QUILAVA                                 156
+#define SPECIES_TYPHLOSION                              157
+#define SPECIES_TOTODILE                                158
+#define SPECIES_CROCONAW                                159
+#define SPECIES_FERALIGATR                              160
+#define SPECIES_SENTRET                                 161
+#define SPECIES_FURRET                                  162
+#define SPECIES_HOOTHOOT                                163
+#define SPECIES_NOCTOWL                                 164
+#define SPECIES_LEDYBA                                  165
+#define SPECIES_LEDIAN                                  166
+#define SPECIES_SPINARAK                                167
+#define SPECIES_ARIADOS                                 168
+#define SPECIES_CROBAT                                  169
+#define SPECIES_CHINCHOU                                170
+#define SPECIES_LANTURN                                 171
+#define SPECIES_PICHU                                   172
+#define SPECIES_CLEFFA                                  173
+#define SPECIES_IGGLYBUFF                               174
+#define SPECIES_TOGEPI                                  175
+#define SPECIES_TOGETIC                                 176
+#define SPECIES_NATU                                    177
+#define SPECIES_XATU                                    178
+#define SPECIES_MAREEP                                  179
+#define SPECIES_FLAAFFY                                 180
+#define SPECIES_AMPHAROS                                181
+#define SPECIES_BELLOSSOM                               182
+#define SPECIES_MARILL                                  183
+#define SPECIES_AZUMARILL                               184
+#define SPECIES_SUDOWOODO                               185
+#define SPECIES_POLITOED                                186
+#define SPECIES_HOPPIP                                  187
+#define SPECIES_SKIPLOOM                                188
+#define SPECIES_JUMPLUFF                                189
+#define SPECIES_AIPOM                                   190
+#define SPECIES_SUNKERN                                 191
+#define SPECIES_SUNFLORA                                192
+#define SPECIES_YANMA                                   193
+#define SPECIES_WOOPER                                  194
+#define SPECIES_QUAGSIRE                                195
+#define SPECIES_ESPEON                                  196
+#define SPECIES_UMBREON                                 197
+#define SPECIES_MURKROW                                 198
+#define SPECIES_SLOWKING                                199
+#define SPECIES_MISDREAVUS                              200
+#define SPECIES_UNOWN                                   201
+#define SPECIES_WOBBUFFET                               202
+#define SPECIES_GIRAFARIG                               203
+#define SPECIES_PINECO                                  204
+#define SPECIES_FORRETRESS                              205
+#define SPECIES_DUNSPARCE                               206
+#define SPECIES_GLIGAR                                  207
+#define SPECIES_STEELIX                                 208
+#define SPECIES_SNUBBULL                                209
+#define SPECIES_GRANBULL                                210
+#define SPECIES_QWILFISH                                211
+#define SPECIES_SCIZOR                                  212
+#define SPECIES_SHUCKLE                                 213
+#define SPECIES_HERACROSS                               214
+#define SPECIES_SNEASEL                                 215
+#define SPECIES_TEDDIURSA                               216
+#define SPECIES_URSARING                                217
+#define SPECIES_SLUGMA                                  218
+#define SPECIES_MAGCARGO                                219
+#define SPECIES_SWINUB                                  220
+#define SPECIES_PILOSWINE                               221
+#define SPECIES_CORSOLA                                 222
+#define SPECIES_REMORAID                                223
+#define SPECIES_OCTILLERY                               224
+#define SPECIES_DELIBIRD                                225
+#define SPECIES_MANTINE                                 226
+#define SPECIES_SKARMORY                                227
+#define SPECIES_HOUNDOUR                                228
+#define SPECIES_HOUNDOOM                                229
+#define SPECIES_KINGDRA                                 230
+#define SPECIES_PHANPY                                  231
+#define SPECIES_DONPHAN                                 232
+#define SPECIES_PORYGON2                                233
+#define SPECIES_STANTLER                                234
+#define SPECIES_SMEARGLE                                235
+#define SPECIES_TYROGUE                                 236
+#define SPECIES_HITMONTOP                               237
+#define SPECIES_SMOOCHUM                                238
+#define SPECIES_ELEKID                                  239
+#define SPECIES_MAGBY                                   240
+#define SPECIES_MILTANK                                 241
+#define SPECIES_BLISSEY                                 242
+#define SPECIES_RAIKOU                                  243
+#define SPECIES_ENTEI                                   244
+#define SPECIES_SUICUNE                                 245
+#define SPECIES_LARVITAR                                246
+#define SPECIES_PUPITAR                                 247
+#define SPECIES_TYRANITAR                               248
+#define SPECIES_LUGIA                                   249
+#define SPECIES_HO_OH                                   250
+#define SPECIES_CELEBI                                  251
+#define SPECIES_TREECKO                                 252
+#define SPECIES_GROVYLE                                 253
+#define SPECIES_SCEPTILE                                254
+#define SPECIES_TORCHIC                                 255
+#define SPECIES_COMBUSKEN                               256
+#define SPECIES_BLAZIKEN                                257
+#define SPECIES_MUDKIP                                  258
+#define SPECIES_MARSHTOMP                               259
+#define SPECIES_SWAMPERT                                260
+#define SPECIES_POOCHYENA                               261
+#define SPECIES_MIGHTYENA                               262
+#define SPECIES_ZIGZAGOON                               263
+#define SPECIES_LINOONE                                 264
+#define SPECIES_WURMPLE                                 265
+#define SPECIES_SILCOON                                 266
+#define SPECIES_BEAUTIFLY                               267
+#define SPECIES_CASCOON                                 268
+#define SPECIES_DUSTOX                                  269
+#define SPECIES_LOTAD                                   270
+#define SPECIES_LOMBRE                                  271
+#define SPECIES_LUDICOLO                                272
+#define SPECIES_SEEDOT                                  273
+#define SPECIES_NUZLEAF                                 274
+#define SPECIES_SHIFTRY                                 275
+#define SPECIES_TAILLOW                                 276
+#define SPECIES_SWELLOW                                 277
+#define SPECIES_WINGULL                                 278
+#define SPECIES_PELIPPER                                279
+#define SPECIES_RALTS                                   280
+#define SPECIES_KIRLIA                                  281
+#define SPECIES_GARDEVOIR                               282
+#define SPECIES_SURSKIT                                 283
+#define SPECIES_MASQUERAIN                              284
+#define SPECIES_SHROOMISH                               285
+#define SPECIES_BRELOOM                                 286
+#define SPECIES_SLAKOTH                                 287
+#define SPECIES_VIGOROTH                                288
+#define SPECIES_SLAKING                                 289
+#define SPECIES_NINCADA                                 290
+#define SPECIES_NINJASK                                 291
+#define SPECIES_SHEDINJA                                292
+#define SPECIES_WHISMUR                                 293
+#define SPECIES_LOUDRED                                 294
+#define SPECIES_EXPLOUD                                 295
+#define SPECIES_MAKUHITA                                296
+#define SPECIES_HARIYAMA                                297
+#define SPECIES_AZURILL                                 298
+#define SPECIES_NOSEPASS                                299
+#define SPECIES_SKITTY                                  300
+#define SPECIES_DELCATTY                                301
+#define SPECIES_SABLEYE                                 302
+#define SPECIES_MAWILE                                  303
+#define SPECIES_ARON                                    304
+#define SPECIES_LAIRON                                  305
+#define SPECIES_AGGRON                                  306
+#define SPECIES_MEDITITE                                307
+#define SPECIES_MEDICHAM                                308
+#define SPECIES_ELECTRIKE                               309
+#define SPECIES_MANECTRIC                               310
+#define SPECIES_PLUSLE                                  311
+#define SPECIES_MINUN                                   312
+#define SPECIES_VOLBEAT                                 313
+#define SPECIES_ILLUMISE                                314
+#define SPECIES_ROSELIA                                 315
+#define SPECIES_GULPIN                                  316
+#define SPECIES_SWALOT                                  317
+#define SPECIES_CARVANHA                                318
+#define SPECIES_SHARPEDO                                319
+#define SPECIES_WAILMER                                 320
+#define SPECIES_WAILORD                                 321
+#define SPECIES_NUMEL                                   322
+#define SPECIES_CAMERUPT                                323
+#define SPECIES_TORKOAL                                 324
+#define SPECIES_SPOINK                                  325
+#define SPECIES_GRUMPIG                                 326
+#define SPECIES_SPINDA                                  327
+#define SPECIES_TRAPINCH                                328
+#define SPECIES_VIBRAVA                                 329
+#define SPECIES_FLYGON                                  330
+#define SPECIES_CACNEA                                  331
+#define SPECIES_CACTURNE                                332
+#define SPECIES_SWABLU                                  333
+#define SPECIES_ALTARIA                                 334
+#define SPECIES_ZANGOOSE                                335
+#define SPECIES_SEVIPER                                 336
+#define SPECIES_LUNATONE                                337
+#define SPECIES_SOLROCK                                 338
+#define SPECIES_BARBOACH                                339
+#define SPECIES_WHISCASH                                340
+#define SPECIES_CORPHISH                                341
+#define SPECIES_CRAWDAUNT                               342
+#define SPECIES_BALTOY                                  343
+#define SPECIES_CLAYDOL                                 344
+#define SPECIES_LILEEP                                  345
+#define SPECIES_CRADILY                                 346
+#define SPECIES_ANORITH                                 347
+#define SPECIES_ARMALDO                                 348
+#define SPECIES_FEEBAS                                  349
+#define SPECIES_MILOTIC                                 350
+#define SPECIES_CASTFORM                                SPECIES_CASTFORM_NORMAL
+#define SPECIES_CASTFORM_NORMAL                         351
+#define SPECIES_KECLEON                                 352
+#define SPECIES_SHUPPET                                 353
+#define SPECIES_BANETTE                                 354
+#define SPECIES_DUSKULL                                 355
+#define SPECIES_DUSCLOPS                                356
+#define SPECIES_TROPIUS                                 357
+#define SPECIES_CHIMECHO                                358
+#define SPECIES_ABSOL                                   359
+#define SPECIES_WYNAUT                                  360
+#define SPECIES_SNORUNT                                 361
+#define SPECIES_GLALIE                                  362
+#define SPECIES_SPHEAL                                  363
+#define SPECIES_SEALEO                                  364
+#define SPECIES_WALREIN                                 365
+#define SPECIES_CLAMPERL                                366
+#define SPECIES_HUNTAIL                                 367
+#define SPECIES_GOREBYSS                                368
+#define SPECIES_RELICANTH                               369
+#define SPECIES_LUVDISC                                 370
+#define SPECIES_BAGON                                   371
+#define SPECIES_SHELGON                                 372
+#define SPECIES_SALAMENCE                               373
+#define SPECIES_BELDUM                                  374
+#define SPECIES_METANG                                  375
+#define SPECIES_METAGROSS                               376
+#define SPECIES_REGIROCK                                377
+#define SPECIES_REGICE                                  378
+#define SPECIES_REGISTEEL                               379
+#define SPECIES_LATIAS                                  380
+#define SPECIES_LATIOS                                  381
+#define SPECIES_KYOGRE                                  382
+#define SPECIES_GROUDON                                 383
+#define SPECIES_RAYQUAZA                                384
+#define SPECIES_JIRACHI                                 385
+#define SPECIES_DEOXYS                                  SPECIES_DEOXYS_NORMAL
+#define SPECIES_DEOXYS_NORMAL                           386
+#define SPECIES_TURTWIG                                 387
+#define SPECIES_GROTLE                                  388
+#define SPECIES_TORTERRA                                389
+#define SPECIES_CHIMCHAR                                390
+#define SPECIES_MONFERNO                                391
+#define SPECIES_INFERNAPE                               392
+#define SPECIES_PIPLUP                                  393
+#define SPECIES_PRINPLUP                                394
+#define SPECIES_EMPOLEON                                395
+#define SPECIES_STARLY                                  396
+#define SPECIES_STARAVIA                                397
+#define SPECIES_STARAPTOR                               398
+#define SPECIES_BIDOOF                                  399
+#define SPECIES_BIBAREL                                 400
+#define SPECIES_KRICKETOT                               401
+#define SPECIES_KRICKETUNE                              402
+#define SPECIES_SHINX                                   403
+#define SPECIES_LUXIO                                   404
+#define SPECIES_LUXRAY                                  405
+#define SPECIES_BUDEW                                   406
+#define SPECIES_ROSERADE                                407
+#define SPECIES_CRANIDOS                                408
+#define SPECIES_RAMPARDOS                               409
+#define SPECIES_SHIELDON                                410
+#define SPECIES_BASTIODON                               411
+#define SPECIES_BURMY_PLANT                             412
+#define SPECIES_BURMY                                   SPECIES_BURMY_PLANT
+#define SPECIES_WORMADAM_PLANT                          413
+#define SPECIES_WORMADAM                                SPECIES_WORMADAM_PLANT
+#define SPECIES_MOTHIM_PLANT                            414
+#define SPECIES_MOTHIM                                  SPECIES_MOTHIM_PLANT
+#define SPECIES_COMBEE                                  415
+#define SPECIES_VESPIQUEN                               416
+#define SPECIES_PACHIRISU                               417
+#define SPECIES_BUIZEL                                  418
+#define SPECIES_FLOATZEL                                419
+#define SPECIES_CHERUBI                                 420
+#define SPECIES_CHERRIM                                 SPECIES_CHERRIM_OVERCAST
+#define SPECIES_CHERRIM_OVERCAST                        421
+#define SPECIES_SHELLOS_WEST                            422
+#define SPECIES_SHELLOS                                 SPECIES_SHELLOS_WEST
+#define SPECIES_GASTRODON_WEST                          423
+#define SPECIES_GASTRODON                               SPECIES_GASTRODON_WEST
+#define SPECIES_AMBIPOM                                 424
+#define SPECIES_DRIFLOON                                425
+#define SPECIES_DRIFBLIM                                426
+#define SPECIES_BUNEARY                                 427
+#define SPECIES_LOPUNNY                                 428
+#define SPECIES_MISMAGIUS                               429
+#define SPECIES_HONCHKROW                               430
+#define SPECIES_GLAMEOW                                 431
+#define SPECIES_PURUGLY                                 432
+#define SPECIES_CHINGLING                               433
+#define SPECIES_STUNKY                                  434
+#define SPECIES_SKUNTANK                                435
+#define SPECIES_BRONZOR                                 436
+#define SPECIES_BRONZONG                                437
+#define SPECIES_BONSLY                                  438
+#define SPECIES_MIME_JR                                 439
+#define SPECIES_HAPPINY                                 440
+#define SPECIES_CHATOT                                  441
+#define SPECIES_SPIRITOMB                               442
+#define SPECIES_GIBLE                                   443
+#define SPECIES_GABITE                                  444
+#define SPECIES_GARCHOMP                                445
+#define SPECIES_MUNCHLAX                                446
+#define SPECIES_RIOLU                                   447
+#define SPECIES_LUCARIO                                 448
+#define SPECIES_HIPPOPOTAS                              449
+#define SPECIES_HIPPOWDON                               450
+#define SPECIES_SKORUPI                                 451
+#define SPECIES_DRAPION                                 452
+#define SPECIES_CROAGUNK                                453
+#define SPECIES_TOXICROAK                               454
+#define SPECIES_CARNIVINE                               455
+#define SPECIES_FINNEON                                 456
+#define SPECIES_LUMINEON                                457
+#define SPECIES_MANTYKE                                 458
+#define SPECIES_SNOVER                                  459
+#define SPECIES_ABOMASNOW                               460
+#define SPECIES_WEAVILE                                 461
+#define SPECIES_MAGNEZONE                               462
+#define SPECIES_LICKILICKY                              463
+#define SPECIES_RHYPERIOR                               464
+#define SPECIES_TANGROWTH                               465
+#define SPECIES_ELECTIVIRE                              466
+#define SPECIES_MAGMORTAR                               467
+#define SPECIES_TOGEKISS                                468
+#define SPECIES_YANMEGA                                 469
+#define SPECIES_LEAFEON                                 470
+#define SPECIES_GLACEON                                 471
+#define SPECIES_GLISCOR                                 472
+#define SPECIES_MAMOSWINE                               473
+#define SPECIES_PORYGON_Z                               474
+#define SPECIES_GALLADE                                 475
+#define SPECIES_PROBOPASS                               476
+#define SPECIES_DUSKNOIR                                477
+#define SPECIES_FROSLASS                                478
+#define SPECIES_ROTOM                                   479
+#define SPECIES_UXIE                                    480
+#define SPECIES_MESPRIT                                 481
+#define SPECIES_AZELF                                   482
+#define SPECIES_DIALGA                                  483
+#define SPECIES_PALKIA                                  484
+#define SPECIES_HEATRAN                                 485
+#define SPECIES_REGIGIGAS                               486
+#define SPECIES_GIRATINA                                SPECIES_GIRATINA_ALTERED
+#define SPECIES_GIRATINA_ALTERED                        487
+#define SPECIES_CRESSELIA                               488
+#define SPECIES_PHIONE                                  489
+#define SPECIES_MANAPHY                                 490
+#define SPECIES_DARKRAI                                 491
+#define SPECIES_SHAYMIN                                 SPECIES_SHAYMIN_LAND
+#define SPECIES_SHAYMIN_LAND                            492
+#define SPECIES_ARCEUS                                  SPECIES_ARCEUS_NORMAL
+#define SPECIES_ARCEUS_NORMAL                           493
+#define SPECIES_VICTINI                                 494
+#define SPECIES_SNIVY                                   495
+#define SPECIES_SERVINE                                 496
+#define SPECIES_SERPERIOR                               497
+#define SPECIES_TEPIG                                   498
+#define SPECIES_PIGNITE                                 499
+#define SPECIES_EMBOAR                                  500
+#define SPECIES_OSHAWOTT                                501
+#define SPECIES_DEWOTT                                  502
+#define SPECIES_SAMUROTT                                503
+#define SPECIES_PATRAT                                  504
+#define SPECIES_WATCHOG                                 505
+#define SPECIES_LILLIPUP                                506
+#define SPECIES_HERDIER                                 507
+#define SPECIES_STOUTLAND                               508
+#define SPECIES_PURRLOIN                                509
+#define SPECIES_LIEPARD                                 510
+#define SPECIES_PANSAGE                                 511
+#define SPECIES_SIMISAGE                                512
+#define SPECIES_PANSEAR                                 513
+#define SPECIES_SIMISEAR                                514
+#define SPECIES_PANPOUR                                 515
+#define SPECIES_SIMIPOUR                                516
+#define SPECIES_MUNNA                                   517
+#define SPECIES_MUSHARNA                                518
+#define SPECIES_PIDOVE                                  519
+#define SPECIES_TRANQUILL                               520
+#define SPECIES_UNFEZANT                                521
+#define SPECIES_BLITZLE                                 522
+#define SPECIES_ZEBSTRIKA                               523
+#define SPECIES_ROGGENROLA                              524
+#define SPECIES_BOLDORE                                 525
+#define SPECIES_GIGALITH                                526
+#define SPECIES_WOOBAT                                  527
+#define SPECIES_SWOOBAT                                 528
+#define SPECIES_DRILBUR                                 529
+#define SPECIES_EXCADRILL                               530
+#define SPECIES_AUDINO                                  531
+#define SPECIES_TIMBURR                                 532
+#define SPECIES_GURDURR                                 533
+#define SPECIES_CONKELDURR                              534
+#define SPECIES_TYMPOLE                                 535
+#define SPECIES_PALPITOAD                               536
+#define SPECIES_SEISMITOAD                              537
+#define SPECIES_THROH                                   538
+#define SPECIES_SAWK                                    539
+#define SPECIES_SEWADDLE                                540
+#define SPECIES_SWADLOON                                541
+#define SPECIES_LEAVANNY                                542
+#define SPECIES_VENIPEDE                                543
+#define SPECIES_WHIRLIPEDE                              544
+#define SPECIES_SCOLIPEDE                               545
+#define SPECIES_COTTONEE                                546
+#define SPECIES_WHIMSICOTT                              547
+#define SPECIES_PETILIL                                 548
+#define SPECIES_LILLIGANT                               549
+#define SPECIES_BASCULIN                                SPECIES_BASCULIN_RED_STRIPED
+#define SPECIES_BASCULIN_RED_STRIPED                    550
+#define SPECIES_SANDILE                                 551
+#define SPECIES_KROKOROK                                552
+#define SPECIES_KROOKODILE                              553
+#define SPECIES_DARUMAKA                                554
+#define SPECIES_DARMANITAN                              SPECIES_DARMANITAN_STANDARD
+#define SPECIES_DARMANITAN_STANDARD                     555
+#define SPECIES_MARACTUS                                556
+#define SPECIES_DWEBBLE                                 557
+#define SPECIES_CRUSTLE                                 558
+#define SPECIES_SCRAGGY                                 559
+#define SPECIES_SCRAFTY                                 560
+#define SPECIES_SIGILYPH                                561
+#define SPECIES_YAMASK                                  562
+#define SPECIES_COFAGRIGUS                              563
+#define SPECIES_TIRTOUGA                                564
+#define SPECIES_CARRACOSTA                              565
+#define SPECIES_ARCHEN                                  566
+#define SPECIES_ARCHEOPS                                567
+#define SPECIES_TRUBBISH                                568
+#define SPECIES_GARBODOR                                569
+#define SPECIES_ZORUA                                   570
+#define SPECIES_ZOROARK                                 571
+#define SPECIES_MINCCINO                                572
+#define SPECIES_CINCCINO                                573
+#define SPECIES_GOTHITA                                 574
+#define SPECIES_GOTHORITA                               575
+#define SPECIES_GOTHITELLE                              576
+#define SPECIES_SOLOSIS                                 577
+#define SPECIES_DUOSION                                 578
+#define SPECIES_REUNICLUS                               579
+#define SPECIES_DUCKLETT                                580
+#define SPECIES_SWANNA                                  581
+#define SPECIES_VANILLITE                               582
+#define SPECIES_VANILLISH                               583
+#define SPECIES_VANILLUXE                               584
+#define SPECIES_DEERLING                                SPECIES_DEERLING_SPRING
+#define SPECIES_DEERLING_SPRING                         585
+#define SPECIES_SAWSBUCK                                SPECIES_SAWSBUCK_SPRING
+#define SPECIES_SAWSBUCK_SPRING                         586
+#define SPECIES_EMOLGA                                  587
+#define SPECIES_KARRABLAST                              588
+#define SPECIES_ESCAVALIER                              589
+#define SPECIES_FOONGUS                                 590
+#define SPECIES_AMOONGUSS                               591
+#define SPECIES_FRILLISH                                592
+#define SPECIES_JELLICENT                               593
+#define SPECIES_ALOMOMOLA                               594
+#define SPECIES_JOLTIK                                  595
+#define SPECIES_GALVANTULA                              596
+#define SPECIES_FERROSEED                               597
+#define SPECIES_FERROTHORN                              598
+#define SPECIES_KLINK                                   599
+#define SPECIES_KLANG                                   600
+#define SPECIES_KLINKLANG                               601
+#define SPECIES_TYNAMO                                  602
+#define SPECIES_EELEKTRIK                               603
+#define SPECIES_EELEKTROSS                              604
+#define SPECIES_ELGYEM                                  605
+#define SPECIES_BEHEEYEM                                606
+#define SPECIES_LITWICK                                 607
+#define SPECIES_LAMPENT                                 608
+#define SPECIES_CHANDELURE                              609
+#define SPECIES_AXEW                                    610
+#define SPECIES_FRAXURE                                 611
+#define SPECIES_HAXORUS                                 612
+#define SPECIES_CUBCHOO                                 613
+#define SPECIES_BEARTIC                                 614
+#define SPECIES_CRYOGONAL                               615
+#define SPECIES_SHELMET                                 616
+#define SPECIES_ACCELGOR                                617
+#define SPECIES_STUNFISK                                618
+#define SPECIES_MIENFOO                                 619
+#define SPECIES_MIENSHAO                                620
+#define SPECIES_DRUDDIGON                               621
+#define SPECIES_GOLETT                                  622
+#define SPECIES_GOLURK                                  623
+#define SPECIES_PAWNIARD                                624
+#define SPECIES_BISHARP                                 625
+#define SPECIES_BOUFFALANT                              626
+#define SPECIES_RUFFLET                                 627
+#define SPECIES_BRAVIARY                                628
+#define SPECIES_VULLABY                                 629
+#define SPECIES_MANDIBUZZ                               630
+#define SPECIES_HEATMOR                                 631
+#define SPECIES_DURANT                                  632
+#define SPECIES_DEINO                                   633
+#define SPECIES_ZWEILOUS                                634
+#define SPECIES_HYDREIGON                               635
+#define SPECIES_LARVESTA                                636
+#define SPECIES_VOLCARONA                               637
+#define SPECIES_COBALION                                638
+#define SPECIES_TERRAKION                               639
+#define SPECIES_VIRIZION                                640
+#define SPECIES_TORNADUS                                SPECIES_TORNADUS_INCARNATE
+#define SPECIES_TORNADUS_INCARNATE                      641
+#define SPECIES_THUNDURUS                               SPECIES_THUNDURUS_INCARNATE
+#define SPECIES_THUNDURUS_INCARNATE                     642
+#define SPECIES_RESHIRAM                                643
+#define SPECIES_ZEKROM                                  644
+#define SPECIES_LANDORUS                                SPECIES_LANDORUS_INCARNATE
+#define SPECIES_LANDORUS_INCARNATE                      645
+#define SPECIES_KYUREM                                  646
+#define SPECIES_KELDEO                                  SPECIES_KELDEO_ORDINARY
+#define SPECIES_KELDEO_ORDINARY                         647
+#define SPECIES_MELOETTA                                SPECIES_MELOETTA_ARIA
+#define SPECIES_MELOETTA_ARIA                           648
+#define SPECIES_GENESECT                                649
+#define SPECIES_CHESPIN                                 650
+#define SPECIES_QUILLADIN                               651
+#define SPECIES_CHESNAUGHT                              652
+#define SPECIES_FENNEKIN                                653
+#define SPECIES_BRAIXEN                                 654
+#define SPECIES_DELPHOX                                 655
+#define SPECIES_FROAKIE                                 656
+#define SPECIES_FROGADIER                               657
+#define SPECIES_GRENINJA                                658
+#define SPECIES_BUNNELBY                                659
+#define SPECIES_DIGGERSBY                               660
+#define SPECIES_FLETCHLING                              661
+#define SPECIES_FLETCHINDER                             662
+#define SPECIES_TALONFLAME                              663
+#define SPECIES_SCATTERBUG                              SPECIES_SCATTERBUG_ICY_SNOW
+#define SPECIES_SCATTERBUG_ICY_SNOW                     664
+#define SPECIES_SPEWPA                                  SPECIES_SPEWPA_ICY_SNOW
+#define SPECIES_SPEWPA_ICY_SNOW                         665
+#define SPECIES_VIVILLON                                SPECIES_VIVILLON_ICY_SNOW
+#define SPECIES_VIVILLON_ICY_SNOW                       666
+#define SPECIES_LITLEO                                  667
+#define SPECIES_PYROAR                                  668
+#define SPECIES_FLABEBE                                 SPECIES_FLABEBE_RED
+#define SPECIES_FLABEBE_RED                             669
+#define SPECIES_FLOETTE                                 SPECIES_FLOETTE_RED
+#define SPECIES_FLOETTE_RED                             670
+#define SPECIES_FLORGES                                 SPECIES_FLORGES_RED
+#define SPECIES_FLORGES_RED                             671
+#define SPECIES_SKIDDO                                  672
+#define SPECIES_GOGOAT                                  673
+#define SPECIES_PANCHAM                                 674
+#define SPECIES_PANGORO                                 675
+#define SPECIES_FURFROU                                 SPECIES_FURFROU_NATURAL
+#define SPECIES_FURFROU_NATURAL                         676
+#define SPECIES_ESPURR                                  677
+#define SPECIES_MEOWSTIC                                SPECIES_MEOWSTIC_M
+#define SPECIES_MEOWSTIC_M                              678
+#define SPECIES_HONEDGE                                 679
+#define SPECIES_DOUBLADE                                680
+#define SPECIES_AEGISLASH                               SPECIES_AEGISLASH_SHIELD
+#define SPECIES_AEGISLASH_SHIELD                        681
+#define SPECIES_SPRITZEE                                682
+#define SPECIES_AROMATISSE                              683
+#define SPECIES_SWIRLIX                                 684
+#define SPECIES_SLURPUFF                                685
+#define SPECIES_INKAY                                   686
+#define SPECIES_MALAMAR                                 687
+#define SPECIES_BINACLE                                 688
+#define SPECIES_BARBARACLE                              689
+#define SPECIES_SKRELP                                  690
+#define SPECIES_DRAGALGE                                691
+#define SPECIES_CLAUNCHER                               692
+#define SPECIES_CLAWITZER                               693
+#define SPECIES_HELIOPTILE                              694
+#define SPECIES_HELIOLISK                               695
+#define SPECIES_TYRUNT                                  696
+#define SPECIES_TYRANTRUM                               697
+#define SPECIES_AMAURA                                  698
+#define SPECIES_AURORUS                                 699
+#define SPECIES_SYLVEON                                 700
+#define SPECIES_HAWLUCHA                                701
+#define SPECIES_DEDENNE                                 702
+#define SPECIES_CARBINK                                 703
+#define SPECIES_GOOMY                                   704
+#define SPECIES_SLIGGOO                                 705
+#define SPECIES_GOODRA                                  706
+#define SPECIES_KLEFKI                                  707
+#define SPECIES_PHANTUMP                                708
+#define SPECIES_TREVENANT                               709
+#define SPECIES_PUMPKABOO                               SPECIES_PUMPKABOO_AVERAGE
+#define SPECIES_PUMPKABOO_AVERAGE                       710
+#define SPECIES_GOURGEIST                               SPECIES_GOURGEIST_AVERAGE
+#define SPECIES_GOURGEIST_AVERAGE                       711
+#define SPECIES_BERGMITE                                712
+#define SPECIES_AVALUGG                                 713
+#define SPECIES_NOIBAT                                  714
+#define SPECIES_NOIVERN                                 715
+#define SPECIES_XERNEAS                                 SPECIES_XERNEAS_NEUTRAL
+#define SPECIES_XERNEAS_NEUTRAL                         716
+#define SPECIES_YVELTAL                                 717
+#define SPECIES_ZYGARDE                                 SPECIES_ZYGARDE_50
+#define SPECIES_ZYGARDE_50                              718
+#define SPECIES_DIANCIE                                 719
+#define SPECIES_HOOPA                                   SPECIES_HOOPA_CONFINED
+#define SPECIES_HOOPA_CONFINED                          720
+#define SPECIES_VOLCANION                               721
+#define SPECIES_ROWLET                                  722
+#define SPECIES_DARTRIX                                 723
+#define SPECIES_DECIDUEYE                               724
+#define SPECIES_LITTEN                                  725
+#define SPECIES_TORRACAT                                726
+#define SPECIES_INCINEROAR                              727
+#define SPECIES_POPPLIO                                 728
+#define SPECIES_BRIONNE                                 729
+#define SPECIES_PRIMARINA                               730
+#define SPECIES_PIKIPEK                                 731
+#define SPECIES_TRUMBEAK                                732
+#define SPECIES_TOUCANNON                               733
+#define SPECIES_YUNGOOS                                 734
+#define SPECIES_GUMSHOOS                                735
+#define SPECIES_GRUBBIN                                 736
+#define SPECIES_CHARJABUG                               737
+#define SPECIES_VIKAVOLT                                738
+#define SPECIES_CRABRAWLER                              739
+#define SPECIES_CRABOMINABLE                            740
+#define SPECIES_ORICORIO                                SPECIES_ORICORIO_BAILE
+#define SPECIES_ORICORIO_BAILE                          741
+#define SPECIES_CUTIEFLY                                742
+#define SPECIES_RIBOMBEE                                743
+#define SPECIES_ROCKRUFF                                744
+#define SPECIES_LYCANROC                                SPECIES_LYCANROC_MIDDAY
+#define SPECIES_LYCANROC_MIDDAY                         745
+#define SPECIES_WISHIWASHI                              SPECIES_WISHIWASHI_SOLO
+#define SPECIES_WISHIWASHI_SOLO                         746
+#define SPECIES_MAREANIE                                747
+#define SPECIES_TOXAPEX                                 748
+#define SPECIES_MUDBRAY                                 749
+#define SPECIES_MUDSDALE                                750
+#define SPECIES_DEWPIDER                                751
+#define SPECIES_ARAQUANID                               752
+#define SPECIES_FOMANTIS                                753
+#define SPECIES_LURANTIS                                754
+#define SPECIES_MORELULL                                755
+#define SPECIES_SHIINOTIC                               756
+#define SPECIES_SALANDIT                                757
+#define SPECIES_SALAZZLE                                758
+#define SPECIES_STUFFUL                                 759
+#define SPECIES_BEWEAR                                  760
+#define SPECIES_BOUNSWEET                               761
+#define SPECIES_STEENEE                                 762
+#define SPECIES_TSAREENA                                763
+#define SPECIES_COMFEY                                  764
+#define SPECIES_ORANGURU                                765
+#define SPECIES_PASSIMIAN                               766
+#define SPECIES_WIMPOD                                  767
+#define SPECIES_GOLISOPOD                               768
+#define SPECIES_SANDYGAST                               769
+#define SPECIES_PALOSSAND                               770
+#define SPECIES_PYUKUMUKU                               771
+#define SPECIES_TYPE_NULL                               772
+#define SPECIES_SILVALLY                                SPECIES_SILVALLY_NORMAL
+#define SPECIES_SILVALLY_NORMAL                         773
+#define SPECIES_MINIOR                                  SPECIES_MINIOR_METEOR
+#define SPECIES_MINIOR_METEOR                           SPECIES_MINIOR_METEOR_RED
+#define SPECIES_MINIOR_RED                              SPECIES_MINIOR_METEOR_RED
+#define SPECIES_MINIOR_METEOR_RED                       774
+#define SPECIES_KOMALA                                  775
+#define SPECIES_TURTONATOR                              776
+#define SPECIES_TOGEDEMARU                              777
+#define SPECIES_MIMIKYU                                 SPECIES_MIMIKYU_DISGUISED
+#define SPECIES_MIMIKYU_DISGUISED                       778
+#define SPECIES_BRUXISH                                 779
+#define SPECIES_DRAMPA                                  780
+#define SPECIES_DHELMISE                                781
+#define SPECIES_JANGMO_O                                782
+#define SPECIES_HAKAMO_O                                783
+#define SPECIES_KOMMO_O                                 784
+#define SPECIES_TAPU_KOKO                               785
+#define SPECIES_TAPU_LELE                               786
+#define SPECIES_TAPU_BULU                               787
+#define SPECIES_TAPU_FINI                               788
+#define SPECIES_COSMOG                                  789
+#define SPECIES_COSMOEM                                 790
+#define SPECIES_SOLGALEO                                791
+#define SPECIES_LUNALA                                  792
+#define SPECIES_NIHILEGO                                793
+#define SPECIES_BUZZWOLE                                794
+#define SPECIES_PHEROMOSA                               795
+#define SPECIES_XURKITREE                               796
+#define SPECIES_CELESTEELA                              797
+#define SPECIES_KARTANA                                 798
+#define SPECIES_GUZZLORD                                799
+#define SPECIES_NECROZMA                                800
+#define SPECIES_MAGEARNA                                801
+#define SPECIES_MARSHADOW                               802
+#define SPECIES_POIPOLE                                 803
+#define SPECIES_NAGANADEL                               804
+#define SPECIES_STAKATAKA                               805
+#define SPECIES_BLACEPHALON                             806
+#define SPECIES_ZERAORA                                 807
+#define SPECIES_MELTAN                                  808
+#define SPECIES_MELMETAL                                809
+#define SPECIES_GROOKEY                                 810
+#define SPECIES_THWACKEY                                811
+#define SPECIES_RILLABOOM                               812
+#define SPECIES_SCORBUNNY                               813
+#define SPECIES_RABOOT                                  814
+#define SPECIES_CINDERACE                               815
+#define SPECIES_SOBBLE                                  816
+#define SPECIES_DRIZZILE                                817
+#define SPECIES_INTELEON                                818
+#define SPECIES_SKWOVET                                 819
+#define SPECIES_GREEDENT                                820
+#define SPECIES_ROOKIDEE                                821
+#define SPECIES_CORVISQUIRE                             822
+#define SPECIES_CORVIKNIGHT                             823
+#define SPECIES_BLIPBUG                                 824
+#define SPECIES_DOTTLER                                 825
+#define SPECIES_ORBEETLE                                826
+#define SPECIES_NICKIT                                  827
+#define SPECIES_THIEVUL                                 828
+#define SPECIES_GOSSIFLEUR                              829
+#define SPECIES_ELDEGOSS                                830
+#define SPECIES_WOOLOO                                  831
+#define SPECIES_DUBWOOL                                 832
+#define SPECIES_CHEWTLE                                 833
+#define SPECIES_DREDNAW                                 834
+#define SPECIES_YAMPER                                  835
+#define SPECIES_BOLTUND                                 836
+#define SPECIES_ROLYCOLY                                837
+#define SPECIES_CARKOL                                  838
+#define SPECIES_COALOSSAL                               839
+#define SPECIES_APPLIN                                  840
+#define SPECIES_FLAPPLE                                 841
+#define SPECIES_APPLETUN                                842
+#define SPECIES_SILICOBRA                               843
+#define SPECIES_SANDACONDA                              844
+#define SPECIES_CRAMORANT                               845
+#define SPECIES_ARROKUDA                                846
+#define SPECIES_BARRASKEWDA                             847
+#define SPECIES_TOXEL                                   848
+#define SPECIES_TOXTRICITY                              SPECIES_TOXTRICITY_AMPED
+#define SPECIES_TOXTRICITY_AMPED                        849
+#define SPECIES_SIZZLIPEDE                              850
+#define SPECIES_CENTISKORCH                             851
+#define SPECIES_CLOBBOPUS                               852
+#define SPECIES_GRAPPLOCT                               853
+#define SPECIES_SINISTEA                                SPECIES_SINISTEA_PHONY
+#define SPECIES_SINISTEA_PHONY                          854
+#define SPECIES_POLTEAGEIST                             SPECIES_POLTEAGEIST_PHONY
+#define SPECIES_POLTEAGEIST_PHONY                       855
+#define SPECIES_HATENNA                                 856
+#define SPECIES_HATTREM                                 857
+#define SPECIES_HATTERENE                               858
+#define SPECIES_IMPIDIMP                                859
+#define SPECIES_MORGREM                                 860
+#define SPECIES_GRIMMSNARL                              861
+#define SPECIES_OBSTAGOON                               862
+#define SPECIES_PERRSERKER                              863
+#define SPECIES_CURSOLA                                 864
+#define SPECIES_SIRFETCHD                               865
+#define SPECIES_MR_RIME                                 866
+#define SPECIES_RUNERIGUS                               867
+#define SPECIES_MILCERY                                 868
+#define SPECIES_ALCREMIE                                SPECIES_ALCREMIE_STRAWBERRY
+#define SPECIES_ALCREMIE_STRAWBERRY                     SPECIES_ALCREMIE_STRAWBERRY_VANILLA_CREAM
+#define SPECIES_ALCREMIE_VANILLA_CREAM                  SPECIES_ALCREMIE_STRAWBERRY_VANILLA_CREAM
+#define SPECIES_ALCREMIE_STRAWBERRY_VANILLA_CREAM       869
+#define SPECIES_FALINKS                                 870
+#define SPECIES_PINCURCHIN                              871
+#define SPECIES_SNOM                                    872
+#define SPECIES_FROSMOTH                                873
+#define SPECIES_STONJOURNER                             874
+#define SPECIES_EISCUE                                  SPECIES_EISCUE_ICE
+#define SPECIES_EISCUE_ICE                              875
+#define SPECIES_INDEEDEE                                SPECIES_INDEEDEE_M
+#define SPECIES_INDEEDEE_M                              876
+#define SPECIES_MORPEKO                                 SPECIES_MORPEKO_FULL_BELLY
+#define SPECIES_MORPEKO_FULL_BELLY                      877
+#define SPECIES_CUFANT                                  878
+#define SPECIES_COPPERAJAH                              879
+#define SPECIES_DRACOZOLT                               880
+#define SPECIES_ARCTOZOLT                               881
+#define SPECIES_DRACOVISH                               882
+#define SPECIES_ARCTOVISH                               883
+#define SPECIES_DURALUDON                               884
+#define SPECIES_DREEPY                                  885
+#define SPECIES_DRAKLOAK                                886
+#define SPECIES_DRAGAPULT                               887
+#define SPECIES_ZACIAN                                  SPECIES_ZACIAN_HERO
+#define SPECIES_ZACIAN_HERO                             888
+#define SPECIES_ZAMAZENTA                               SPECIES_ZAMAZENTA_HERO
+#define SPECIES_ZAMAZENTA_HERO                          889
+#define SPECIES_ETERNATUS                               890
+#define SPECIES_KUBFU                                   891
+#define SPECIES_URSHIFU                                 SPECIES_URSHIFU_SINGLE_STRIKE
+#define SPECIES_URSHIFU_SINGLE_STRIKE                   892
+#define SPECIES_ZARUDE                                  893
+#define SPECIES_REGIELEKI                               894
+#define SPECIES_REGIDRAGO                               895
+#define SPECIES_GLASTRIER                               896
+#define SPECIES_SPECTRIER                               897
+#define SPECIES_CALYREX                                 898
+#define SPECIES_WYRDEER                                 899
+#define SPECIES_KLEAVOR                                 900
+#define SPECIES_URSALUNA                                901
+#define SPECIES_BASCULEGION                             SPECIES_BASCULEGION_M
+#define SPECIES_BASCULEGION_M                           902
+#define SPECIES_SNEASLER                                903
+#define SPECIES_OVERQWIL                                904
+#define SPECIES_ENAMORUS                                SPECIES_ENAMORUS_INCARNATE
+#define SPECIES_ENAMORUS_INCARNATE                      905
+#define SPECIES_VENUSAUR_MEGA                           906
+#define SPECIES_CHARIZARD_MEGA_X                        907
+#define SPECIES_CHARIZARD_MEGA_Y                        908
+#define SPECIES_BLASTOISE_MEGA                          909
+#define SPECIES_BEEDRILL_MEGA                           910
+#define SPECIES_PIDGEOT_MEGA                            911
+#define SPECIES_RAICHU_MEGA                            912
+#define SPECIES_ALAKAZAM_MEGA                           913
+#define SPECIES_SLOWBRO_MEGA                            914
+#define SPECIES_GENGAR_MEGA                             915
+#define SPECIES_KANGASKHAN_MEGA                         916
+#define SPECIES_PINSIR_MEGA                             917
+#define SPECIES_GYARADOS_MEGA                           918
+#define SPECIES_AERODACTYL_MEGA                         919
+#define SPECIES_MEWTWO_MEGA_X                           920
+#define SPECIES_MEWTWO_MEGA_Y                           921
+#define SPECIES_AMPHAROS_MEGA                           922
+#define SPECIES_STEELIX_MEGA                            923
+#define SPECIES_SCIZOR_MEGA                             924
+#define SPECIES_HERACROSS_MEGA                          925
+#define SPECIES_HOUNDOOM_MEGA                           926
+#define SPECIES_TYRANITAR_MEGA                          927
+#define SPECIES_SCEPTILE_MEGA                           928
+#define SPECIES_BLAZIKEN_MEGA                           929
+#define SPECIES_SWAMPERT_MEGA                           930
+#define SPECIES_GARDEVOIR_MEGA                          931
+#define SPECIES_SABLEYE_MEGA                            932
+#define SPECIES_MAWILE_MEGA                             933
+#define SPECIES_AGGRON_MEGA                             934
+#define SPECIES_MEDICHAM_MEGA                           935
+#define SPECIES_MANECTRIC_MEGA                          936
+#define SPECIES_SHARPEDO_MEGA                           937
+#define SPECIES_CAMERUPT_MEGA                           938
+#define SPECIES_ALTARIA_MEGA                            939
+#define SPECIES_BANETTE_MEGA                            940
+#define SPECIES_ABSOL_MEGA                              941
+#define SPECIES_GLALIE_MEGA                             942
+#define SPECIES_SALAMENCE_MEGA                          943
+#define SPECIES_METAGROSS_MEGA                          944
+#define SPECIES_LATIAS_MEGA                             945
+#define SPECIES_LATIOS_MEGA                             946
+#define SPECIES_LOPUNNY_MEGA                            947
+#define SPECIES_GARCHOMP_MEGA                           948
+#define SPECIES_LUCARIO_MEGA                            949
+#define SPECIES_ABOMASNOW_MEGA                          950
+#define SPECIES_GALLADE_MEGA                            951
+#define SPECIES_AUDINO_MEGA                             952
+#define SPECIES_DIANCIE_MEGA                            953
+#define SPECIES_RAYQUAZA_MEGA                           954
+#define SPECIES_KYOGRE_PRIMAL                           955
+#define SPECIES_GROUDON_PRIMAL                          956
+#define SPECIES_RATTATA_ALOLA                           957
+#define SPECIES_RATICATE_ALOLA                          958
+#define SPECIES_RAICHU_ALOLA                            959
+#define SPECIES_SANDSHREW_ALOLA                         960
+#define SPECIES_SANDSLASH_ALOLA                         961
+#define SPECIES_VULPIX_ALOLA                            962
+#define SPECIES_NINETALES_ALOLA                         963
+#define SPECIES_DIGLETT_ALOLA                           964
+#define SPECIES_DUGTRIO_ALOLA                           965
+#define SPECIES_MEOWTH_ALOLA                            966
+#define SPECIES_PERSIAN_ALOLA                           967
+#define SPECIES_GEODUDE_ALOLA                           968
+#define SPECIES_GRAVELER_ALOLA                          969
+#define SPECIES_GOLEM_ALOLA                             970
+#define SPECIES_GRIMER_ALOLA                            971
+#define SPECIES_MUK_ALOLA                               972
+#define SPECIES_EXEGGUTOR_ALOLA                         973
+#define SPECIES_MAROWAK_ALOLA                           974
+#define SPECIES_MEOWTH_GALAR                            975
+#define SPECIES_PONYTA_GALAR                            976
+#define SPECIES_RAPIDASH_GALAR                          977
+#define SPECIES_SLOWPOKE_GALAR                          978
+#define SPECIES_SLOWBRO_GALAR                           979
+#define SPECIES_FARFETCHD_GALAR                         980
+#define SPECIES_WEEZING_GALAR                           981
+#define SPECIES_MR_MIME_GALAR                           982
+#define SPECIES_ARTICUNO_GALAR                          983
+#define SPECIES_ZAPDOS_GALAR                            984
+#define SPECIES_MOLTRES_GALAR                           985
+#define SPECIES_SLOWKING_GALAR                          986
+#define SPECIES_CORSOLA_GALAR                           987
+#define SPECIES_ZIGZAGOON_GALAR                         988
+#define SPECIES_LINOONE_GALAR                           989
+#define SPECIES_DARUMAKA_GALAR                          990
+#define SPECIES_DARMANITAN_GALAR_STANDARD               991
+#define SPECIES_DARMANITAN_GALAR                        SPECIES_DARMANITAN_GALAR_STANDARD
+#define SPECIES_YAMASK_GALAR                            992
+#define SPECIES_STUNFISK_GALAR                          993
+
+#define SPECIES_GROWLITHE_HISUI                         994
+#define SPECIES_ARCANINE_HISUI                          995
+#define SPECIES_VOLTORB_HISUI                           996
+#define SPECIES_ELECTRODE_HISUI                         997
+#define SPECIES_TYPHLOSION_HISUI                        998
+#define SPECIES_QWILFISH_HISUI                          999
+#define SPECIES_SNEASEL_HISUI                           1000
+#define SPECIES_SAMUROTT_HISUI                          1001
+#define SPECIES_LILLIGANT_HISUI                         1002
+#define SPECIES_ZORUA_HISUI                             1003
+#define SPECIES_ZOROARK_HISUI                           1004
+#define SPECIES_BRAVIARY_HISUI                          1005
+#define SPECIES_SLIGGOO_HISUI                           1006
+#define SPECIES_GOODRA_HISUI                            1007
+#define SPECIES_AVALUGG_HISUI                           1008
+#define SPECIES_DECIDUEYE_HISUI                         1009
+
+#define SPECIES_PIKACHU_COSPLAY                         1010
+#define SPECIES_PIKACHU_ROCK_STAR                       1011
+#define SPECIES_PIKACHU_BELLE                           1012
+#define SPECIES_PIKACHU_POP_STAR                        1013
+#define SPECIES_PIKACHU_PHD                             1014
+#define SPECIES_PIKACHU_LIBRE                           1015
+#define SPECIES_PIKACHU_ORIGINAL                        1016
+#define SPECIES_PIKACHU_HOENN                           1017
+#define SPECIES_PIKACHU_SINNOH                          1018
+#define SPECIES_PIKACHU_UNOVA                           1019
+#define SPECIES_PIKACHU_KALOS                           1020
+#define SPECIES_PIKACHU_ALOLA                           1021
+#define SPECIES_PIKACHU_PARTNER                         1022
+#define SPECIES_PIKACHU_WORLD                           1023
+#define SPECIES_PICHU_SPIKY_EARED                       1024
+#define SPECIES_UNOWN_B                                 1025
+#define SPECIES_UNOWN_C                                 1026
+#define SPECIES_UNOWN_D                                 1027
+#define SPECIES_UNOWN_E                                 1028
+#define SPECIES_UNOWN_F                                 1029
+#define SPECIES_UNOWN_G                                 1030
+#define SPECIES_UNOWN_H                                 1031
+#define SPECIES_UNOWN_I                                 1032
+#define SPECIES_UNOWN_J                                 1033
+#define SPECIES_UNOWN_K                                 1034
+#define SPECIES_UNOWN_L                                 1035
+#define SPECIES_UNOWN_M                                 1036
+#define SPECIES_UNOWN_N                                 1037
+#define SPECIES_UNOWN_O                                 1038
+#define SPECIES_UNOWN_P                                 1039
+#define SPECIES_UNOWN_Q                                 1040
+#define SPECIES_UNOWN_R                                 1041
+#define SPECIES_UNOWN_S                                 1042
+#define SPECIES_UNOWN_T                                 1043
+#define SPECIES_UNOWN_U                                 1044
+#define SPECIES_UNOWN_V                                 1045
+#define SPECIES_UNOWN_W                                 1046
+#define SPECIES_UNOWN_X                                 1047
+#define SPECIES_UNOWN_Y                                 1048
+#define SPECIES_UNOWN_Z                                 1049
+#define SPECIES_UNOWN_EXCLAMATION                       1050
+#define SPECIES_UNOWN_QUESTION                          1051
+#define SPECIES_CASTFORM_SUNNY                          1052
+#define SPECIES_CASTFORM_RAINY                          1053
+#define SPECIES_CASTFORM_SNOWY                          1054
+#define SPECIES_DEOXYS_ATTACK                           1055
+#define SPECIES_DEOXYS_DEFENSE                          1056
+#define SPECIES_DEOXYS_SPEED                            1057
+#define SPECIES_BURMY_SANDY                             1058
+#define SPECIES_BURMY_TRASH                             1059
+#define SPECIES_WORMADAM_SANDY                          1060
+#define SPECIES_WORMADAM_TRASH                          1061
+#define SPECIES_CHERRIM_SUNSHINE                        1062
+#define SPECIES_SHELLOS_EAST                            1063
+#define SPECIES_GASTRODON_EAST                          1064
+#define SPECIES_ROTOM_HEAT                              1065
+#define SPECIES_ROTOM_WASH                              1066
+#define SPECIES_ROTOM_FROST                             1067
+#define SPECIES_ROTOM_FAN                               1068
+#define SPECIES_ROTOM_MOW                               1069
+#define SPECIES_DIALGA_ORIGIN                           1070
+#define SPECIES_PALKIA_ORIGIN                           1071
+#define SPECIES_GIRATINA_ORIGIN                         1072
+#define SPECIES_SHAYMIN_SKY                             1073
+#define SPECIES_ARCEUS_FIGHTING                         1074
+#define SPECIES_ARCEUS_FLYING                           1075
+#define SPECIES_ARCEUS_POISON                           1076
+#define SPECIES_ARCEUS_GROUND                           1077
+#define SPECIES_ARCEUS_ROCK                             1078
+#define SPECIES_ARCEUS_BUG                              1079
+#define SPECIES_ARCEUS_GHOST                            1080
+#define SPECIES_ARCEUS_STEEL                            1081
+#define SPECIES_ARCEUS_FIRE                             1082
+#define SPECIES_ARCEUS_WATER                            1083
+#define SPECIES_ARCEUS_GRASS                            1084
+#define SPECIES_ARCEUS_ELECTRIC                         1085
+#define SPECIES_ARCEUS_PSYCHIC                          1086
+#define SPECIES_ARCEUS_ICE                              1087
+#define SPECIES_ARCEUS_DRAGON                           1088
+#define SPECIES_ARCEUS_DARK                             1089
+#define SPECIES_ARCEUS_FAIRY                            1090
+#define SPECIES_BASCULIN_BLUE_STRIPED                   1091
+#define SPECIES_BASCULIN_WHITE_STRIPED                  1092
+#define SPECIES_DARMANITAN_ZEN                          1093
+#define SPECIES_DARMANITAN_GALAR_ZEN                    1094
+#define SPECIES_DEERLING_SUMMER                         1095
+#define SPECIES_DEERLING_AUTUMN                         1096
+#define SPECIES_DEERLING_WINTER                         1097
+#define SPECIES_SAWSBUCK_SUMMER                         1098
+#define SPECIES_SAWSBUCK_AUTUMN                         1099
+#define SPECIES_SAWSBUCK_WINTER                         1100
+#define SPECIES_TORNADUS_THERIAN                        1101
+#define SPECIES_THUNDURUS_THERIAN                       1102
+#define SPECIES_LANDORUS_THERIAN                        1103
+#define SPECIES_ENAMORUS_THERIAN                        1104
+#define SPECIES_KYUREM_WHITE                            1105
+#define SPECIES_KYUREM_BLACK                            1106
+#define SPECIES_KELDEO_RESOLUTE                         1107
+#define SPECIES_MELOETTA_PIROUETTE                      1108
+#define SPECIES_GENESECT_DOUSE                          1109
+#define SPECIES_GENESECT_SHOCK                          1110
+#define SPECIES_GENESECT_BURN                           1111
+#define SPECIES_GENESECT_CHILL                          1112
+#define SPECIES_GRENINJA_BOND                           1113
+#define SPECIES_GRENINJA_BATTLE_BOND                    SPECIES_GRENINJA_BOND
+#define SPECIES_GRENINJA_ASH                            1114
+#define SPECIES_VIVILLON_POLAR                          1115
+#define SPECIES_VIVILLON_TUNDRA                         1116
+#define SPECIES_VIVILLON_CONTINENTAL                    1117
+#define SPECIES_VIVILLON_GARDEN                         1118
+#define SPECIES_VIVILLON_ELEGANT                        1119
+#define SPECIES_VIVILLON_MEADOW                         1120
+#define SPECIES_VIVILLON_MODERN                         1121
+#define SPECIES_VIVILLON_MARINE                         1122
+#define SPECIES_VIVILLON_ARCHIPELAGO                    1123
+#define SPECIES_VIVILLON_HIGH_PLAINS                    1124
+#define SPECIES_VIVILLON_SANDSTORM                      1125
+#define SPECIES_VIVILLON_RIVER                          1126
+#define SPECIES_VIVILLON_MONSOON                        1127
+#define SPECIES_VIVILLON_SAVANNA                        1128
+#define SPECIES_VIVILLON_SUN                            1129
+#define SPECIES_VIVILLON_OCEAN                          1130
+#define SPECIES_VIVILLON_JUNGLE                         1131
+#define SPECIES_VIVILLON_FANCY                          1132
+#define SPECIES_VIVILLON_POKEBALL                       1133
+#define SPECIES_FLABEBE_YELLOW                          1134
+#define SPECIES_FLABEBE_ORANGE                          1135
+#define SPECIES_FLABEBE_BLUE                            1136
+#define SPECIES_FLABEBE_WHITE                           1137
+#define SPECIES_FLOETTE_YELLOW                          1138
+#define SPECIES_FLOETTE_ORANGE                          1139
+#define SPECIES_FLOETTE_BLUE                            1140
+#define SPECIES_FLOETTE_WHITE                           1141
+#define SPECIES_FLOETTE_ETERNAL                         1142
+#define SPECIES_FLORGES_YELLOW                          1143
+#define SPECIES_FLORGES_ORANGE                          1144
+#define SPECIES_FLORGES_BLUE                            1145
+#define SPECIES_FLORGES_WHITE                           1146
+#define SPECIES_FURFROU_HEART                           1147
+#define SPECIES_FURFROU_STAR                            1148
+#define SPECIES_FURFROU_DIAMOND                         1149
+#define SPECIES_FURFROU_DEBUTANTE                       1150
+#define SPECIES_FURFROU_MATRON                          1151
+#define SPECIES_FURFROU_DANDY                           1152
+#define SPECIES_FURFROU_LA_REINE                        1153
+#define SPECIES_FURFROU_KABUKI                          1154
+#define SPECIES_FURFROU_PHARAOH                         1155
+#define SPECIES_MEOWSTIC_F                              1156
+#define SPECIES_AEGISLASH_BLADE                         1157
+#define SPECIES_PUMPKABOO_SMALL                         1158
+#define SPECIES_PUMPKABOO_LARGE                         1159
+#define SPECIES_PUMPKABOO_SUPER                         1160
+#define SPECIES_GOURGEIST_SMALL                         1161
+#define SPECIES_GOURGEIST_LARGE                         1162
+#define SPECIES_GOURGEIST_SUPER                         1163
+#define SPECIES_XERNEAS_ACTIVE                          1164
+#define SPECIES_ZYGARDE_10                              SPECIES_ZYGARDE_10_AURA_BREAK
+#define SPECIES_ZYGARDE_10_AURA_BREAK                   1165
+#define SPECIES_ZYGARDE_10_POWER_CONSTRUCT              1166
+#define SPECIES_ZYGARDE_50_POWER_CONSTRUCT              1167
+#define SPECIES_ZYGARDE_COMPLETE                        1168
+#define SPECIES_HOOPA_UNBOUND                           1169
+#define SPECIES_ORICORIO_POM_POM                        1170
+#define SPECIES_ORICORIO_PAU                            1171
+#define SPECIES_ORICORIO_SENSU                          1172
+#define SPECIES_ROCKRUFF_OWN_TEMPO                      1173
+#define SPECIES_LYCANROC_MIDNIGHT                       1174
+#define SPECIES_LYCANROC_DUSK                           1175
+#define SPECIES_WISHIWASHI_SCHOOL                       1176
+#define SPECIES_SILVALLY_FIGHTING                       1177
+#define SPECIES_SILVALLY_FLYING                         1178
+#define SPECIES_SILVALLY_POISON                         1179
+#define SPECIES_SILVALLY_GROUND                         1180
+#define SPECIES_SILVALLY_ROCK                           1181
+#define SPECIES_SILVALLY_BUG                            1182
+#define SPECIES_SILVALLY_GHOST                          1183
+#define SPECIES_SILVALLY_STEEL                          1184
+#define SPECIES_SILVALLY_FIRE                           1185
+#define SPECIES_SILVALLY_WATER                          1186
+#define SPECIES_SILVALLY_GRASS                          1187
+#define SPECIES_SILVALLY_ELECTRIC                       1188
+#define SPECIES_SILVALLY_PSYCHIC                        1189
+#define SPECIES_SILVALLY_ICE                            1190
+#define SPECIES_SILVALLY_DRAGON                         1191
+#define SPECIES_SILVALLY_DARK                           1192
+#define SPECIES_SILVALLY_FAIRY                          1193
+#define SPECIES_MINIOR_ORANGE                           SPECIES_MINIOR_METEOR_ORANGE
+#define SPECIES_MINIOR_YELLOW                           SPECIES_MINIOR_METEOR_YELLOW
+#define SPECIES_MINIOR_GREEN                            SPECIES_MINIOR_METEOR_GREEN
+#define SPECIES_MINIOR_BLUE                             SPECIES_MINIOR_METEOR_BLUE
+#define SPECIES_MINIOR_INDIGO                           SPECIES_MINIOR_METEOR_INDIGO
+#define SPECIES_MINIOR_VIOLET                           SPECIES_MINIOR_METEOR_VIOLET
+#define SPECIES_MINIOR_METEOR_ORANGE                    1194
+#define SPECIES_MINIOR_METEOR_YELLOW                    1195
+#define SPECIES_MINIOR_METEOR_GREEN                     1196
+#define SPECIES_MINIOR_METEOR_BLUE                      1197
+#define SPECIES_MINIOR_METEOR_INDIGO                    1198
+#define SPECIES_MINIOR_METEOR_VIOLET                    1199
+#define SPECIES_MINIOR_CORE                             SPECIES_MINIOR_CORE_RED
+#define SPECIES_MINIOR_CORE_RED                         1200
+#define SPECIES_MINIOR_CORE_ORANGE                      1201
+#define SPECIES_MINIOR_CORE_YELLOW                      1202
+#define SPECIES_MINIOR_CORE_GREEN                       1203
+#define SPECIES_MINIOR_CORE_BLUE                        1204
+#define SPECIES_MINIOR_CORE_INDIGO                      1205
+#define SPECIES_MINIOR_CORE_VIOLET                      1206
+#define SPECIES_MIMIKYU_BUSTED                          1207
+#define SPECIES_NECROZMA_DUSK_MANE                      1208
+#define SPECIES_NECROZMA_DAWN_WINGS                     1209
+#define SPECIES_NECROZMA_ULTRA                          1210
+#define SPECIES_MAGEARNA_ORIGINAL                       1211
+#define SPECIES_CRAMORANT_GULPING                       1212
+#define SPECIES_CRAMORANT_GORGING                       1213
+#define SPECIES_TOXTRICITY_LOW_KEY                      1214
+#define SPECIES_SINISTEA_ANTIQUE                        1215
+#define SPECIES_POLTEAGEIST_ANTIQUE                     1216
+#define SPECIES_ALCREMIE_RUBY_CREAM                     SPECIES_ALCREMIE_STRAWBERRY_RUBY_CREAM
+#define SPECIES_ALCREMIE_MATCHA_CREAM                   SPECIES_ALCREMIE_STRAWBERRY_MATCHA_CREAM
+#define SPECIES_ALCREMIE_MINT_CREAM                     SPECIES_ALCREMIE_STRAWBERRY_MINT_CREAM
+#define SPECIES_ALCREMIE_LEMON_CREAM                    SPECIES_ALCREMIE_STRAWBERRY_LEMON_CREAM
+#define SPECIES_ALCREMIE_SALTED_CREAM                   SPECIES_ALCREMIE_STRAWBERRY_SALTED_CREAM
+#define SPECIES_ALCREMIE_RUBY_SWIRL                     SPECIES_ALCREMIE_STRAWBERRY_RUBY_SWIRL
+#define SPECIES_ALCREMIE_CARAMEL_SWIRL                  SPECIES_ALCREMIE_STRAWBERRY_CARAMEL_SWIRL
+#define SPECIES_ALCREMIE_RAINBOW_SWIRL                  SPECIES_ALCREMIE_STRAWBERRY_RAINBOW_SWIRL
+#define SPECIES_ALCREMIE_STRAWBERRY_RUBY_CREAM          1217
+#define SPECIES_ALCREMIE_STRAWBERRY_MATCHA_CREAM        1218
+#define SPECIES_ALCREMIE_STRAWBERRY_MINT_CREAM          1219
+#define SPECIES_ALCREMIE_STRAWBERRY_LEMON_CREAM         1220
+#define SPECIES_ALCREMIE_STRAWBERRY_SALTED_CREAM        1221
+#define SPECIES_ALCREMIE_STRAWBERRY_RUBY_SWIRL          1222
+#define SPECIES_ALCREMIE_STRAWBERRY_CARAMEL_SWIRL       1223
+#define SPECIES_ALCREMIE_STRAWBERRY_RAINBOW_SWIRL       1224
+#define SPECIES_EISCUE_NOICE                            1225
+#define SPECIES_INDEEDEE_F                              1226
+#define SPECIES_MORPEKO_HANGRY                          1227
+#define SPECIES_ZACIAN_CROWNED                          1228
+#define SPECIES_ZAMAZENTA_CROWNED                       1229
+#define SPECIES_ETERNATUS_ETERNAMAX                     1230
+#define SPECIES_URSHIFU_RAPID_STRIKE                    1231
+#define SPECIES_ZARUDE_DADA                             1232
+#define SPECIES_CALYREX_ICE                             1233
+#define SPECIES_CALYREX_SHADOW                          1234
+#define SPECIES_BASCULEGION_F                           1235
+#define SPECIES_ALCREMIE_BERRY                          SPECIES_ALCREMIE_BERRY_VANILLA_CREAM
+#define SPECIES_ALCREMIE_BERRY_VANILLA_CREAM            1236
+#define SPECIES_ALCREMIE_BERRY_RUBY_CREAM               1237
+#define SPECIES_ALCREMIE_BERRY_MATCHA_CREAM             1238
+#define SPECIES_ALCREMIE_BERRY_MINT_CREAM               1239
+#define SPECIES_ALCREMIE_BERRY_LEMON_CREAM              1240
+#define SPECIES_ALCREMIE_BERRY_SALTED_CREAM             1241
+#define SPECIES_ALCREMIE_BERRY_RUBY_SWIRL               1242
+#define SPECIES_ALCREMIE_BERRY_CARAMEL_SWIRL            1243
+#define SPECIES_ALCREMIE_BERRY_RAINBOW_SWIRL            1244
+#define SPECIES_ALCREMIE_LOVE                           SPECIES_ALCREMIE_LOVE_VANILLA_CREAM
+#define SPECIES_ALCREMIE_LOVE_VANILLA_CREAM             1245
+#define SPECIES_ALCREMIE_LOVE_RUBY_CREAM                1246
+#define SPECIES_ALCREMIE_LOVE_MATCHA_CREAM              1247
+#define SPECIES_ALCREMIE_LOVE_MINT_CREAM                1248
+#define SPECIES_ALCREMIE_LOVE_LEMON_CREAM               1249
+#define SPECIES_ALCREMIE_LOVE_SALTED_CREAM              1250
+#define SPECIES_ALCREMIE_LOVE_RUBY_SWIRL                1251
+#define SPECIES_ALCREMIE_LOVE_CARAMEL_SWIRL             1252
+#define SPECIES_ALCREMIE_LOVE_RAINBOW_SWIRL             1253
+#define SPECIES_ALCREMIE_STAR                           SPECIES_ALCREMIE_STAR_VANILLA_CREAM
+#define SPECIES_ALCREMIE_STAR_VANILLA_CREAM             1254
+#define SPECIES_ALCREMIE_STAR_RUBY_CREAM                1255
+#define SPECIES_ALCREMIE_STAR_MATCHA_CREAM              1256
+#define SPECIES_ALCREMIE_STAR_MINT_CREAM                1257
+#define SPECIES_ALCREMIE_STAR_LEMON_CREAM               1258
+#define SPECIES_ALCREMIE_STAR_SALTED_CREAM              1259
+#define SPECIES_ALCREMIE_STAR_RUBY_SWIRL                1260
+#define SPECIES_ALCREMIE_STAR_CARAMEL_SWIRL             1261
+#define SPECIES_ALCREMIE_STAR_RAINBOW_SWIRL             1262
+#define SPECIES_ALCREMIE_CLOVER                         SPECIES_ALCREMIE_CLOVER_VANILLA_CREAM
+#define SPECIES_ALCREMIE_CLOVER_VANILLA_CREAM           1263
+#define SPECIES_ALCREMIE_CLOVER_RUBY_CREAM              1264
+#define SPECIES_ALCREMIE_CLOVER_MATCHA_CREAM            1265
+#define SPECIES_ALCREMIE_CLOVER_MINT_CREAM              1266
+#define SPECIES_ALCREMIE_CLOVER_LEMON_CREAM             1267
+#define SPECIES_ALCREMIE_CLOVER_SALTED_CREAM            1268
+#define SPECIES_ALCREMIE_CLOVER_RUBY_SWIRL              1269
+#define SPECIES_ALCREMIE_CLOVER_CARAMEL_SWIRL           1270
+#define SPECIES_ALCREMIE_CLOVER_RAINBOW_SWIRL           1271
+#define SPECIES_ALCREMIE_FLOWER                         SPECIES_ALCREMIE_FLOWER_VANILLA_CREAM
+#define SPECIES_ALCREMIE_FLOWER_VANILLA_CREAM           1272
+#define SPECIES_ALCREMIE_FLOWER_RUBY_CREAM              1273
+#define SPECIES_ALCREMIE_FLOWER_MATCHA_CREAM            1274
+#define SPECIES_ALCREMIE_FLOWER_MINT_CREAM              1275
+#define SPECIES_ALCREMIE_FLOWER_LEMON_CREAM             1276
+#define SPECIES_ALCREMIE_FLOWER_SALTED_CREAM            1277
+#define SPECIES_ALCREMIE_FLOWER_RUBY_SWIRL              1278
+#define SPECIES_ALCREMIE_FLOWER_CARAMEL_SWIRL           1279
+#define SPECIES_ALCREMIE_FLOWER_RAINBOW_SWIRL           1280
+#define SPECIES_ALCREMIE_RIBBON                         SPECIES_ALCREMIE_RIBBON_VANILLA_CREAM
+#define SPECIES_ALCREMIE_RIBBON_VANILLA_CREAM           1281
+#define SPECIES_ALCREMIE_RIBBON_RUBY_CREAM              1282
+#define SPECIES_ALCREMIE_RIBBON_MATCHA_CREAM            1283
+#define SPECIES_ALCREMIE_RIBBON_MINT_CREAM              1284
+#define SPECIES_ALCREMIE_RIBBON_LEMON_CREAM             1285
+#define SPECIES_ALCREMIE_RIBBON_SALTED_CREAM            1286
+#define SPECIES_ALCREMIE_RIBBON_RUBY_SWIRL              1287
+#define SPECIES_ALCREMIE_RIBBON_CARAMEL_SWIRL           1288
+#define SPECIES_ALCREMIE_RIBBON_RAINBOW_SWIRL           1289
+
+#define GEN9_START                                      SPECIES_ALCREMIE_RIBBON_RAINBOW_SWIRL
+
+#define SPECIES_SPRIGATITO                              1290
+#define SPECIES_FLORAGATO                               1291
+#define SPECIES_MEOWSCARADA                             1292
+#define SPECIES_FUECOCO                                 1293
+#define SPECIES_CROCALOR                                1294
+#define SPECIES_SKELEDIRGE                              1295
+#define SPECIES_QUAXLY                                  1296
+#define SPECIES_QUAXWELL                                1297
+#define SPECIES_QUAQUAVAL                               1298
+#define SPECIES_LECHONK                                 1299
+#define SPECIES_OINKOLOGNE                              SPECIES_OINKOLOGNE_M
+#define SPECIES_OINKOLOGNE_M                            1300
+#define SPECIES_OINKOLOGNE_F                            1301
+#define SPECIES_TAROUNTULA                              1302
+#define SPECIES_SPIDOPS                                 1303
+#define SPECIES_NYMBLE                                  1304
+#define SPECIES_LOKIX                                   1305
+#define SPECIES_PAWMI                                   1306
+#define SPECIES_PAWMO                                   1307
+#define SPECIES_PAWMOT                                  1308
+#define SPECIES_TANDEMAUS                               1309
+#define SPECIES_MAUSHOLD                                SPECIES_MAUSHOLD_THREE
+#define SPECIES_MAUSHOLD_THREE                          1310
+#define SPECIES_MAUSHOLD_FOUR                           1311
+#define SPECIES_FIDOUGH                                 1312
+#define SPECIES_DACHSBUN                                1313
+#define SPECIES_SMOLIV                                  1314
+#define SPECIES_DOLLIV                                  1315
+#define SPECIES_ARBOLIVA                                1316
+#define SPECIES_SQUAWKABILLY                            SPECIES_SQUAWKABILLY_GREEN
+#define SPECIES_SQUAWKABILLY_GREEN                      1317
+#define SPECIES_SQUAWKABILLY_BLUE                       1318
+#define SPECIES_SQUAWKABILLY_YELLOW                     1319
+#define SPECIES_SQUAWKABILLY_WHITE                      1320
+#define SPECIES_NACLI                                   1321
+#define SPECIES_NACLSTACK                               1322
+#define SPECIES_GARGANACL                               1323
+#define SPECIES_CHARCADET                               1324
+#define SPECIES_ARMAROUGE                               1325
+#define SPECIES_CERULEDGE                               1326
+#define SPECIES_TADBULB                                 1327
+#define SPECIES_BELLIBOLT                               1328
+#define SPECIES_WATTREL                                 1329
+#define SPECIES_KILOWATTREL                             1330
+#define SPECIES_MASCHIFF                                1331
+#define SPECIES_MABOSSTIFF                              1332
+#define SPECIES_SHROODLE                                1333
+#define SPECIES_GRAFAIAI                                1334
+#define SPECIES_BRAMBLIN                                1335
+#define SPECIES_BRAMBLEGHAST                            1336
+#define SPECIES_TOEDSCOOL                               1337
+#define SPECIES_TOEDSCRUEL                              1338
+#define SPECIES_KLAWF                                   1339
+#define SPECIES_CAPSAKID                                1340
+#define SPECIES_SCOVILLAIN                              1341
+#define SPECIES_RELLOR                                  1342
+#define SPECIES_RABSCA                                  1343
+#define SPECIES_FLITTLE                                 1344
+#define SPECIES_ESPATHRA                                1345
+#define SPECIES_TINKATINK                               1346
+#define SPECIES_TINKATUFF                               1347
+#define SPECIES_TINKATON                                1348
+#define SPECIES_WIGLETT                                 1349
+#define SPECIES_WUGTRIO                                 1350
+#define SPECIES_BOMBIRDIER                              1351
+#define SPECIES_FINIZEN                                 1352
+#define SPECIES_PALAFIN                                 SPECIES_PALAFIN_ZERO
+#define SPECIES_PALAFIN_ZERO                            1353
+#define SPECIES_PALAFIN_HERO                            1354
+#define SPECIES_VAROOM                                  1355
+#define SPECIES_REVAVROOM                               1356
+#define SPECIES_CYCLIZAR                                1357
+#define SPECIES_ORTHWORM                                1358
+#define SPECIES_GLIMMET                                 1359
+#define SPECIES_GLIMMORA                                1360
+#define SPECIES_GREAVARD                                1361
+#define SPECIES_HOUNDSTONE                              1362
+#define SPECIES_FLAMIGO                                 1363
+#define SPECIES_CETODDLE                                1364
+#define SPECIES_CETITAN                                 1365
+#define SPECIES_VELUZA                                  1366
+#define SPECIES_DONDOZO                                 1367
+#define SPECIES_TATSUGIRI                               SPECIES_TATSUGIRI_CURLY
+#define SPECIES_TATSUGIRI_CURLY                         1368
+#define SPECIES_TATSUGIRI_DROOPY                        1369
+#define SPECIES_TATSUGIRI_STRETCHY                      1370
+#define SPECIES_ANNIHILAPE                              1371
+#define SPECIES_CLODSIRE                                1372
+#define SPECIES_FARIGIRAF                               1373
+#define SPECIES_DUDUNSPARCE                             SPECIES_DUDUNSPARCE_TWO_SEGMENT
+#define SPECIES_DUDUNSPARCE_TWO_SEGMENT                 1374
+#define SPECIES_DUDUNSPARCE_THREE_SEGMENT               1375
+#define SPECIES_KINGAMBIT                               1376
+#define SPECIES_GREAT_TUSK                              1377
+#define SPECIES_SCREAM_TAIL                             1378
+#define SPECIES_BRUTE_BONNET                            1379
+#define SPECIES_FLUTTER_MANE                            1380
+#define SPECIES_SLITHER_WING                            1381
+#define SPECIES_SANDY_SHOCKS                            1382
+#define SPECIES_IRON_TREADS                             1383
+#define SPECIES_IRON_BUNDLE                             1384
+#define SPECIES_IRON_HANDS                              1385
+#define SPECIES_IRON_JUGULIS                            1386
+#define SPECIES_IRON_MOTH                               1387
+#define SPECIES_IRON_THORNS                             1388
+#define SPECIES_FRIGIBAX                                1389
+#define SPECIES_ARCTIBAX                                1390
+#define SPECIES_BAXCALIBUR                              1391
+#define SPECIES_GIMMIGHOUL                              SPECIES_GIMMIGHOUL_CHEST
+#define SPECIES_GIMMIGHOUL_CHEST                        1392
+#define SPECIES_GIMMIGHOUL_ROAMING                      1393
+#define SPECIES_GHOLDENGO                               1394
+#define SPECIES_WO_CHIEN                                1395
+#define SPECIES_CHIEN_PAO                               1396
+#define SPECIES_TING_LU                                 1397
+#define SPECIES_CHI_YU                                  1398
+#define SPECIES_ROARING_MOON                            1399
+#define SPECIES_IRON_VALIANT                            1400
+#define SPECIES_KORAIDON                                1401
+#define SPECIES_MIRAIDON                                1402
+ 
+#define SPECIES_TAUROS_PALDEA_COMBAT                    1403
+#define SPECIES_TAUROS_PALDEA_BLAZE                     1404
+#define SPECIES_TAUROS_PALDEA_AQUA                      1405
+#define SPECIES_WOOPER_PALDEA                           1406
+ 
+#define SPECIES_WALKING_WAKE                            1407
+#define SPECIES_IRON_LEAVES                             1408
+ 
+#define SPECIES_DIPPLIN                                 1409
+#define SPECIES_POLTCHAGEIST                            SPECIES_POLTCHAGEIST_COUNTERFEIT
+#define SPECIES_POLTCHAGEIST_COUNTERFEIT                1410
+#define SPECIES_POLTCHAGEIST_ARTISAN                    1411
+#define SPECIES_SINISTCHA                               SPECIES_SINISTCHA_UNREMARKABLE
+#define SPECIES_SINISTCHA_UNREMARKABLE                  1412
+#define SPECIES_SINISTCHA_MASTERPIECE                   1413
+#define SPECIES_OKIDOGI                                 1414
+#define SPECIES_MUNKIDORI                               1415
+#define SPECIES_FEZANDIPITI                             1416
+#define SPECIES_OGERPON                                 SPECIES_OGERPON_TEAL
+#define SPECIES_OGERPON_TEAL                            1417
+#define SPECIES_OGERPON_WELLSPRING                      1418
+#define SPECIES_OGERPON_HEARTHFLAME                     1419
+#define SPECIES_OGERPON_CORNERSTONE                     1420
+#define SPECIES_OGERPON_TEAL_TERA                       1421
+#define SPECIES_OGERPON_WELLSPRING_TERA                 1422
+#define SPECIES_OGERPON_HEARTHFLAME_TERA                1423
+#define SPECIES_OGERPON_CORNERSTONE_TERA                1424
+#define SPECIES_URSALUNA_BLOODMOON                      1425
+ 
+#define SPECIES_ARCHALUDON                              1426
+#define SPECIES_HYDRAPPLE                               1427
+#define SPECIES_GOUGING_FIRE                            1428
+#define SPECIES_RAGING_BOLT                             1429
+#define SPECIES_IRON_BOULDER                            1430
+#define SPECIES_IRON_CROWN                              1431
+#define SPECIES_TERAPAGOS                               SPECIES_TERAPAGOS_NORMAL
+#define SPECIES_TERAPAGOS_NORMAL                        1432
+#define SPECIES_TERAPAGOS_TERASTAL                      1433
+#define SPECIES_TERAPAGOS_STELLAR                       1434
+#define SPECIES_PECHARUNT                               1435
+#define SPECIES_LUGIA_SHADOW                            1436
+#define SPECIES_MOTHIM_SANDY                            1437
+#define SPECIES_MOTHIM_TRASH                            1438
+#define SPECIES_SCATTERBUG_POLAR                        1439
+#define SPECIES_SCATTERBUG_TUNDRA                       1440
+#define SPECIES_SCATTERBUG_CONTINENTAL                  1441
+#define SPECIES_SCATTERBUG_GARDEN                       1442
+#define SPECIES_SCATTERBUG_ELEGANT                      1443
+#define SPECIES_SCATTERBUG_MEADOW                       1444
+#define SPECIES_SCATTERBUG_MODERN                       1445
+#define SPECIES_SCATTERBUG_MARINE                       1446
+#define SPECIES_SCATTERBUG_ARCHIPELAGO                  1447
+#define SPECIES_SCATTERBUG_HIGH_PLAINS                  1448
+#define SPECIES_SCATTERBUG_SANDSTORM                    1449
+#define SPECIES_SCATTERBUG_RIVER                        1450
+#define SPECIES_SCATTERBUG_MONSOON                      1451
+#define SPECIES_SCATTERBUG_SAVANNA                      1452
+#define SPECIES_SCATTERBUG_SUN                          1453
+#define SPECIES_SCATTERBUG_OCEAN                        1454
+#define SPECIES_SCATTERBUG_JUNGLE                       1455
+#define SPECIES_SCATTERBUG_FANCY                        1456
+#define SPECIES_SCATTERBUG_POKEBALL                     1457
+#define SPECIES_SPEWPA_POLAR                            1458
+#define SPECIES_SPEWPA_TUNDRA                           1459
+#define SPECIES_SPEWPA_CONTINENTAL                      1460
+#define SPECIES_SPEWPA_GARDEN                           1461
+#define SPECIES_SPEWPA_ELEGANT                          1462
+#define SPECIES_SPEWPA_MEADOW                           1463
+#define SPECIES_SPEWPA_MODERN                           1464
+#define SPECIES_SPEWPA_MARINE                           1465
+#define SPECIES_SPEWPA_ARCHIPELAGO                      1466
+#define SPECIES_SPEWPA_HIGH_PLAINS                      1467
+#define SPECIES_SPEWPA_SANDSTORM                        1468
+#define SPECIES_SPEWPA_RIVER                            1469
+#define SPECIES_SPEWPA_MONSOON                          1470
+#define SPECIES_SPEWPA_SAVANNA                          1471
+#define SPECIES_SPEWPA_SUN                              1472
+#define SPECIES_SPEWPA_OCEAN                            1473
+#define SPECIES_SPEWPA_JUNGLE                           1474
+#define SPECIES_SPEWPA_FANCY                            1475
+#define SPECIES_SPEWPA_POKEBALL                         1476
+#define SPECIES_RATICATE_ALOLA_TOTEM                    1477
+#define SPECIES_GUMSHOOS_TOTEM                          1478
+#define SPECIES_VIKAVOLT_TOTEM                          1479
+#define SPECIES_LURANTIS_TOTEM                          1480
+#define SPECIES_SALAZZLE_TOTEM                          1481
+#define SPECIES_MIMIKYU_TOTEM                           SPECIES_MIMIKYU_TOTEM_DISGUISED
+#define SPECIES_MIMIKYU_TOTEM_DISGUISED                 1482
+#define SPECIES_KOMMO_O_TOTEM                           1483
+#define SPECIES_MAROWAK_ALOLA_TOTEM                     1484
+#define SPECIES_RIBOMBEE_TOTEM                          1485
+#define SPECIES_ARAQUANID_TOTEM                         1486
+#define SPECIES_TOGEDEMARU_TOTEM                        1487
+#define SPECIES_PIKACHU_STARTER                         1488
+#define SPECIES_EEVEE_STARTER                           1489
+#define SPECIES_VENUSAUR_GMAX                           1490
+#define SPECIES_BLASTOISE_GMAX                          1491
+#define SPECIES_CHARIZARD_GMAX                          1492
+#define SPECIES_BUTTERFREE_GMAX                         1493
+#define SPECIES_PIKACHU_GMAX                            1494
+#define SPECIES_MEOWTH_GMAX                             1495
+#define SPECIES_MACHAMP_GMAX                            1496
+#define SPECIES_GENGAR_GMAX                             1497
+#define SPECIES_KINGLER_GMAX                            1498
+#define SPECIES_LAPRAS_GMAX                             1499
+#define SPECIES_EEVEE_GMAX                              1500
+#define SPECIES_SNORLAX_GMAX                            1501
+#define SPECIES_GARBODOR_GMAX                           1502
+#define SPECIES_MELMETAL_GMAX                           1503
+#define SPECIES_RILLABOOM_GMAX                          1504
+#define SPECIES_CINDERACE_GMAX                          1505
+#define SPECIES_INTELEON_GMAX                           1506
+#define SPECIES_CORVIKNIGHT_GMAX                        1507
+#define SPECIES_ORBEETLE_GMAX                           1508
+#define SPECIES_DREDNAW_GMAX                            1509
+#define SPECIES_COALOSSAL_GMAX                          1510
+#define SPECIES_FLAPPLE_GMAX                            1511
+#define SPECIES_APPLETUN_GMAX                           1512
+#define SPECIES_SANDACONDA_GMAX                         1513
+#define SPECIES_TOXTRICITY_AMPED_GMAX                   1514
+#define SPECIES_TOXTRICITY_LOW_KEY_GMAX                 1515
+#define SPECIES_CENTISKORCH_GMAX                        1516
+#define SPECIES_HATTERENE_GMAX                          1517
+#define SPECIES_GRIMMSNARL_GMAX                         1518
+#define SPECIES_ALCREMIE_GMAX                           1519
+#define SPECIES_COPPERAJAH_GMAX                         1520
+#define SPECIES_DURALUDON_GMAX                          1521
+#define SPECIES_URSHIFU_SINGLE_STRIKE_GMAX              1522
+#define SPECIES_URSHIFU_GMAX                            SPECIES_URSHIFU_SINGLE_STRIKE_GMAX
+#define SPECIES_URSHIFU_SINGLE_STRIKE_STYLE_GMAX        SPECIES_URSHIFU_SINGLE_STRIKE_GMAX
+#define SPECIES_URSHIFU_RAPID_STRIKE_GMAX               1523
+#define SPECIES_URSHIFU_RAPID_STRIKE_STYLE_GMAX         SPECIES_URSHIFU_RAPID_STRIKE_GMAX
+#define SPECIES_MIMIKYU_BUSTED_TOTEM                    1524
+#define SPECIES_MIMIKYU_TOTEM_BUSTED                    SPECIES_MIMIKYU_BUSTED_TOTEM
+
+#define SPECIES_TEDDIURSA_AZ                            1525
+#define SPECIES_KABUTO_AZ                               1526
+#define SPECIES_KABUTOPS_AZ                             1527
+#define SPECIES_WEEDLE_AZ                               1528
+#define SPECIES_KAKUNA_AZ                               1529
+#define SPECIES_BEEDRILL_AZ                             1530
+#define SPECIES_BEEDRILL_AZ_MEGA                        1531
+#define SPECIES_URSARING_AZ                             1532
+#define SPECIES_URSALUNA_AZ                             1533
+#define SPECIES_GHOSTEON                                1534
+#define SPECIES_VOLTORB_AZ                              1535
+#define SPECIES_ELECTRODE_AZ                            1536
+#define SPECIES_ELECTRODE_AZ_MEGA                       1537
+#define SPECIES_SHROOMISH_AZ                            1538
+#define SPECIES_BRELOOM_AZ                              1539
+
+#define SPECIES_DRUDDIGON_AZ                            1540
+#define SPECIES_DROWZEE_AZ                              1541
+#define SPECIES_HYPNO_AZ                                1542
+#define SPECIES_FLETCHLING_AZ                           1543
+#define SPECIES_FLETCHINDER_AZ                          1544
+#define SPECIES_TALONFLAME_AZ                           1545
+#define SPECIES_ZUBAT_AZ                                1546
+#define SPECIES_GOLBAT_AZ                               1547
+#define SPECIES_CROBAT_AZ                                1548
+#define SPECIES_STARYU_AZ                                1549
+#define SPECIES_STARMIE_AZ                               1550
+#define SPECIES_STARMIE_AZ_MEGA                          1551
+#define SPECIES_BRONZOR_AZ                               1552
+#define SPECIES_BRONZONG_AZ                              1553
+
+#define SPECIES_SLUGMA_AZ                                1554
+#define SPECIES_MAGCARGO_AZ                              1555
+#define SPECIES_WAILMER_AZ                               1556
+#define SPECIES_WAILORD_AZ                               1557
+#define SPECIES_ROGGENROLA_AZ                            1558
+#define SPECIES_BOLDORE_AZ                               1559
+#define SPECIES_GIGALITH_AZ                              1560
+#define SPECIES_GIGALITH_AZ_MEGA                         1561
+#define SPECIES_NATU_AZ                                  1562
+#define SPECIES_XATU_AZ                                  1563
+#define SPECIES_XATU_AZ_MEGA                             1564
+#define SPECIES_LILLIPUP_AZ                              1565
+#define SPECIES_HERDIER_AZ                               1566
+#define SPECIES_STOUTLAND_AZ                             1567
+#define SPECIES_BALTOY_AZ                                1568
+#define SPECIES_CLAYDOL_AZ                               1569
+#define SPECIES_NOSEPASS_AZ                              1570
+#define SPECIES_PROBOPASS_AZ                             1571
+#define SPECIES_TANGELA_AZ                               1572
+#define SPECIES_TANGROWTH_AZ                             1573
+#define SPECIES_MINCCINO_AZ                              1574
+#define SPECIES_CINCCINO_AZ                              1575
+#define SPECIES_SPINARAK_AZ                              1576
+#define SPECIES_ARIADOS_AZ                               1577
+#define SPECIES_SKRELP_AZ                                1578
+#define SPECIES_DRAGALGE_AZ                              1579
+#define SPECIES_ZORUA_AZ                                 1580
+#define SPECIES_ZOROARK_AZ                               1581
+#define SPECIES_MAGIKARP_AZ                              1582
+#define SPECIES_GYARADOS_AZ                              1583
+#define SPECIES_GYARADOS_AZ_MEGA                         1584
+#define SPECIES_GROUNDEON                                1585
+#define SPECIES_STORMEON                                 1586
+#define SPECIES_DRILLEON                                 1587
+#define SPECIES_EITREON                                  1588
+#define SPECIES_JUSTEON                                  1589
+#define SPECIES_MOTHEON                                  1590
+#define SPECIES_GEMEON                                   1591
+#define SPECIES_DREKEON                                  1592
+#define SPECIES_KOFFING_AZ                               1593
+#define SPECIES_WEEZING_AZ                               1594
+#define SPECIES_MACHOP_AZ                                1595
+#define SPECIES_MACHOKE_AZ                               1596
+#define SPECIES_MACHAMP_AZ                               1597
+#define SPECIES_MACHAMP_AZ_MEGA                          1598
+#define SPECIES_SIGILYPH_MEGA                            1599
+#define SPECIES_COFAGRIGUS_MEGA                          1600
+#define SPECIES_GARBODOR_MEGA                            1601
+#define SPECIES_KLINKLANG_MEGA                           1602
+#define SPECIES_BUTTERFREE_MEGA                          1603
+#define SPECIES_JUMPLUFF_MEGA                            1604
+#define SPECIES_MILOTIC_MEGA                             1605
+#define SPECIES_CHIMECHO_MEGA                            1606
+#define SPECIES_TSAREENA_MEGA                            1607
+#define SPECIES_NINETALES_MEGA                           1608
+#define SPECIES_PORYGON_Z_MEGA                           1609
+#define SPECIES_CHESNAUGHT_MEGA                          1610
+#define SPECIES_DELPHOX_MEGA                             1611
+#define SPECIES_GRENINJA_MEGA                            1612
+#define SPECIES_TENTACRUEL_MEGA                          1613
+#define SPECIES_SERPERIOR_MEGA                           1614
+#define SPECIES_EMBOAR_MEGA                              1615
+#define SPECIES_SAMUROTT_MEGA                            1616
+#define SPECIES_DECIDUEYE_MEGA                           1617
+#define SPECIES_INCINEROAR_MEGA                          1618
+#define SPECIES_PRIMARINA_MEGA                           1619
+#define SPECIES_TORTERRA_MEGA                            1620
+#define SPECIES_INFERNAPE_MEGA                           1621
+#define SPECIES_MEGANIUM_MEGA                            1622
+#define SPECIES_TYPHLOSION_MEGA                          1623
+#define SPECIES_FERALIGATR_MEGA                          1624
+#define SPECIES_ONIX_AZ                                  1625
+#define SPECIES_STEELIX_AZ                               1626
+#define SPECIES_STEELIX_AZ_MEGA                          1627
+#define SPECIES_SABLEYE_AZ                               1628
+#define SPECIES_SABLEYE_AZ_MEGA                          1629
+#define SPECIES_LARVESTA_AZ                              1630
+#define SPECIES_VOLCARONA_AZ                             1631
+#define SPECIES_AERODACTYL_AZ                            1632
+#define SPECIES_AERODACTYL_AZ_MEGA                       1633
+#define SPECIES_CUBCHOO_AZ                               1634
+#define SPECIES_BEARTIC_AZ                               1635
+#define SPECIES_BEARTIC_AZ_MEGA                          1636
+#define SPECIES_DRIFLOON_AZ                              1637
+#define SPECIES_DRIFBLIM_AZ                              1638
+#define SPECIES_BONSLY_AZ                                1639
+#define SPECIES_SUDOWOODO_AZ                             1640
+#define SPECIES_EKANS_AZ                                 1641
+#define SPECIES_ARBOK_AZ                                 1642
+
+#define SPECIES_FINNEON_AZ                               1643
+#define SPECIES_LUMINEON_AZ                              1644
+#define SPECIES_GULPIN_AZ                                1645
+#define SPECIES_SWALOT_AZ                                1646
+#define SPECIES_VANILLITE_AZ                             1647
+#define SPECIES_VANILLISH_AZ                             1648
+#define SPECIES_VANILLUXE_AZ                             1649
+
+#define SPECIES_PONYTA_AZ                                1650
+#define SPECIES_RAPIDASH_AZ                              1651
+#define SPECIES_RAPIDASH_AZ_MEGA                         1652
+#define SPECIES_STANTLER_AZ                              1653
+
+#define SPECIES_LUNATONE_AZ                               1654
+
+#define SPECIES_LITWICK_AZ                                1655
+#define SPECIES_LAMPENT_AZ                                1656
+#define SPECIES_CHANDELURE_AZ                             1657
+#define SPECIES_CHANDELURE_AZ_MEGA                        1658
+
+#define SPECIES_SEEL_AZ                                   1659
+#define SPECIES_DEWGONG_AZ                                1660
+
+#define SPECIES_CARVANHA_AZ                               1661
+#define SPECIES_SHARPEDO_AZ                               1662
+#define SPECIES_SHARPEDO_AZ_MEGA                          1663
+
+#define SPECIES_SANDYGAST_AZ                              1664
+#define SPECIES_PALOSSAND_AZ                              1665
+#define SPECIES_GOLETT_AZ                                 1666
+#define SPECIES_GOLURK_AZ                                 1667
+#define SPECIES_GOLURK_AZ_MEGA                            1668
+#define SPECIES_HOOTHOOT_AZ                               1669
+#define SPECIES_NOCTOWL_AZ                                1670
+#define SPECIES_DUCKLETT_AZ                               1671
+#define SPECIES_SWANNA_AZ                                 1672
+#define SPECIES_TIMBURR_AZ                                1673
+#define SPECIES_GURDURR_AZ                                1674
+#define SPECIES_CONKELDURR_AZ                             1675
+#define SPECIES_GLIGAR_AZ                                 1676
+#define SPECIES_GLISCOR_AZ                                1677
+#define SPECIES_GLISCOR_AZ_MEGA                           1678
+#define SPECIES_WOOBAT_AZ                                 1679
+#define SPECIES_SWOOBAT_AZ                                1680
+#define SPECIES_SNORUNT_AZ                                1681
+#define SPECIES_GLALIE_AZ                                 1682
+#define SPECIES_GLALIE_AZ_MEGA                            1683
+#define SPECIES_FROSLASS_AZ                               1684
+#define SPECIES_FROSLASS_AZ_MEGA                          1685
+
+#define SPECIES_MURKROW_AZ                                (SPECIES_FROSLASS_AZ_MEGA + 1)
+#define SPECIES_HONCHKROW_AZ                              (SPECIES_MURKROW_AZ + 1)
+
+#define SPECIES_GEODUDE_AZ                                (SPECIES_HONCHKROW_AZ + 1)
+#define SPECIES_GRAVELER_AZ                               (SPECIES_GEODUDE_AZ + 1)
+#define SPECIES_GOLEM_AZ                                  (SPECIES_GRAVELER_AZ + 1)
+
+#define SPECIES_LAPRAS_AZ                               (SPECIES_GOLEM_AZ + 1)
+
+#define SPECIES_MORELULL_AZ                             (SPECIES_LAPRAS_AZ + 1)
+#define SPECIES_SHIINOTIC_AZ                            (SPECIES_MORELULL_AZ + 1)
+
+#define SPECIES_BULBASAUR_AZ                            (SPECIES_SHIINOTIC_AZ + 1)
+#define SPECIES_IVYSAUR_AZ                              (SPECIES_BULBASAUR_AZ + 1)
+#define SPECIES_VENUSAUR_AZ                             (SPECIES_IVYSAUR_AZ + 1)
+#define SPECIES_VENUSAUR_AZ_MEGA                        (SPECIES_VENUSAUR_AZ + 1)
+
+#define SPECIES_MIMIKYU_AZ_DISGUISED                    (SPECIES_VENUSAUR_AZ_MEGA + 1)
+#define SPECIES_MIMIKYU_AZ_BUSTED                       (SPECIES_MIMIKYU_AZ_DISGUISED + 1)
+#define SPECIES_MIMIKYU_AZ                              SPECIES_MIMIKYU_AZ_DISGUISED
+
+#define SPECIES_GOOMBA                                  (SPECIES_MIMIKYU_AZ_BUSTED + 1)
+
+#define SPECIES_TORPEDO_TED                             (SPECIES_GOOMBA + 1)
+
+#define SPECIES_RELICANTH_AZ                            (SPECIES_TORPEDO_TED + 1)
+#define SPECIES_VELUZA_AZ                               (SPECIES_RELICANTH_AZ + 1)
+#define SPECIES_LUVDISC_AZ                              (SPECIES_VELUZA_AZ + 1)
+#define SPECIES_YAMPER_AZ                               (SPECIES_LUVDISC_AZ + 1)
+#define SPECIES_BOLTUND_AZ                              (SPECIES_YAMPER_AZ + 1)
+#define SPECIES_SAWK_AZ                                 (SPECIES_BOLTUND_AZ + 1)
+#define SPECIES_THROH_AZ                                (SPECIES_SAWK_AZ + 1)
+#define SPECIES_SLUGMA_LL                               (SPECIES_THROH_AZ + 1)
+#define SPECIES_MAGCARGO_LL                             (SPECIES_SLUGMA_LL + 1)
+#define SPECIES_DITTO_AZ                                (SPECIES_MAGCARGO_LL + 1)
+#define SPECIES_MISDREAVUS_AZ                           (SPECIES_DITTO_AZ + 1)
+#define SPECIES_MISMAGIUS_AZ                            (SPECIES_MISDREAVUS_AZ + 1)
+#define SPECIES_RALTS_AZ                                (SPECIES_MISMAGIUS_AZ + 1)
+#define SPECIES_KIRLIA_AZ                               (SPECIES_RALTS_AZ + 1)
+#define SPECIES_GARDEVOIR_AZ                            (SPECIES_KIRLIA_AZ + 1)
+#define SPECIES_GARDEVOIR_AZ_MEGA                       (SPECIES_GARDEVOIR_AZ + 1)
+#define SPECIES_GALLADE_AZ                              (SPECIES_GARDEVOIR_AZ_MEGA + 1)
+#define SPECIES_GALLADE_AZ_MEGA                         (SPECIES_GALLADE_AZ + 1)
+
+#define SPECIES_MARACTUS_AZ                             (SPECIES_GALLADE_AZ_MEGA + 1)
+#define SPECIES_TENTACOOL_AZ                            (SPECIES_MARACTUS_AZ + 1)
+#define SPECIES_TENTACRUEL_AZ                           (SPECIES_TENTACOOL_AZ + 1)
+
+#define SPECIES_SQUIRTLE_AZ                             (SPECIES_TENTACRUEL_AZ + 1)
+#define SPECIES_WARTORTLE_AZ                            (SPECIES_SQUIRTLE_AZ + 1)
+#define SPECIES_BLASTOISE_AZ                            (SPECIES_WARTORTLE_AZ + 1)
+#define SPECIES_BLASTOISE_AZ_MEGA                       (SPECIES_BLASTOISE_AZ + 1)
+
+#define SPECIES_CHARMANDER_AZ                           (SPECIES_BLASTOISE_AZ_MEGA + 1)
+#define SPECIES_CHARMELEON_AZ                           (SPECIES_CHARMANDER_AZ + 1)
+#define SPECIES_CHARIZARD_AZ                            (SPECIES_CHARMELEON_AZ + 1)
+#define SPECIES_CHARIZARD_AZ_MEGA                       (SPECIES_CHARIZARD_AZ + 1)
+
+#define SPECIES_FENNEKIN_AZ                             (SPECIES_CHARIZARD_AZ_MEGA + 1)
+#define SPECIES_BRAIXEN_AZ                              (SPECIES_FENNEKIN_AZ + 1)
+#define SPECIES_DELPHOX_AZ                              (SPECIES_BRAIXEN_AZ + 1)
+
+#define SPECIES_CHIKORITA_AZ                            (SPECIES_DELPHOX_AZ + 1)
+#define SPECIES_BAYLEEF_AZ                              (SPECIES_CHIKORITA_AZ + 1)
+#define SPECIES_MEGANIUM_AZ                             (SPECIES_BAYLEEF_AZ + 1)
+#define SPECIES_SCYTHER_AZ                              (SPECIES_MEGANIUM_AZ + 1)
+#define SPECIES_SCIZOR_AZ                               (SPECIES_SCYTHER_AZ + 1)
+#define SPECIES_SCIZOR_AZ_MEGA                          (SPECIES_SCIZOR_AZ + 1)
+#define SPECIES_PAWNIARD_AZ                             (SPECIES_SCIZOR_AZ_MEGA + 1)
+#define SPECIES_BISHARP_AZ                              (SPECIES_PAWNIARD_AZ + 1)
+#define SPECIES_BISHARP_AZ_MEGA                         (SPECIES_BISHARP_AZ + 1)
+#define SPECIES_SUNKERN_AZ                              (SPECIES_BISHARP_AZ_MEGA + 1)
+#define SPECIES_SUNFLORA_AZ                             (SPECIES_SUNKERN_AZ + 1)
+#define SPECIES_GRIMER_AZ                              (SPECIES_SUNFLORA_AZ + 1)
+#define SPECIES_MUK_AZ                                 (SPECIES_GRIMER_AZ + 1)
+#define SPECIES_PICHU_AZ                               (SPECIES_MUK_AZ + 1)
+#define SPECIES_PIKACHU_AZ                             (SPECIES_PICHU_AZ + 1)
+#define SPECIES_RAICHU_AZ                              (SPECIES_PIKACHU_AZ + 1)
+
+#define SPECIES_BUDEW_AZ                               (SPECIES_RAICHU_AZ + 1)
+#define SPECIES_ROSELIA_AZ                             (SPECIES_BUDEW_AZ + 1)
+#define SPECIES_ROSERADE_AZ                            (SPECIES_ROSELIA_AZ + 1)
+#define SPECIES_WOOPER_AZ                              (SPECIES_ROSERADE_AZ + 1)
+#define SPECIES_QUAGSIRE_AZ                            (SPECIES_WOOPER_AZ + 1)
+#define SPECIES_EMOLGA_AZ                              (SPECIES_QUAGSIRE_AZ + 1)
+#define SPECIES_EMOLGA_AZ_BLAZE_BOOST                  (SPECIES_EMOLGA_AZ + 1)
+#define SPECIES_HEATMOR_AZ                             (SPECIES_EMOLGA_AZ_BLAZE_BOOST + 1)
+#define SPECIES_AIPOM_AZ                               (SPECIES_HEATMOR_AZ + 1)
+#define SPECIES_AMBIPOM_AZ                             (SPECIES_AIPOM_AZ + 1)
+#define SPECIES_BUNEARY_AZ                             (SPECIES_AMBIPOM_AZ + 1)
+#define SPECIES_LOPUNNY_AZ                             (SPECIES_BUNEARY_AZ + 1)
+#define SPECIES_CHIMCHAR_AZ                            (SPECIES_LOPUNNY_AZ + 1)
+#define SPECIES_MONFERNO_AZ                            (SPECIES_CHIMCHAR_AZ + 1)
+#define SPECIES_INFERNAPE_AZ                           (SPECIES_MONFERNO_AZ + 1)
+#define SPECIES_SANDYGAST_LL                           (SPECIES_INFERNAPE_AZ + 1)
+#define SPECIES_PALOSSAND_LL                           (SPECIES_SANDYGAST_LL + 1)
+#define SPECIES_CARVANHA_LL                            (SPECIES_PALOSSAND_LL + 1)
+#define SPECIES_SHARPEDO_LL                            (SPECIES_CARVANHA_LL + 1)
+#define SPECIES_KRABBY_AZ                              (SPECIES_SHARPEDO_LL + 1)
+#define SPECIES_KINGLER_AZ                             (SPECIES_KRABBY_AZ + 1)
+#define SPECIES_SHINX_AZ                               (SPECIES_KINGLER_AZ + 1)
+#define SPECIES_LUXIO_AZ                               (SPECIES_SHINX_AZ + 1)
+#define SPECIES_LUXRAY_AZ                              (SPECIES_LUXIO_AZ + 1)
+#define SPECIES_DEINO_AZ                               (SPECIES_LUXRAY_AZ + 1)
+#define SPECIES_ZWEILOUS_AZ                            (SPECIES_DEINO_AZ + 1)
+#define SPECIES_HYDREIGON_AZ                           (SPECIES_ZWEILOUS_AZ + 1)
+#define SPECIES_CLAUNCHER_AZ                           (SPECIES_HYDREIGON_AZ + 1)
+#define SPECIES_CLAWITZER_AZ                           (SPECIES_CLAUNCHER_AZ + 1)
+#define SPECIES_DRILBUR_AZ                             (SPECIES_CLAWITZER_AZ + 1)
+#define SPECIES_EXCADRILL_AZ                           (SPECIES_DRILBUR_AZ + 1)
+#define SPECIES_SKITTY_AZ                              (SPECIES_EXCADRILL_AZ + 1)
+#define SPECIES_DELCATTY_AZ                            (SPECIES_SKITTY_AZ + 1)
+#define SPECIES_TURTWIG_AZ                             (SPECIES_DELCATTY_AZ + 1)
+#define SPECIES_GROTLE_AZ                              (SPECIES_TURTWIG_AZ + 1)
+#define SPECIES_TORTERRA_AZ                            (SPECIES_GROTLE_AZ + 1)
+#define SPECIES_SNIVY_AZ                               (SPECIES_TORTERRA_AZ + 1)
+#define SPECIES_SERVINE_AZ                             (SPECIES_SNIVY_AZ + 1)
+#define SPECIES_SERPERIOR_AZ                           (SPECIES_SERVINE_AZ + 1)
+#define SPECIES_TOTODILE_AZ                            (SPECIES_SERPERIOR_AZ + 1)
+#define SPECIES_CROCONAW_AZ                            (SPECIES_TOTODILE_AZ + 1)
+#define SPECIES_FERALIGATR_AZ                          (SPECIES_CROCONAW_AZ + 1)
+#define SPECIES_ARIADOS_MEGA                           (SPECIES_FERALIGATR_AZ + 1)
+#define SPECIES_LANTURN_MEGA                           (SPECIES_ARIADOS_MEGA + 1)
+#define SPECIES_MAGCARGO_MEGA                          (SPECIES_LANTURN_MEGA + 1)
+#define SPECIES_LUMINEON_MEGA                          (SPECIES_MAGCARGO_MEGA + 1)
+#define SPECIES_CRESSELIA_AZ                           (SPECIES_LUMINEON_MEGA + 1)
+#define SPECIES_SUNFLORA_AZ_MEGA                       (SPECIES_CRESSELIA_AZ + 1)
+#define SPECIES_YAMASK_LL                              (SPECIES_SUNFLORA_AZ_MEGA + 1)
+#define SPECIES_RUNERIGUS_LL                           (SPECIES_YAMASK_LL + 1)
+#define SPECIES_GEODUDE_LL                             (SPECIES_RUNERIGUS_LL + 1)
+#define SPECIES_GRAVELER_LL                            (SPECIES_GEODUDE_LL + 1)
+#define SPECIES_GOLEM_LL                               (SPECIES_GRAVELER_LL + 1)
+#define SPECIES_BREEZI                                 (SPECIES_GOLEM_LL + 1)
+#define SPECIES_FIDGIT                                 (SPECIES_BREEZI + 1)
+#define SPECIES_VENOMICON                              (SPECIES_FIDGIT + 1)
+#define SPECIES_NOHFACE                                (SPECIES_VENOMICON + 1)
+#define SPECIES_KITSUNOH                               (SPECIES_NOHFACE + 1)
+#define SPECIES_GRIMER_LL                              (SPECIES_KITSUNOH + 1)
+#define SPECIES_MUK_LL                                 (SPECIES_GRIMER_LL + 1)
+#define SPECIES_SANDILE_AZ                             (SPECIES_MUK_LL + 1)
+#define SPECIES_KROKOROK_AZ                            (SPECIES_SANDILE_AZ + 1)
+#define SPECIES_KROOKODILE_AZ                          (SPECIES_KROKOROK_AZ + 1)
+#define SPECIES_NOIBAT_AZ                              (SPECIES_KROOKODILE_AZ + 1)
+#define SPECIES_NOIVERN_AZ                             (SPECIES_NOIBAT_AZ + 1)
+
+#define SPECIES_PENPIN                                  (SPECIES_NOIVERN_AZ + 1)
+#define SPECIES_KUJATTA                                 (SPECIES_PENPIN + 1)
+
+#define SPECIES_BII                                     (SPECIES_KUJATTA + 1)
+
+#define SPECIES_TROIIKA                                 (SPECIES_BII + 1)
+
+#define SPECIES_MONOLYSK                                (SPECIES_TROIIKA + 1)
+
+#define SPECIES_GIBLE_AZ                                (SPECIES_MONOLYSK + 1)
+#define SPECIES_GABITE_AZ                               (SPECIES_GIBLE_AZ + 1)
+#define SPECIES_GARCHOMP_AZ                             (SPECIES_GABITE_AZ + 1)
+
+#define SPECIES_OSTOWAK                                (SPECIES_GARCHOMP_AZ + 1)
+#define SPECIES_OSTOWAK_ALOLA                          (SPECIES_OSTOWAK + 1)
+
+#define SPECIES_KAKTOS                                 (SPECIES_OSTOWAK_ALOLA + 1)
+
+#define SPECIES_MUSEON                                 (SPECIES_KAKTOS + 1)
+
+#define SPECIES_SHUCKLE_AZ                              (SPECIES_MUSEON + 1)
+
+#define SPECIES_MAWILE_AZ                               (SPECIES_SHUCKLE_AZ + 1)
+
+#define SPECIES_HOOTHOOT_LL                             (SPECIES_MAWILE_AZ + 1)
+#define SPECIES_NOCTOWL_LL                              (SPECIES_HOOTHOOT_LL + 1)
+#define SPECIES_ENCHANTOWL                              (SPECIES_NOCTOWL_LL + 1)
+
+#define SPECIES_ARROKUDA_AZ                             (SPECIES_ENCHANTOWL + 1)
+#define SPECIES_BARRASKEWDA_AZ                          (SPECIES_ARROKUDA_AZ + 1)
+
+#define SPECIES_SPINARAK_LL                             (SPECIES_BARRASKEWDA_AZ + 1)
+#define SPECIES_ARIADOS_LL                              (SPECIES_SPINARAK_LL + 1)
+
+#define SPECIES_PORYGONA                                (SPECIES_ARIADOS_LL + 1)
+
+#define SPECIES_CUBONE_ALOLA                            (SPECIES_PORYGONA + 1)
+
+#define SPECIES_PHANPY_AZ                              (SPECIES_CUBONE_ALOLA + 1)
+#define SPECIES_DONPHAN_AZ                             (SPECIES_PHANPY_AZ + 1)
+
+#define SPECIES_ARCHEN_AZ                               (SPECIES_DONPHAN_AZ + 1)
+#define SPECIES_ARCHEOPS_AZ                             (SPECIES_ARCHEN_AZ + 1)
+
+#define SPECIES_SHELLDER_AZ                             (SPECIES_ARCHEOPS_AZ + 1)
+#define SPECIES_CLOYSTER_AZ                             (SPECIES_SHELLDER_AZ + 1)
+
+#define SPECIES_THUNDERPUFF                             (SPECIES_CLOYSTER_AZ + 1)
+
+#define SPECIES_ODDISH_AZ                               (SPECIES_THUNDERPUFF + 1)
+#define SPECIES_GLOOM_AZ                                (SPECIES_ODDISH_AZ + 1)
+#define SPECIES_VILEPLUME_AZ                            (SPECIES_GLOOM_AZ + 1)
+
+#define SPECIES_SWABLU_AZ                               (SPECIES_VILEPLUME_AZ + 1)
+#define SPECIES_ALTARIA_AZ                              (SPECIES_SWABLU_AZ + 1)
+
+#define SPECIES_PHANTUMP_AZ                             (SPECIES_ALTARIA_AZ + 1)
+#define SPECIES_TREVENANT_AZ                            (SPECIES_PHANTUMP_AZ + 1)
+
+#define SPECIES_POLIWAG_AZ                              (SPECIES_TREVENANT_AZ + 1)
+#define SPECIES_POLIWHIRL_AZ                            (SPECIES_POLIWAG_AZ + 1)
+#define SPECIES_POLIWRATH_AZ                            (SPECIES_POLIWHIRL_AZ + 1)
+
+#define SPECIES_PLUSLE_AZ                               (SPECIES_POLIWRATH_AZ + 1)
+
+#define SPECIES_MINUN_AZ                                (SPECIES_PLUSLE_AZ + 1)
+
+#define SPECIES_GEISTUFF                                (SPECIES_MINUN_AZ + 1)
+#define SPECIES_EMBERTUFF                               (SPECIES_GEISTUFF + 1)
+
+#define SPECIES_ABSOL_AZ                                 (SPECIES_EMBERTUFF + 1)
+#define SPECIES_ARON_AZ                                  (SPECIES_ABSOL_AZ + 1)
+#define SPECIES_LAIRON_AZ                                (SPECIES_ARON_AZ + 1)
+#define SPECIES_AGGRON_AZ                                (SPECIES_LAIRON_AZ + 1)
+#define SPECIES_AIPOM_LL                                 (SPECIES_AGGRON_AZ + 1)
+#define SPECIES_AMBIPOM_LL                               (SPECIES_AIPOM_LL + 1)
+
+#define SPECIES_MAREEP_AZ                               (SPECIES_AMBIPOM_LL + 1)
+#define SPECIES_FLAAFFY_AZ                              (SPECIES_MAREEP_AZ + 1)
+#define SPECIES_AMPHAROS_AZ                             (SPECIES_FLAAFFY_AZ + 1)
+
+#define SPECIES_GROWLITHE_AZ                            (SPECIES_AMPHAROS_AZ + 1)
+#define SPECIES_ARCANINE_AZ                             (SPECIES_GROWLITHE_AZ + 1)
+
+#define SPECIES_WEEDLE_LL                               (SPECIES_ARCANINE_AZ + 1)
+#define SPECIES_KAKUNA_LL                               (SPECIES_WEEDLE_LL + 1)
+#define SPECIES_BEEDRILL_LL                             (SPECIES_KAKUNA_LL + 1)
+
+#define SPECIES_BUDEW_LL                               (SPECIES_BEEDRILL_LL + 1)
+#define SPECIES_ROSELIA_LL                               (SPECIES_BUDEW_LL + 1)
+#define SPECIES_ROSERADE_LL                             (SPECIES_ROSELIA_LL + 1)
+
+#define SPECIES_CATERPIE_AZ                               (SPECIES_ROSERADE_LL + 1)
+#define SPECIES_METAPOD_AZ                               (SPECIES_CATERPIE_AZ + 1)
+#define SPECIES_BUTTERFREE_AZ                             (SPECIES_METAPOD_AZ + 1)
+
+#define SPECIES_CHINCHOU_AZ                              (SPECIES_BUTTERFREE_AZ + 1)
+#define SPECIES_LANTURN_AZ                               (SPECIES_CHINCHOU_AZ + 1)
+
+#define SPECIES_DRATINI_AZ                               (SPECIES_LANTURN_AZ + 1)
+#define SPECIES_DRAGONAIR_AZ                             (SPECIES_DRATINI_AZ + 1)
+#define SPECIES_DRAGONITE_AZ                             (SPECIES_DRAGONAIR_AZ + 1)
+
+#define SPECIES_DADANSPARCE                              (SPECIES_DRAGONITE_AZ + 1)
+
+#define SPECIES_ELECTRIKE_AZ                              (SPECIES_DADANSPARCE + 1)
+#define SPECIES_MANECTRIC_AZ                               (SPECIES_ELECTRIKE_AZ + 1)
+
+#define SPECIES_TRAPINCH_AZ                               (SPECIES_MANECTRIC_AZ + 1)
+#define SPECIES_VIBRAVA_AZ                             (SPECIES_TRAPINCH_AZ + 1)
+#define SPECIES_FLYGON_AZ                             (SPECIES_VIBRAVA_AZ + 1)
+
+#define SPECIES_PINECO_AZ                                  (SPECIES_FLYGON_AZ + 1)
+#define SPECIES_FORRETRESS_AZ                              (SPECIES_PINECO_AZ + 1)
+
+#define SPECIES_SENTRET_AZ                                  (SPECIES_FORRETRESS_AZ + 1)
+#define SPECIES_FURRET_AZ                              (SPECIES_SENTRET_AZ + 1)
+
+#define SPECIES_LUNATONE_LL                            (SPECIES_FURRET_AZ + 1)
+#define SPECIES_GLIBURN                                (SPECIES_LUNATONE_LL + 1)
+
+#define SPECIES_MEDITITE_AZ                            (SPECIES_GLIBURN + 1)
+#define SPECIES_MEDICHAM_AZ                            (SPECIES_MEDITITE_AZ + 1)
+#define SPECIES_SOLROCK_AZ                             (SPECIES_MEDICHAM_AZ + 1)
+
+#define SPECIES_POOCHYENA_AZ                            (SPECIES_SOLROCK_AZ + 1)
+#define SPECIES_MIGHTYENA_AZ                            (SPECIES_POOCHYENA_AZ + 1)
+#define SPECIES_PARAS_AZ                                (SPECIES_MIGHTYENA_AZ + 1)
+#define SPECIES_PARASECT_AZ                             (SPECIES_PARAS_AZ + 1)
+
+#define SPECIES_PONYTA_LL                              (SPECIES_PARASECT_AZ + 1)
+#define SPECIES_RAPIDASH_LL                            (SPECIES_PONYTA_LL + 1)
+
+#define SPECIES_PORYGON_AZ                              (SPECIES_RAPIDASH_LL + 1)
+#define SPECIES_PORYGON2_AZ                             (SPECIES_PORYGON_AZ + 1)
+#define SPECIES_PORYGON_Z_AZ                            (SPECIES_PORYGON2_AZ + 1)
+
+#define SPECIES_SANDSHREW_AZ (SPECIES_PORYGON_Z_AZ + 1)
+#define SPECIES_SANDSLASH_AZ (SPECIES_SANDSHREW_AZ + 1)
+#define SPECIES_SCYTHER_LL (SPECIES_SANDSLASH_AZ + 1)
+#define SPECIES_SCIZOR_LL (SPECIES_SCYTHER_LL + 1)
+#define SPECIES_TOGEPI_AZ (SPECIES_SCIZOR_LL + 1)
+#define SPECIES_TOGETIC_AZ (SPECIES_TOGEPI_AZ + 1)
+#define SPECIES_TOGEKISS_AZ (SPECIES_TOGETIC_AZ + 1)
+#define SPECIES_DEDENNE_AZ (SPECIES_TOGEKISS_AZ + 1)
+
+#define SPECIES_FALINKS_AZ (SPECIES_DEDENNE_AZ + 1)
+#define SPECIES_VAROOM_AZ (SPECIES_FALINKS_AZ + 1)
+#define SPECIES_REVAVROOM_AZ (SPECIES_VAROOM_AZ + 1)
+#define SPECIES_TANGELA_LL (SPECIES_REVAVROOM_AZ + 1)
+#define SPECIES_TANGROWTH_LL (SPECIES_TANGELA_LL + 1)
+#define SPECIES_TIMBURR_LL (SPECIES_TANGROWTH_LL + 1)
+#define SPECIES_GURDURR_LL (SPECIES_TIMBURR_LL + 1)
+#define SPECIES_CONKELDURR_LL (SPECIES_GURDURR_LL + 1)
+#define SPECIES_RATTATA_AZ (SPECIES_CONKELDURR_LL + 1)
+#define SPECIES_RATICATE_AZ (SPECIES_RATTATA_AZ + 1)
+#define SPECIES_EMOLGA_LL (SPECIES_RATICATE_AZ + 1)
+#define SPECIES_LITWICK_LL (SPECIES_EMOLGA_LL + 1)
+#define SPECIES_LAMPENT_LL (SPECIES_LITWICK_LL + 1)
+#define SPECIES_CHANDELURE_LL (SPECIES_LAMPENT_LL + 1)
+#define SPECIES_SINISTEA_AZ (SPECIES_CHANDELURE_LL + 1)
+#define SPECIES_POLTEAGEIST_AZ (SPECIES_SINISTEA_AZ + 1)
+#define SPECIES_FEEBAS_AZ (SPECIES_POLTEAGEIST_AZ + 1)
+#define SPECIES_MILOTIC_AZ (SPECIES_FEEBAS_AZ + 1)
+#define SPECIES_JIGGLYPUFF_AZ (SPECIES_MILOTIC_AZ + 1)
+#define SPECIES_WIGGLYTUFF_AZ (SPECIES_JIGGLYPUFF_AZ + 1)
+#define SPECIES_STARYU_LL (SPECIES_WIGGLYTUFF_AZ + 1)
+#define SPECIES_STARMIE_LL (SPECIES_STARYU_LL + 1)
+#define SPECIES_TROPIUS_AZ (SPECIES_STARMIE_LL + 1)
+#define SPECIES_EGG (SPECIES_TROPIUS_AZ + 1)
+
+#define NUM_SPECIES SPECIES_EGG
+
+#define SPECIES_SHINY_TAG 5000
+
+#include "constants/custom_species.h"
+
+#endif   
