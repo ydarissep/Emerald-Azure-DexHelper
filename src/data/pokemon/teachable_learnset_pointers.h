@@ -2,6 +2,7 @@
 #define GUARD_TEACHABLE_LEARNSET_POINTERS_H
 
 #include "constants/species.h"
+#include "teachable_learnsets.h"
 
 const u16 *const gTeachableLearnsets[NUM_SPECIES] =
 {
