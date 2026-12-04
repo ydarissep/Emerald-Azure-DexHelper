@@ -1496,15 +1496,15 @@
 #define SPECIES_IRON_VALIANT                            1400
 #define SPECIES_KORAIDON                                1401
 #define SPECIES_MIRAIDON                                1402
- 
+
 #define SPECIES_TAUROS_PALDEA_COMBAT                    1403
 #define SPECIES_TAUROS_PALDEA_BLAZE                     1404
 #define SPECIES_TAUROS_PALDEA_AQUA                      1405
 #define SPECIES_WOOPER_PALDEA                           1406
- 
+
 #define SPECIES_WALKING_WAKE                            1407
 #define SPECIES_IRON_LEAVES                             1408
- 
+
 #define SPECIES_DIPPLIN                                 1409
 #define SPECIES_POLTCHAGEIST                            SPECIES_POLTCHAGEIST_COUNTERFEIT
 #define SPECIES_POLTCHAGEIST_COUNTERFEIT                1410
@@ -1525,7 +1525,7 @@
 #define SPECIES_OGERPON_HEARTHFLAME_TERA                1423
 #define SPECIES_OGERPON_CORNERSTONE_TERA                1424
 #define SPECIES_URSALUNA_BLOODMOON                      1425
- 
+
 #define SPECIES_ARCHALUDON                              1426
 #define SPECIES_HYDRAPPLE                               1427
 #define SPECIES_GOUGING_FIRE                            1428
@@ -2117,12 +2117,11 @@
 #define SPECIES_STARYU_LL (SPECIES_WIGGLYTUFF_AZ + 1)
 #define SPECIES_STARMIE_LL (SPECIES_STARYU_LL + 1)
 #define SPECIES_TROPIUS_AZ (SPECIES_STARMIE_LL + 1)
-#define SPECIES_EGG (SPECIES_TROPIUS_AZ + 1)
+#define SPECIES_MOLLUX (SPECIES_TROPIUS_AZ + 1)
+#define SPECIES_EGG (SPECIES_MOLLUX + 1)
 
 #define NUM_SPECIES SPECIES_EGG
 
 #define SPECIES_SHINY_TAG 5000
 
-#include "constants/custom_species.h"
-
-#endif   
+#endif

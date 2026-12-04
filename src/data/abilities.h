@@ -2584,7 +2584,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .aiRating = 5,
     },
 
-[ABILITY_GALLOP] =
+    [ABILITY_GALLOP] =
     {
         .name = _("Gallop"),
         .description = COMPOUND_STRING("Adds 30 power when\nmoving first."),
@@ -3323,7 +3323,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .description = COMPOUND_STRING("Late attacks gain\nSTAB and drain HP."), .aiRating = 9,
     },
 
-    [ABILITY_TUNNELER] = { .name = _("Tunneler"), .description = COMPOUND_STRING("Vanish moves gain 30 power\nand strike in one turn."), .aiRating = 8, },
+    [ABILITY_TUNNELER] = { .name = _("Tunneler"), .description = COMPOUND_STRING("Vanish: +30, +1, instant.\n1/3 recoil; attacks only."), .aiRating = 8, },
     [ABILITY_APPLE_TIME] = { .name = _("Apple Time"), .description = COMPOUND_STRING("Sun boosts Attack\nand Sp. Def by 20%."), .aiRating = 8, },
     [ABILITY_CASTLING] = { .name = _("Castling"), .description = COMPOUND_STRING("Defense rises on entry.\nAlways acts last."), .aiRating = 8, },
     [ABILITY_ICBM_GAMBIT] = { .name = _("ICBM Gambit"), .description = COMPOUND_STRING("Attack rises each turn;\ndefenses fall."), .aiRating = 8, },
@@ -3430,6 +3430,21 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .name = _("Sharp Spines"),
         .description = COMPOUND_STRING("Contact hurts and\nmay poison the foe."),
         .aiRating = 7,
+    },
+    [ABILITY_LAVA_LAMP] = {
+        .name = _("Lava Lamp"),
+        .description = COMPOUND_STRING("Fire/Poison hits may burn\nor poison. Hits them harder."),
+        .aiRating = 8,
+    },
+    [ABILITY_BLACKOUT] = {
+        .name = _("Blackout"),
+        .description = COMPOUND_STRING("Dark/Electric hits ignore\nfoes' raised defenses."),
+        .aiRating = 7,
+    },
+    [ABILITY_ELECTRIC_GLARE] = {
+        .name = _("Electric Glare"),
+        .description = COMPOUND_STRING("Drops Atk on entry. If\nalready down, paralyzes."),
+        .aiRating = 8,
     },
     [ABILITY_FLOWERY_WIND] = {
         .name = _("Flowery Wind"),

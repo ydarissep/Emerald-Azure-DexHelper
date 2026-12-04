@@ -47,8 +47,8 @@ static const u16 sVenusaurAzFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
-#endif  
+#endif
+#endif
 
 #if P_FAMILY_CHARMANDER
 static const u16 sCharizardFormSpeciesIdTable[] = {
@@ -71,8 +71,8 @@ static const u16 sCharizardAzFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
-#endif  
+#endif
+#endif
 
 #if P_FAMILY_SQUIRTLE
 static const u16 sBlastoiseFormSpeciesIdTable[] = {
@@ -94,8 +94,8 @@ static const u16 sBlastoiseAzFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
-#endif  
+#endif
+#endif
 
 #if P_FAMILY_CATERPIE
 static const u16 sCaterpieFormSpeciesIdTable[] = {
@@ -119,7 +119,7 @@ static const u16 sButterfreeFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_WEEDLE
 static const u16 sWeedleFormSpeciesIdTable[] = {
@@ -156,7 +156,17 @@ static const u16 sBeedrillFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#if P_REGIONAL_FORMS
+static const u16 sBeedrillAZFormSpeciesIdTable[] = {
+    SPECIES_BEEDRILL_AZ,
+#if P_MEGA_EVOLUTIONS
+    SPECIES_BEEDRILL_AZ_MEGA,
+#endif
+    FORM_SPECIES_END,
+};
+#endif
+
+#endif
 #if P_FAMILY_SHROOMISH
 static const u16 sShroomishFormSpeciesIdTable[] = {
     SPECIES_SHROOMISH,
@@ -171,7 +181,7 @@ static const u16 sBreloomFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_MORELULL
 static const u16 sMorelullFormSpeciesIdTable[] = {
@@ -187,7 +197,7 @@ static const u16 sShiinoticFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_ZUBAT
 static const u16 sZubatFormSpeciesIdTable[] = {
@@ -211,8 +221,8 @@ static const u16 sCrobatFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
-#endif  
+#endif
+#endif
 
 #if P_FAMILY_PIDGEY
 static const u16 sPidgeotFormSpeciesIdTable[] = {
@@ -222,7 +232,7 @@ static const u16 sPidgeotFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_RATTATA
 static const u16 sRattataFormSpeciesIdTable[] = {
@@ -243,7 +253,7 @@ static const u16 sRaticateFormSpeciesIdTable[] = {
     SPECIES_RATICATE_AZ,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_EKANS
 static const u16 sEkansFormSpeciesIdTable[] = {
@@ -255,7 +265,7 @@ static const u16 sArbokFormSpeciesIdTable[] = {
     SPECIES_ARBOK,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_PIKACHU
 #if P_GEN_2_CROSS_EVOS
@@ -265,7 +275,7 @@ static const u16 sPichuFormSpeciesIdTable[] = {
     SPECIES_PICHU_AZ,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 static const u16 sPikachuFormSpeciesIdTable[] = {
     SPECIES_PIKACHU,
@@ -306,7 +316,7 @@ static const u16 sRaichuFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_ROSELIA
 #if P_GEN_4_CROSS_EVOS
@@ -316,7 +326,7 @@ static const u16 sBudewFormSpeciesIdTable[] = {
     SPECIES_BUDEW_AZ,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 static const u16 sRoseliaFormSpeciesIdTable[] = {
     SPECIES_ROSELIA,
@@ -332,8 +342,8 @@ static const u16 sRoseradeFormSpeciesIdTable[] = {
     SPECIES_ROSERADE_AZ,
     FORM_SPECIES_END,
 };
-#endif  
-#endif  
+#endif
+#endif
 
 #if P_FAMILY_SANDSHREW
 static const u16 sSandshrewFormSpeciesIdTable[] = {
@@ -353,7 +363,7 @@ static const u16 sSandslashFormSpeciesIdTable[] = {
     SPECIES_SANDSLASH_AZ,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_VULPIX
 static const u16 sVulpixFormSpeciesIdTable[] = {
@@ -374,7 +384,7 @@ static const u16 sNinetalesFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_DIGLETT
 static const u16 sDiglettFormSpeciesIdTable[] = {
@@ -392,7 +402,7 @@ static const u16 sDugtrioFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_MEOWTH
 static const u16 sMeowthFormSpeciesIdTable[] = {
@@ -416,7 +426,7 @@ static const u16 sPersianFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_GROWLITHE
 static const u16 sGrowlitheFormSpeciesIdTable[] = {
@@ -440,7 +450,7 @@ static const u16 sArcanineFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_ABRA
 static const u16 sAlakazamFormSpeciesIdTable[] = {
@@ -450,7 +460,7 @@ static const u16 sAlakazamFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_MACHOP
 static const u16 sMachampFormSpeciesIdTable[] = {
@@ -464,7 +474,7 @@ static const u16 sMachampFormSpeciesIdTable[] = {
 static const u16 sMachampAzFormSpeciesIdTable[] = {
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_TENTACOOL
 static const u16 sTentacruelFormSpeciesIdTable[] = {
@@ -474,7 +484,7 @@ static const u16 sTentacruelFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_GEODUDE
 static const u16 sGeodudeFormSpeciesIdTable[] = {
@@ -503,7 +513,7 @@ static const u16 sGolemFormSpeciesIdTable[] = {
     SPECIES_GOLEM_LL,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_PONYTA
 static const u16 sPonytaFormSpeciesIdTable[] = {
@@ -529,7 +539,7 @@ static const u16 sRapidashFormSpeciesIdTable[] = {
     SPECIES_RAPIDASH_LL,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_SLOWPOKE
 static const u16 sSlowpokeFormSpeciesIdTable[] = {
@@ -559,8 +569,8 @@ static const u16 sSlowkingFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
-#endif  
+#endif
+#endif
 
 #if P_FAMILY_FARFETCHD
 static const u16 sFarfetchdFormSpeciesIdTable[] = {
@@ -570,7 +580,7 @@ static const u16 sFarfetchdFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_GRIMER
 static const u16 sGrimerFormSpeciesIdTable[] = {
@@ -590,7 +600,7 @@ static const u16 sMukFormSpeciesIdTable[] = {
     SPECIES_MUK_LL,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_GASTLY
 static const u16 sGengarFormSpeciesIdTable[] = {
@@ -603,7 +613,7 @@ static const u16 sGengarFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_ONIX
 static const u16 sOnixFormSpeciesIdTable[] = {
@@ -621,7 +631,7 @@ static const u16 sSteelixFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_REGIONAL_FORMS
 static const u16 sSteelixAzFormSpeciesIdTable[] = {
@@ -629,8 +639,8 @@ static const u16 sSteelixAzFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
-#endif  
+#endif
+#endif
 
 #if P_FAMILY_KRABBY
 static const u16 sKrabbyFormSpeciesIdTable[] = {
@@ -651,7 +661,7 @@ static const u16 sKinglerFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_VOLTORB
 static const u16 sVoltorbFormSpeciesIdTable[] = {
@@ -675,7 +685,7 @@ static const u16 sElectrodeFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_EXEGGCUTE
 static const u16 sExeggutorFormSpeciesIdTable[] = {
@@ -685,7 +695,7 @@ static const u16 sExeggutorFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_CUBONE
 static const u16 sMarowakFormSpeciesIdTable[] = {
@@ -696,7 +706,7 @@ static const u16 sMarowakFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_KOFFING
 static const u16 sKoffingFormSpeciesIdTable[] = {
@@ -715,7 +725,7 @@ static const u16 sWeezingFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_KANGASKHAN
 static const u16 sKangaskhanFormSpeciesIdTable[] = {
@@ -725,7 +735,7 @@ static const u16 sKangaskhanFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 static const u16 sTropiusFormSpeciesIdTable[] = { SPECIES_TROPIUS, SPECIES_TROPIUS_AZ, FORM_SPECIES_END };
 
@@ -747,7 +757,7 @@ static const u16 sStarmieFormSpeciesIdTable[] = {
     SPECIES_STARMIE_LL,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_MR_MIME
 static const u16 sMrMimeFormSpeciesIdTable[] = {
@@ -757,7 +767,7 @@ static const u16 sMrMimeFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_SCYTHER
 #if P_GEN_2_CROSS_EVOS
@@ -777,8 +787,8 @@ static const u16 sScizorAzFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
-#endif  
+#endif
+#endif
 
 #if P_FAMILY_PAWNIARD
 static const u16 sBisharpAzFormSpeciesIdTable[] = {
@@ -788,7 +798,7 @@ static const u16 sBisharpAzFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_SUNKERN
 static const u16 sSunfloraAzFormSpeciesIdTable[] = {
@@ -798,7 +808,7 @@ static const u16 sSunfloraAzFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_PINSIR
 static const u16 sPinsirFormSpeciesIdTable[] = {
@@ -808,7 +818,7 @@ static const u16 sPinsirFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_TAUROS
 static const u16 sTaurosFormSpeciesIdTable[] = {
@@ -820,7 +830,7 @@ static const u16 sTaurosFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_MAGIKARP
 static const u16 sGyaradosFormSpeciesIdTable[] = {
@@ -835,8 +845,8 @@ static const u16 sGyaradosFormSpeciesIdTable[] = {
 static const u16 sGyaradosAzFormSpeciesIdTable[] = {
     FORM_SPECIES_END,
 };
-#endif  
-#endif  
+#endif
+#endif
 
 #if P_FAMILY_CARVANHA
 #if P_REGIONAL_FORMS
@@ -845,18 +855,30 @@ static const u16 sCarvanhaAZFormSpeciesIdTable[] = {
 };
 
 static const u16 sSharpedoAZFormSpeciesIdTable[] = {
+    SPECIES_SHARPEDO_AZ,
+#if P_MEGA_EVOLUTIONS
+    SPECIES_SHARPEDO_AZ_MEGA,
+#endif
     FORM_SPECIES_END,
 };
 
 static const u16 sGolurkAZFormSpeciesIdTable[] = {
+    SPECIES_GOLURK_AZ,
+#if P_MEGA_EVOLUTIONS
+    SPECIES_GOLURK_AZ_MEGA,
+#endif
     FORM_SPECIES_END,
 };
 
 static const u16 sGliscorAZFormSpeciesIdTable[] = {
+    SPECIES_GLISCOR_AZ,
+#if P_MEGA_EVOLUTIONS
+    SPECIES_GLISCOR_AZ_MEGA,
+#endif
     FORM_SPECIES_END,
 };
-#endif  
-#endif  
+#endif
+#endif
 
 #if P_FAMILY_LAPRAS
 static const u16 sLaprasFormSpeciesIdTable[] = {
@@ -866,7 +888,7 @@ static const u16 sLaprasFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_EEVEE
 static const u16 sEeveeFormSpeciesIdTable[] = {
@@ -877,7 +899,7 @@ static const u16 sEeveeFormSpeciesIdTable[] = {
     SPECIES_EEVEE_STARTER,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_AERODACTYL
 static const u16 sAerodactylFormSpeciesIdTable[] = {
@@ -902,8 +924,8 @@ static const u16 sAerodactylAzFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
-#endif  
+#endif
+#endif
 
 #if P_FAMILY_SNORLAX
 static const u16 sSnorlaxFormSpeciesIdTable[] = {
@@ -913,7 +935,7 @@ static const u16 sSnorlaxFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_PORYGON
 static const u16 sPorygonZFormSpeciesIdTable[] = {
@@ -924,7 +946,7 @@ static const u16 sPorygonZFormSpeciesIdTable[] = {
     SPECIES_PORYGON_Z_AZ,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_ARTICUNO
 static const u16 sArticunoFormSpeciesIdTable[] = {
@@ -934,7 +956,7 @@ static const u16 sArticunoFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_ZAPDOS
 static const u16 sZapdosFormSpeciesIdTable[] = {
@@ -944,7 +966,7 @@ static const u16 sZapdosFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_MOLTRES
 static const u16 sMoltresFormSpeciesIdTable[] = {
@@ -954,7 +976,7 @@ static const u16 sMoltresFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_MEWTWO
 static const u16 sMewtwoFormSpeciesIdTable[] = {
@@ -965,7 +987,7 @@ static const u16 sMewtwoFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_CHIKORITA
 static const u16 sMeganiumFormSpeciesIdTable[] = {
@@ -975,7 +997,7 @@ static const u16 sMeganiumFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_CYNDAQUIL
 static const u16 sTyphlosionFormSpeciesIdTable[] = {
@@ -988,7 +1010,7 @@ static const u16 sTyphlosionFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_TOTODILE
 static const u16 sTotodileFormSpeciesIdTable[] = {
@@ -1011,7 +1033,7 @@ static const u16 sFeraligatrFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_MAREEP
 static const u16 sAmpharosFormSpeciesIdTable[] = {
@@ -1024,7 +1046,7 @@ static const u16 sAmpharosFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_SUDOWOODO
 static const u16 sBonslyFormSpeciesIdTable[] = {
@@ -1040,7 +1062,7 @@ static const u16 sSudowoodoFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_HOPPIP
 static const u16 sJumpluffFormSpeciesIdTable[] = {
@@ -1050,7 +1072,7 @@ static const u16 sJumpluffFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_WOOPER
 static const u16 sWooperFormSpeciesIdTable[] = {
@@ -1060,7 +1082,7 @@ static const u16 sWooperFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_UNOWN
 static const u16 sUnownFormSpeciesIdTable[] = {
@@ -1094,7 +1116,7 @@ static const u16 sUnownFormSpeciesIdTable[] = {
     SPECIES_UNOWN_QUESTION,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_DUNSPARCE
 static const u16 sDudunsparceFormSpeciesIdTable[] = {
@@ -1102,7 +1124,7 @@ static const u16 sDudunsparceFormSpeciesIdTable[] = {
     SPECIES_DUDUNSPARCE_THREE_SEGMENT,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_QWILFISH
 static const u16 sQwilfishFormSpeciesIdTable[] = {
@@ -1112,7 +1134,7 @@ static const u16 sQwilfishFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_HERACROSS
 static const u16 sHeracrossFormSpeciesIdTable[] = {
@@ -1122,7 +1144,7 @@ static const u16 sHeracrossFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_SNEASEL
 static const u16 sSneaselFormSpeciesIdTable[] = {
@@ -1132,7 +1154,7 @@ static const u16 sSneaselFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_KABUTO
 static const u16 sKabutoFormSpeciesIdTable[] = {
@@ -1148,7 +1170,7 @@ static const u16 sKabutopsFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_TEDDIURSA
 static const u16 sTeddiursaFormSpeciesIdTable[] = {
@@ -1172,7 +1194,7 @@ static const u16 sUrsalunaFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_CORSOLA
 static const u16 sCorsolaFormSpeciesIdTable[] = {
@@ -1182,7 +1204,7 @@ static const u16 sCorsolaFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_HOUNDOUR
 static const u16 sHoundoomFormSpeciesIdTable[] = {
@@ -1192,7 +1214,7 @@ static const u16 sHoundoomFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_LARVITAR
 static const u16 sTyranitarFormSpeciesIdTable[] = {
@@ -1202,7 +1224,7 @@ static const u16 sTyranitarFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_TREECKO
 static const u16 sSceptileFormSpeciesIdTable[] = {
@@ -1212,7 +1234,7 @@ static const u16 sSceptileFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_TORCHIC
 static const u16 sBlazikenFormSpeciesIdTable[] = {
@@ -1222,7 +1244,7 @@ static const u16 sBlazikenFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_MUDKIP
 static const u16 sSwampertFormSpeciesIdTable[] = {
@@ -1232,7 +1254,7 @@ static const u16 sSwampertFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_ZIGZAGOON
 static const u16 sZigzagoonFormSpeciesIdTable[] = {
@@ -1250,7 +1272,7 @@ static const u16 sLinooneFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_RALTS
 static const u16 sGardevoirFormSpeciesIdTable[] = {
@@ -1289,8 +1311,8 @@ static const u16 sGalladeAzFormSpeciesIdTable[] = {
     FORM_SPECIES_END,
 };
 #endif
-#endif  
-#endif  
+#endif
+#endif
 
 #if P_FAMILY_SABLEYE
 static const u16 sSableyeFormSpeciesIdTable[] = {
@@ -1307,8 +1329,8 @@ static const u16 sSableyeAzFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
-#endif  
+#endif
+#endif
 
 #if P_FAMILY_MAWILE
 static const u16 sMawileFormSpeciesIdTable[] = {
@@ -1321,7 +1343,7 @@ static const u16 sMawileFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_ARON
 static const u16 sAggronFormSpeciesIdTable[] = {
@@ -1334,7 +1356,7 @@ static const u16 sAggronFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_MEDITITE
 static const u16 sMedichamFormSpeciesIdTable[] = {
@@ -1345,7 +1367,7 @@ static const u16 sMedichamFormSpeciesIdTable[] = {
     SPECIES_MEDICHAM_AZ,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_ELECTRIKE
 static const u16 sManectricFormSpeciesIdTable[] = {
@@ -1356,7 +1378,7 @@ static const u16 sManectricFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_CARVANHA
 static const u16 sCarvanhaFormSpeciesIdTable[] = {
@@ -1377,7 +1399,7 @@ static const u16 sSharpedoFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_NUMEL
 static const u16 sCameruptFormSpeciesIdTable[] = {
@@ -1387,7 +1409,7 @@ static const u16 sCameruptFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_SWABLU
 static const u16 sAltariaFormSpeciesIdTable[] = {
@@ -1400,7 +1422,7 @@ static const u16 sAltariaFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_FEEBAS
 static const u16 sMiloticFormSpeciesIdTable[] = {
@@ -1411,7 +1433,7 @@ static const u16 sMiloticFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_CASTFORM
 static const u16 sCastformFormSpeciesIdTable[] = {
@@ -1421,7 +1443,7 @@ static const u16 sCastformFormSpeciesIdTable[] = {
     SPECIES_CASTFORM_SNOWY,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_SHUPPET
 static const u16 sBanetteFormSpeciesIdTable[] = {
@@ -1431,7 +1453,7 @@ static const u16 sBanetteFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_CHIMECHO
 static const u16 sChimechoFormSpeciesIdTable[] = {
@@ -1441,7 +1463,7 @@ static const u16 sChimechoFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_ABSOL
 static const u16 sAbsolFormSpeciesIdTable[] = {
@@ -1454,7 +1476,7 @@ static const u16 sAbsolFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_SNORUNT
 static const u16 sGlalieFormSpeciesIdTable[] = {
@@ -1480,8 +1502,8 @@ static const u16 sFroslassAzFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
-#endif  
+#endif
+#endif
 
 #if P_FAMILY_BAGON
 static const u16 sSalamenceFormSpeciesIdTable[] = {
@@ -1491,7 +1513,7 @@ static const u16 sSalamenceFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_BELDUM
 static const u16 sMetagrossFormSpeciesIdTable[] = {
@@ -1501,7 +1523,7 @@ static const u16 sMetagrossFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_LATIAS
 static const u16 sLatiasFormSpeciesIdTable[] = {
@@ -1511,7 +1533,7 @@ static const u16 sLatiasFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_LATIOS
 static const u16 sLatiosFormSpeciesIdTable[] = {
@@ -1521,7 +1543,7 @@ static const u16 sLatiosFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_KYOGRE
 static const u16 sKyogreFormSpeciesIdTable[] = {
@@ -1531,7 +1553,7 @@ static const u16 sKyogreFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_GROUDON
 static const u16 sGroudonFormSpeciesIdTable[] = {
@@ -1541,7 +1563,7 @@ static const u16 sGroudonFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_RAYQUAZA
 static const u16 sRayquazaFormSpeciesIdTable[] = {
@@ -1551,7 +1573,7 @@ static const u16 sRayquazaFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_DEOXYS
 static const u16 sDeoxysFormSpeciesIdTable[] = {
@@ -1561,7 +1583,7 @@ static const u16 sDeoxysFormSpeciesIdTable[] = {
     SPECIES_DEOXYS_SPEED,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_TURTWIG
 static const u16 sTorterraFormSpeciesIdTable[] = {
@@ -1571,7 +1593,7 @@ static const u16 sTorterraFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_CHIMCHAR
 static const u16 sChimcharFormSpeciesIdTable[] = {
@@ -1600,7 +1622,7 @@ static const u16 sInfernapeFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_BURMY
 static const u16 sBurmyFormSpeciesIdTable[] = {
@@ -1623,7 +1645,7 @@ static const u16 sMothimFormSpeciesIdTable[] = {
     SPECIES_MOTHIM_TRASH,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_CHERUBI
 static const u16 sCherrimFormSpeciesIdTable[] = {
@@ -1631,7 +1653,7 @@ static const u16 sCherrimFormSpeciesIdTable[] = {
     SPECIES_CHERRIM_SUNSHINE,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_SHELLOS
 static const u16 sShellosFormSpeciesIdTable[] = {
@@ -1645,7 +1667,7 @@ static const u16 sGastrodonFormSpeciesIdTable[] = {
     SPECIES_GASTRODON_EAST,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_DRIFLOON
 static const u16 sDrifloonFormSpeciesIdTable[] = {
@@ -1661,7 +1683,7 @@ static const u16 sDrifblimFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_BUNEARY
 static const u16 sBunearyFormSpeciesIdTable[] = {
@@ -1682,7 +1704,7 @@ static const u16 sLopunnyFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_GIBLE
 static const u16 sGibleFormSpeciesIdTable[] = {
@@ -1711,7 +1733,7 @@ static const u16 sGarchompFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_RIOLU
 static const u16 sLucarioFormSpeciesIdTable[] = {
@@ -1721,7 +1743,7 @@ static const u16 sLucarioFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_SNOVER
 static const u16 sAbomasnowFormSpeciesIdTable[] = {
@@ -1731,7 +1753,7 @@ static const u16 sAbomasnowFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_ROTOM
 static const u16 sRotomFormSpeciesIdTable[] = {
@@ -1743,7 +1765,7 @@ static const u16 sRotomFormSpeciesIdTable[] = {
     SPECIES_ROTOM_MOW,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_DIALGA
 static const u16 sDialgaFormSpeciesIdTable[] = {
@@ -1751,7 +1773,7 @@ static const u16 sDialgaFormSpeciesIdTable[] = {
     SPECIES_DIALGA_ORIGIN,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_PALKIA
 static const u16 sPalkiaFormSpeciesIdTable[] = {
@@ -1759,7 +1781,7 @@ static const u16 sPalkiaFormSpeciesIdTable[] = {
     SPECIES_PALKIA_ORIGIN,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_GIRATINA
 static const u16 sGiratinaFormSpeciesIdTable[] = {
@@ -1767,7 +1789,7 @@ static const u16 sGiratinaFormSpeciesIdTable[] = {
     SPECIES_GIRATINA_ORIGIN,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_SHAYMIN
 static const u16 sShayminFormSpeciesIdTable[] = {
@@ -1775,7 +1797,7 @@ static const u16 sShayminFormSpeciesIdTable[] = {
     SPECIES_SHAYMIN_SKY,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_ARCEUS
 static const u16 sArceusFormSpeciesIdTable[] = {
@@ -1799,7 +1821,7 @@ static const u16 sArceusFormSpeciesIdTable[] = {
     SPECIES_ARCEUS_FAIRY,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_SNIVY
 static const u16 sSerperiorFormSpeciesIdTable[] = {
@@ -1809,7 +1831,7 @@ static const u16 sSerperiorFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_TEPIG
 static const u16 sEmboarFormSpeciesIdTable[] = {
@@ -1819,7 +1841,7 @@ static const u16 sEmboarFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_OSHAWOTT
 static const u16 sSamurottFormSpeciesIdTable[] = {
@@ -1832,7 +1854,7 @@ static const u16 sSamurottFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_AUDINO
 static const u16 sAudinoFormSpeciesIdTable[] = {
@@ -1842,7 +1864,7 @@ static const u16 sAudinoFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_PETILIL
 static const u16 sLilligantFormSpeciesIdTable[] = {
@@ -1852,7 +1874,7 @@ static const u16 sLilligantFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_BASCULIN
 static const u16 sBasculinFormSpeciesIdTable[] = {
@@ -1867,7 +1889,7 @@ static const u16 sBasculegionFormSpeciesIdTable[] = {
     SPECIES_BASCULEGION_F,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_DARUMAKA
 static const u16 sDarumakaFormSpeciesIdTable[] = {
@@ -1887,7 +1909,7 @@ static const u16 sDarmanitanFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_SIGILYPH
 static const u16 sSigilyphFormSpeciesIdTable[] = {
@@ -1897,7 +1919,7 @@ static const u16 sSigilyphFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_YAMASK
 static const u16 sYamaskFormSpeciesIdTable[] = {
@@ -1926,7 +1948,7 @@ static const u16 sRunerigusFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_TRUBBISH
 static const u16 sGarbodorFormSpeciesIdTable[] = {
@@ -1939,7 +1961,7 @@ static const u16 sGarbodorFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_KLINK
 static const u16 sKlinklangFormSpeciesIdTable[] = {
@@ -1949,7 +1971,7 @@ static const u16 sKlinklangFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_ZORUA
 static const u16 sZoruaFormSpeciesIdTable[] = {
@@ -1967,7 +1989,7 @@ static const u16 sZoroarkFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_DEERLING
 static const u16 sDeerlingFormSpeciesIdTable[] = {
@@ -1985,7 +2007,7 @@ static const u16 sSawsbuckFormSpeciesIdTable[] = {
     SPECIES_SAWSBUCK_WINTER,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_STUNFISK
 static const u16 sStunfiskFormSpeciesIdTable[] = {
@@ -1995,7 +2017,7 @@ static const u16 sStunfiskFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_RUFFLET
 static const u16 sBraviaryFormSpeciesIdTable[] = {
@@ -2005,7 +2027,7 @@ static const u16 sBraviaryFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_TORNADUS
 static const u16 sTornadusFormSpeciesIdTable[] = {
@@ -2013,7 +2035,7 @@ static const u16 sTornadusFormSpeciesIdTable[] = {
     SPECIES_TORNADUS_THERIAN,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_THUNDURUS
 static const u16 sThundurusFormSpeciesIdTable[] = {
@@ -2021,7 +2043,7 @@ static const u16 sThundurusFormSpeciesIdTable[] = {
     SPECIES_THUNDURUS_THERIAN,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_LANDORUS
 static const u16 sLandorusFormSpeciesIdTable[] = {
@@ -2029,7 +2051,7 @@ static const u16 sLandorusFormSpeciesIdTable[] = {
     SPECIES_LANDORUS_THERIAN,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_KYUREM
 static const u16 sKyuremFormSpeciesIdTable[] = {
@@ -2038,7 +2060,7 @@ static const u16 sKyuremFormSpeciesIdTable[] = {
     SPECIES_KYUREM_BLACK,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_KELDEO
 static const u16 sKeldeoFormSpeciesIdTable[] = {
@@ -2046,7 +2068,7 @@ static const u16 sKeldeoFormSpeciesIdTable[] = {
     SPECIES_KELDEO_RESOLUTE,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_MELOETTA
 static const u16 sMeloettaFormSpeciesIdTable[] = {
@@ -2054,7 +2076,7 @@ static const u16 sMeloettaFormSpeciesIdTable[] = {
     SPECIES_MELOETTA_PIROUETTE,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_GENESECT
 static const u16 sGenesectFormSpeciesIdTable[] = {
@@ -2065,7 +2087,7 @@ static const u16 sGenesectFormSpeciesIdTable[] = {
     SPECIES_GENESECT_CHILL,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_CHESPIN
 static const u16 sChesnaughtFormSpeciesIdTable[] = {
@@ -2075,7 +2097,7 @@ static const u16 sChesnaughtFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_FENNEKIN
 static const u16 sDelphoxFormSpeciesIdTable[] = {
@@ -2085,7 +2107,7 @@ static const u16 sDelphoxFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_FROAKIE
 static const u16 sGreninjaFormSpeciesIdTable[] = {
@@ -2097,7 +2119,7 @@ static const u16 sGreninjaFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_FLETCHLING
 static const u16 sFletchlingFormSpeciesIdTable[] = {
@@ -2120,7 +2142,7 @@ static const u16 sTalonflameFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_SCATTERBUG
 static const u16 sScatterbugFormSpeciesIdTable[] = {
@@ -2194,7 +2216,7 @@ static const u16 sVivillonFormSpeciesIdTable[] = {
     SPECIES_VIVILLON_POKEBALL,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_FLABEBE
 static const u16 sFlabebeFormSpeciesIdTable[] = {
@@ -2224,7 +2246,7 @@ static const u16 sFlorgesFormSpeciesIdTable[] = {
     SPECIES_FLORGES_WHITE,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_FURFROU
 static const u16 sFurfrouFormSpeciesIdTable[] = {
@@ -2240,7 +2262,7 @@ static const u16 sFurfrouFormSpeciesIdTable[] = {
     SPECIES_FURFROU_PHARAOH,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_ESPURR
 static const u16 sMeowsticFormSpeciesIdTable[] = {
@@ -2248,7 +2270,7 @@ static const u16 sMeowsticFormSpeciesIdTable[] = {
     SPECIES_MEOWSTIC_F,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_HONEDGE
 static const u16 sAegislashFormSpeciesIdTable[] = {
@@ -2256,7 +2278,7 @@ static const u16 sAegislashFormSpeciesIdTable[] = {
     SPECIES_AEGISLASH_BLADE,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_GOOMY
 static const u16 sSliggooFormSpeciesIdTable[] = {
@@ -2274,7 +2296,7 @@ static const u16 sGoodraFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_PUMPKABOO
 static const u16 sPumpkabooFormSpeciesIdTable[] = {
@@ -2292,7 +2314,7 @@ static const u16 sGourgeistFormSpeciesIdTable[] = {
     SPECIES_GOURGEIST_SUPER,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_BERGMITE
 static const u16 sAvaluggFormSpeciesIdTable[] = {
@@ -2302,7 +2324,7 @@ static const u16 sAvaluggFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_XERNEAS
 static const u16 sXerneasFormSpeciesIdTable[] = {
@@ -2310,7 +2332,7 @@ static const u16 sXerneasFormSpeciesIdTable[] = {
     SPECIES_XERNEAS_ACTIVE,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_ZYGARDE
 static const u16 sZygardeFormSpeciesIdTable[] = {
@@ -2321,7 +2343,7 @@ static const u16 sZygardeFormSpeciesIdTable[] = {
     SPECIES_ZYGARDE_COMPLETE,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_DIANCIE
 static const u16 sDiancieFormSpeciesIdTable[] = {
@@ -2331,7 +2353,7 @@ static const u16 sDiancieFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_HOOPA
 static const u16 sHoopaFormSpeciesIdTable[] = {
@@ -2339,7 +2361,7 @@ static const u16 sHoopaFormSpeciesIdTable[] = {
     SPECIES_HOOPA_UNBOUND,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_ROWLET
 static const u16 sDecidueyeFormSpeciesIdTable[] = {
@@ -2352,7 +2374,7 @@ static const u16 sDecidueyeFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_LITTEN
 static const u16 sIncineroarFormSpeciesIdTable[] = {
@@ -2362,7 +2384,7 @@ static const u16 sIncineroarFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_POPPLIO
 static const u16 sPrimarinaFormSpeciesIdTable[] = {
@@ -2372,7 +2394,7 @@ static const u16 sPrimarinaFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_YUNGOOS
 static const u16 sGumshoosFormSpeciesIdTable[] = {
@@ -2380,7 +2402,7 @@ static const u16 sGumshoosFormSpeciesIdTable[] = {
     SPECIES_GUMSHOOS_TOTEM,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_GRUBBIN
 static const u16 sVikavoltFormSpeciesIdTable[] = {
@@ -2388,7 +2410,7 @@ static const u16 sVikavoltFormSpeciesIdTable[] = {
     SPECIES_VIKAVOLT_TOTEM,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_ORICORIO
 static const u16 sOricorioFormSpeciesIdTable[] = {
@@ -2398,7 +2420,7 @@ static const u16 sOricorioFormSpeciesIdTable[] = {
     SPECIES_ORICORIO_SENSU,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_CUTIEFLY
 static const u16 sRibombeeFormSpeciesIdTable[] = {
@@ -2406,7 +2428,7 @@ static const u16 sRibombeeFormSpeciesIdTable[] = {
     SPECIES_RIBOMBEE_TOTEM,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_ROCKRUFF
 static const u16 sRockruffFormSpeciesIdTable[] = {
@@ -2421,7 +2443,7 @@ static const u16 sLycanrocFormSpeciesIdTable[] = {
     SPECIES_LYCANROC_DUSK,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_WISHIWASHI
 static const u16 sWishiwashiFormSpeciesIdTable[] = {
@@ -2429,7 +2451,7 @@ static const u16 sWishiwashiFormSpeciesIdTable[] = {
     SPECIES_WISHIWASHI_SCHOOL,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_DEWPIDER
 static const u16 sAraquanidFormSpeciesIdTable[] = {
@@ -2437,7 +2459,7 @@ static const u16 sAraquanidFormSpeciesIdTable[] = {
     SPECIES_ARAQUANID_TOTEM,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_FOMANTIS
 static const u16 sLurantisFormSpeciesIdTable[] = {
@@ -2445,7 +2467,7 @@ static const u16 sLurantisFormSpeciesIdTable[] = {
     SPECIES_LURANTIS_TOTEM,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_SALANDIT
 static const u16 sSalanditFormSpeciesIdTable[] = {
@@ -2453,7 +2475,7 @@ static const u16 sSalanditFormSpeciesIdTable[] = {
     SPECIES_SALAZZLE_TOTEM,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_TYPE_NULL
 static const u16 sSilvallyFormSpeciesIdTable[] = {
@@ -2477,7 +2499,7 @@ static const u16 sSilvallyFormSpeciesIdTable[] = {
     SPECIES_SILVALLY_FAIRY,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_MINIOR
 static const u16 sMiniorFormSpeciesIdTable[] = {
@@ -2497,7 +2519,7 @@ static const u16 sMiniorFormSpeciesIdTable[] = {
     SPECIES_MINIOR_CORE_VIOLET,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_SANDYGAST
 static const u16 sSandygastFormSpeciesIdTable[] = {
@@ -2515,7 +2537,7 @@ static const u16 sPalossandFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_TOGEDEMARU
 static const u16 sTogedemaruFormSpeciesIdTable[] = {
@@ -2523,7 +2545,7 @@ static const u16 sTogedemaruFormSpeciesIdTable[] = {
     SPECIES_TOGEDEMARU_TOTEM,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_BOUNSWEET
 static const u16 sTsareenaFormSpeciesIdTable[] = {
@@ -2533,7 +2555,7 @@ static const u16 sTsareenaFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_MIMIKYU
 static const u16 sMimikyuFormSpeciesIdTable[] = {
@@ -2543,7 +2565,7 @@ static const u16 sMimikyuFormSpeciesIdTable[] = {
     SPECIES_MIMIKYU_BUSTED_TOTEM,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 static const u16 sMimikyuAzFormSpeciesIdTable[] = {
     SPECIES_MIMIKYU_AZ_DISGUISED,
@@ -2563,7 +2585,7 @@ static const u16 sKommoOFormSpeciesIdTable[] = {
     SPECIES_KOMMO_O_TOTEM,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_NECROZMA
 static const u16 sNecrozmaFormSpeciesIdTable[] = {
@@ -2575,7 +2597,7 @@ static const u16 sNecrozmaFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_MAGEARNA
 static const u16 sMagearnaFormSpeciesIdTable[] = {
@@ -2583,7 +2605,7 @@ static const u16 sMagearnaFormSpeciesIdTable[] = {
     SPECIES_MAGEARNA_ORIGINAL,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_MELTAN
 static const u16 sMelmetalFormSpeciesIdTable[] = {
@@ -2593,7 +2615,7 @@ static const u16 sMelmetalFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_GROOKEY
 static const u16 sRillaboomFormSpeciesIdTable[] = {
@@ -2603,7 +2625,7 @@ static const u16 sRillaboomFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_SCORBUNNY
 static const u16 sCinderaceFormSpeciesIdTable[] = {
@@ -2613,7 +2635,7 @@ static const u16 sCinderaceFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_SOBBLE
 static const u16 sInteleonFormSpeciesIdTable[] = {
@@ -2623,7 +2645,7 @@ static const u16 sInteleonFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_ROOKIDEE
 static const u16 sCorviknightFormSpeciesIdTable[] = {
@@ -2633,7 +2655,7 @@ static const u16 sCorviknightFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_BLIPBUG
 static const u16 sOrbeetleFormSpeciesIdTable[] = {
@@ -2643,7 +2665,7 @@ static const u16 sOrbeetleFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_CHEWTLE
 static const u16 sDrednawFormSpeciesIdTable[] = {
@@ -2653,7 +2675,7 @@ static const u16 sDrednawFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_ROLYCOLY
 static const u16 sCoalossalFormSpeciesIdTable[] = {
@@ -2663,7 +2685,7 @@ static const u16 sCoalossalFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_APPLIN
 static const u16 sFlappleFormSpeciesIdTable[] = {
@@ -2681,7 +2703,7 @@ static const u16 sAppletunFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_SILICOBRA
 static const u16 sSandacondaFormSpeciesIdTable[] = {
@@ -2691,7 +2713,7 @@ static const u16 sSandacondaFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_CRAMORANT
 static const u16 sCramorantFormSpeciesIdTable[] = {
@@ -2700,7 +2722,7 @@ static const u16 sCramorantFormSpeciesIdTable[] = {
     SPECIES_CRAMORANT_GORGING,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_TOXEL
 static const u16 sToxtricityFormSpeciesIdTable[] = {
@@ -2714,7 +2736,7 @@ static const u16 sToxtricityFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_SIZZLIPEDE
 static const u16 sCentiskorchFormSpeciesIdTable[] = {
@@ -2724,7 +2746,7 @@ static const u16 sCentiskorchFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_SINISTEA
 static const u16 sSinisteaFormSpeciesIdTable[] = {
@@ -2738,7 +2760,7 @@ static const u16 sPolteageistFormSpeciesIdTable[] = {
     SPECIES_POLTEAGEIST_ANTIQUE,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_HATENNA
 static const u16 sHattereneFormSpeciesIdTable[] = {
@@ -2748,7 +2770,7 @@ static const u16 sHattereneFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_IMPIDIMP
 static const u16 sGrimmsnarlFormSpeciesIdTable[] = {
@@ -2758,7 +2780,7 @@ static const u16 sGrimmsnarlFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_MILCERY
 static const u16 sAlcremieFormSpeciesIdTable[] = {
@@ -2830,7 +2852,7 @@ static const u16 sAlcremieFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_EISCUE
 static const u16 sEiscueFormSpeciesIdTable[] = {
@@ -2838,7 +2860,7 @@ static const u16 sEiscueFormSpeciesIdTable[] = {
     SPECIES_EISCUE_NOICE,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_INDEEDEE
 static const u16 sIndeedeeFormSpeciesIdTable[] = {
@@ -2846,7 +2868,7 @@ static const u16 sIndeedeeFormSpeciesIdTable[] = {
     SPECIES_INDEEDEE_F,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_MORPEKO
 static const u16 sMorpekoFormSpeciesIdTable[] = {
@@ -2854,7 +2876,7 @@ static const u16 sMorpekoFormSpeciesIdTable[] = {
     SPECIES_MORPEKO_HANGRY,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_CUFANT
 static const u16 sCopperajahFormSpeciesIdTable[] = {
@@ -2864,7 +2886,7 @@ static const u16 sCopperajahFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_DURALUDON
 static const u16 sDuraludonFormSpeciesIdTable[] = {
@@ -2874,7 +2896,7 @@ static const u16 sDuraludonFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_ZACIAN
 static const u16 sZacianFormSpeciesIdTable[] = {
@@ -2882,7 +2904,7 @@ static const u16 sZacianFormSpeciesIdTable[] = {
     SPECIES_ZACIAN_CROWNED,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_ZAMAZENTA
 static const u16 sZamazentaFormSpeciesIdTable[] = {
@@ -2890,7 +2912,7 @@ static const u16 sZamazentaFormSpeciesIdTable[] = {
     SPECIES_ZAMAZENTA_CROWNED,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_ETERNATUS
 static const u16 sEternatusFormSpeciesIdTable[] = {
@@ -2898,7 +2920,7 @@ static const u16 sEternatusFormSpeciesIdTable[] = {
     SPECIES_ETERNATUS_ETERNAMAX,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_KUBFU
 static const u16 sUrshifuFormSpeciesIdTable[] = {
@@ -2910,7 +2932,7 @@ static const u16 sUrshifuFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_ZARUDE
 static const u16 sZarudeFormSpeciesIdTable[] = {
@@ -2918,7 +2940,7 @@ static const u16 sZarudeFormSpeciesIdTable[] = {
     SPECIES_ZARUDE_DADA,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_CALYREX
 static const u16 sCalyrexFormSpeciesIdTable[] = {
@@ -2927,7 +2949,7 @@ static const u16 sCalyrexFormSpeciesIdTable[] = {
     SPECIES_CALYREX_SHADOW,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_ENAMORUS
 static const u16 sEnamorusFormSpeciesIdTable[] = {
@@ -2935,7 +2957,7 @@ static const u16 sEnamorusFormSpeciesIdTable[] = {
     SPECIES_ENAMORUS_THERIAN,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_LECHONK
 static const u16 sOinkologneFormSpeciesIdTable[] = {
@@ -2943,7 +2965,7 @@ static const u16 sOinkologneFormSpeciesIdTable[] = {
     SPECIES_OINKOLOGNE_F,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_TANDEMAUS
 static const u16 sMausholdFormSpeciesIdTable[] = {
@@ -2951,7 +2973,7 @@ static const u16 sMausholdFormSpeciesIdTable[] = {
     SPECIES_MAUSHOLD_FOUR,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_SQUAWKABILLY
 static const u16 sSquawkabillyFormSpeciesIdTable[] = {
@@ -2961,7 +2983,7 @@ static const u16 sSquawkabillyFormSpeciesIdTable[] = {
     SPECIES_SQUAWKABILLY_WHITE,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_FINIZEN
 static const u16 sPalafinFormSpeciesIdTable[] = {
@@ -2969,7 +2991,7 @@ static const u16 sPalafinFormSpeciesIdTable[] = {
     SPECIES_PALAFIN_HERO,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_TATSUGIRI
 static const u16 sTatsugiriFormSpeciesIdTable[] = {
@@ -2978,7 +3000,7 @@ static const u16 sTatsugiriFormSpeciesIdTable[] = {
     SPECIES_TATSUGIRI_STRETCHY,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_GIMMIGHOUL
 static const u16 sGimmighoulFormSpeciesIdTable[] = {
@@ -2986,7 +3008,7 @@ static const u16 sGimmighoulFormSpeciesIdTable[] = {
     SPECIES_GIMMIGHOUL_ROAMING,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_POLTCHAGEIST
 static const u16 sPoltchageistFormSpeciesIdTable[] = {
@@ -3000,7 +3022,7 @@ static const u16 sSinistchaFormSpeciesIdTable[] = {
     SPECIES_SINISTCHA_MASTERPIECE,
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_OGERPON
 static const u16 sOgerponFormSpeciesIdTable[] = {
@@ -3016,7 +3038,7 @@ static const u16 sOgerponFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_TERAPAGOS
 static const u16 sTerapagosFormSpeciesIdTable[] = {
@@ -3027,7 +3049,7 @@ static const u16 sTerapagosFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_GULPIN
 #if P_REGIONAL_FORMS
@@ -3040,8 +3062,8 @@ static const u16 sSwalotAzFormSpeciesIdTable[] = {
     SPECIES_SWALOT,
     FORM_SPECIES_END,
 };
-#endif  
-#endif  
+#endif
+#endif
 
 #if P_FAMILY_VANILLITE
 #if P_REGIONAL_FORMS
@@ -3059,8 +3081,8 @@ static const u16 sVanilluxeFormSpeciesIdTable[] = {
     SPECIES_VANILLUXE,
     FORM_SPECIES_END,
 };
-#endif  
-#endif  
+#endif
+#endif
 
 #if P_FAMILY_SPINARAK
 static const u16 sSpinarakFormSpeciesIdTable[] = {
@@ -3085,7 +3107,7 @@ static const u16 sAriadosFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_CHINCHOU
 static const u16 sChinchouFormSpeciesIdTable[] = {
@@ -3104,7 +3126,7 @@ static const u16 sLanturnFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_SLUGMA
 static const u16 sSlugmaFormSpeciesIdTable[] = {
@@ -3121,7 +3143,7 @@ static const u16 sMagcargoFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_FINNEON
 static const u16 sFinneonFormSpeciesIdTable[] = {
@@ -3138,7 +3160,7 @@ static const u16 sLumineonFormSpeciesIdTable[] = {
 #endif
     FORM_SPECIES_END,
 };
-#endif  
+#endif
 
 #if P_FAMILY_STANTLER
 #if P_REGIONAL_FORMS
@@ -3146,8 +3168,8 @@ static const u16 sStantlerFormSpeciesIdTable[] = {
     SPECIES_STANTLER,
     FORM_SPECIES_END,
 };
-#endif  
-#endif  
+#endif
+#endif
 
 #if P_FAMILY_SANDILE
 static const u16 sSandileFormSpeciesIdTable[] = {
@@ -3170,6 +3192,10 @@ static const u16 sKrookodileFormSpeciesIdTable[] = {
 #endif
 
 static const u16 sGigalithAZFormSpeciesIdTable[] = {
+    SPECIES_GIGALITH_AZ,
+#if P_MEGA_EVOLUTIONS
+    SPECIES_GIGALITH_AZ_MEGA,
+#endif
     FORM_SPECIES_END,
 };
 
@@ -3190,8 +3216,8 @@ static const u16 sLarvestaAzFormSpeciesIdTable[] = {
 static const u16 sVolcaronaAzFormSpeciesIdTable[] = {
     FORM_SPECIES_END,
 };
-#endif  
-#endif  
+#endif
+#endif
 
 #if P_FAMILY_CUBCHOO
 #if P_REGIONAL_FORMS
@@ -3201,18 +3227,22 @@ static const u16 sBearticAzFormSpeciesIdTable[] = {
     SPECIES_BEARTIC,
     FORM_SPECIES_END,
 };
-#endif  
-#endif  
+#endif
+#endif
 
 #if P_FAMILY_LITWICK
 #if P_REGIONAL_FORMS
 static const u16 sChandelureAZFormSpeciesIdTable[] = {
 #if P_MEGA_EVOLUTIONS
 #endif
+    SPECIES_CHANDELURE_AZ,
+#if P_MEGA_EVOLUTIONS
+    SPECIES_CHANDELURE_AZ_MEGA,
+#endif
     FORM_SPECIES_END,
 };
-#endif  
-#endif  
+#endif
+#endif
 
 #if P_FAMILY_NOIBAT
 static const u16 sNoibatFormSpeciesIdTable[] = {

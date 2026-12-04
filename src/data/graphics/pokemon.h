@@ -1,6240 +1,3 @@
-#if OW_POKEMON_OBJECT_EVENTS
-
-#endif
-
-extern const __typeof__(gMonFootprint_Caterpie) gMonFootprint_Weedle __attribute__((alias("gMonFootprint_Caterpie")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Kakuna __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Pidgey) gMonFootprint_Spearow __attribute__((alias("gMonFootprint_Pidgey")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Ekans __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Arbok __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Zubat __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Diglett __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Dugtrio __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Weepinbell __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Victreebel __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Tentacool __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Tentacruel __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Geodude __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Seel __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Dewgong __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Grimer __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Muk __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Shellder __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Cloyster __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Gastly __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Haunter __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Onix __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Voltorb __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Electrode __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Exeggcute __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Koffing __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Weezing __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Horsea __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Seadra __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Goldeen __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Seaking __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Caterpie) gMonFootprint_Staryu __attribute__((alias("gMonFootprint_Caterpie")));
-
-extern const __typeof__(gMonFootprint_Caterpie) gMonFootprint_Starmie __attribute__((alias("gMonFootprint_Caterpie")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Jynx __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Magikarp __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Gyarados __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Lapras __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Ditto __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Venomoth) gMonFootprint_Kabuto __attribute__((alias("gMonFootprint_Venomoth")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Dratini __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Dragonair __attribute__((alias("gMonFootprint_Metapod")));
-
-#if OW_POKEMON_OBJECT_EVENTS
-
-#endif
-
-#if OW_POKEMON_OBJECT_EVENTS
-
-#endif
-
-#if OW_POKEMON_OBJECT_EVENTS
-
-#endif
-
-extern const __typeof__(gMonFootprint_Venomoth) gMonFootprint_Spinarak __attribute__((alias("gMonFootprint_Venomoth")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Crobat __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Chinchou __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Lanturn __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Bellossom __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Sunkern __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Misdreavus __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Unown __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Pineco __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Forretress __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Dunsparce __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Steelix __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Qwilfish __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Slugma __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Magcargo __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Remoraid __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Mantine __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Kingdra __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Pupitar __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Chikorita) gMonFootprint_Wurmple __attribute__((alias("gMonFootprint_Chikorita")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Silcoon __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Cascoon __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Masquerain __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Wailmer __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Wailord __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Venomoth) gMonFootprint_Baltoy __attribute__((alias("gMonFootprint_Venomoth")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Barboach __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Whiscash __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Luvdisc __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Feebas __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Milotic __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Carvanha __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Sharpedo __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Spheal __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Sealeo __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Walrein __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Glalie __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Lunatone __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Solrock __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Spoink __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Plusle) gMonFootprint_Minun __attribute__((alias("gMonFootprint_Plusle")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Duskull __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Gulpin __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Swalot __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Clamperl __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Huntail __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Gorebyss __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Shuppet __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Seviper __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Relicanth __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Castform __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Anorith __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Venomoth) gMonFootprint_Ralts __attribute__((alias("gMonFootprint_Venomoth")));
-
-extern const __typeof__(gMonFootprint_Caterpie) gMonFootprint_Kirlia __attribute__((alias("gMonFootprint_Caterpie")));
-
-extern const __typeof__(gMonFootprint_Venomoth) gMonFootprint_Regice __attribute__((alias("gMonFootprint_Venomoth")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Rayquaza __attribute__((alias("gMonFootprint_Metapod")));
-
-static const u8 sEmpty[0x6800] = {0};
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Chimecho __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Ariados) gMonFootprint_AriadosAZ __attribute__((alias("gMonFootprint_Ariados")));
-
-extern const __typeof__(gMonFootprint_Venomoth) gMonFootprint_BaltoyAZ __attribute__((alias("gMonFootprint_Venomoth")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_CarvanhaAZ __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_CarvanhaLL __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_ChandelureAZ __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Claydol) gMonFootprint_ClaydolAZ __attribute__((alias("gMonFootprint_Claydol")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_DewgongAZ __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_FroslassAZ __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_GlalieAZ __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Gligar) gMonFootprint_GligarAZ __attribute__((alias("gMonFootprint_Gligar")));
-
-extern const __typeof__(gMonFootprint_Hoothoot) gMonFootprint_HoothootAZ __attribute__((alias("gMonFootprint_Hoothoot")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_KoffingAz __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_LampentAZ __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_HerdierAZ) gMonFootprint_LillipupAZ __attribute__((alias("gMonFootprint_HerdierAZ")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_LitwickAZ __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_LunatoneAZ __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_MagcargoAZ __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_MagcargoLL __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_DittoAZ __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_MisdreavusAZ __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_MismagiusAZ __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Natu) gMonFootprint_NatuAZ __attribute__((alias("gMonFootprint_Natu")));
-
-extern const __typeof__(gMonFootprint_Noctowl) gMonFootprint_NoctowlAZ __attribute__((alias("gMonFootprint_Noctowl")));
-
-extern const __typeof__(gMonFootprint_Nosepass) gMonFootprint_NosepassAZ __attribute__((alias("gMonFootprint_Nosepass")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_PalossandAZ __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_SandygastAZ __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_SeelAZ __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_SharpedoAZ __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_SharpedoLL __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_SlugmaAZ __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_SlugmaLL __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Snorunt) gMonFootprint_SnoruntAZ __attribute__((alias("gMonFootprint_Snorunt")));
-
-extern const __typeof__(gMonFootprint_Venomoth) gMonFootprint_SpinarakAZ __attribute__((alias("gMonFootprint_Venomoth")));
-
-extern const __typeof__(gMonFootprint_HerdierAZ) gMonFootprint_StoutlandAZ __attribute__((alias("gMonFootprint_HerdierAZ")));
-
-extern const __typeof__(gMonFootprint_Tangela) gMonFootprint_TangelaAZ __attribute__((alias("gMonFootprint_Tangela")));
-
-extern const __typeof__(gMonFootprint_Murkrow) gMonFootprint_MurkrowAZ __attribute__((alias("gMonFootprint_Murkrow")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_WailmerAZ __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_WailordAZ __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_WeezingAz __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_WoobatAZ __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Xatu) gMonFootprint_XatuAZ __attribute__((alias("gMonFootprint_Xatu")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Chandelure_azMega __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Froslass_azMega __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Glalie_azMega __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const u8 gMonFootprint_Golurk_azMega[32] __attribute__((alias("gMonFootprint_GolurkAZ")));
-
-#if P_FAMILY_BULBASAUR
-
-#endif
-
-#if P_FAMILY_CHARMANDER
-
-#endif
-
-#if P_FAMILY_SQUIRTLE
-
-#endif
-
-#if P_FAMILY_CHIKORITA
-
-#endif
-
-#if P_FAMILY_CYNDAQUIL
-
-#endif
-
-#if P_FAMILY_TOTODILE
-
-#endif
-
-#if P_FAMILY_TREECKO
-
-#endif
-
-#if P_FAMILY_TORCHIC
-
-#endif
-
-#if P_FAMILY_MUDKIP
-
-#endif
-
-#if P_FAMILY_TURTWIG
-
-#if P_FOOTPRINTS
-
-#endif
-#if OW_POKEMON_OBJECT_EVENTS
-
-#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
-#endif
-#endif
-#endif
-
-#if P_FAMILY_CHIMCHAR
-
-#if P_FOOTPRINTS
-
-#endif
-#if OW_POKEMON_OBJECT_EVENTS
-
-#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
-#endif
-#endif
-#endif
-
-#if P_FAMILY_PIPLUP
-
-#if P_FOOTPRINTS
-
-#endif
-#if OW_POKEMON_OBJECT_EVENTS
-
-#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
-#endif
-#endif
-#endif
-
-#if P_FAMILY_SNIVY
-
-#if P_FOOTPRINTS
-
-#endif
-#if OW_POKEMON_OBJECT_EVENTS
-
-#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
-#endif
-#endif
-#endif
-
-#if P_FAMILY_TEPIG
-
-#if P_FOOTPRINTS
-
-#endif
-#if OW_POKEMON_OBJECT_EVENTS
-
-#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
-#endif
-#endif
-#endif
-
-#if P_FAMILY_OSHAWOTT
-
-#if P_FOOTPRINTS
-
-#endif
-#if OW_POKEMON_OBJECT_EVENTS
-
-#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
-#endif
-#endif
-#endif
-
-#if P_FAMILY_CHESPIN
-
-#if P_FOOTPRINTS
-
-#endif
-#if OW_POKEMON_OBJECT_EVENTS
-
-#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
-#endif
-#endif
-#endif
-
-#if P_FAMILY_FENNEKIN
-
-#if P_FOOTPRINTS
-extern const __typeof__(gMonFootprint_Caterpie) gMonFootprint_Fennekin __attribute__((alias("gMonFootprint_Caterpie")));
-#endif
-#if OW_POKEMON_OBJECT_EVENTS
-
-#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
-#endif
-#endif
-#endif
-
-#if P_FAMILY_FROAKIE
-
-#if P_FOOTPRINTS
-
-#endif
-#if OW_POKEMON_OBJECT_EVENTS
-
-#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
-#endif
-#endif
-#endif
-
-#if P_FAMILY_ROWLET
-
-#if P_FOOTPRINTS
-extern const __typeof__(gMonFootprint_Pidgey) gMonFootprint_Rowlet __attribute__((alias("gMonFootprint_Pidgey")));
-#endif
-#if OW_POKEMON_OBJECT_EVENTS
-
-#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
-#endif
-#endif
-#endif
-
-#if P_FAMILY_LITTEN
-
-#if P_FOOTPRINTS
-
-#endif
-#if OW_POKEMON_OBJECT_EVENTS
-
-#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
-#endif
-#endif
-#endif
-
-#if P_FAMILY_POPPLIO
-
-#if P_FOOTPRINTS
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Popplio __attribute__((alias("gMonFootprint_Metapod")));
-#endif
-#if OW_POKEMON_OBJECT_EVENTS
-
-#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
-#endif
-#endif
-#endif
-
-#if P_FAMILY_GROOKEY
-
-#if P_FOOTPRINTS
-
-#endif
-#if OW_POKEMON_OBJECT_EVENTS
-
-#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
-#endif
-#endif
-#endif
-
-#if P_FAMILY_SCORBUNNY
-
-#if P_FOOTPRINTS
-
-#endif
-#if OW_POKEMON_OBJECT_EVENTS
-
-#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
-#endif
-#endif
-#endif
-
-#if P_FAMILY_SOBBLE
-
-#if P_FOOTPRINTS
-
-#endif
-#if OW_POKEMON_OBJECT_EVENTS
-
-#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
-#endif
-#endif
-#endif
-
-#if P_FAMILY_SPRIGATITO
-
-#if P_FOOTPRINTS
-
-#endif
-#if OW_POKEMON_OBJECT_EVENTS
-
-#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
-#endif
-#endif
-#endif
-
-#if P_FAMILY_FUECOCO
-
-#if P_FOOTPRINTS
-
-#endif
-#if OW_POKEMON_OBJECT_EVENTS
-
-#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
-#endif
-#endif
-#endif
-
-#if P_FAMILY_QUAXLY
-
-#if P_FOOTPRINTS
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Brambleghast __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Bramblin __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_ChiYu __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Dondozo __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Finizen __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Flittle __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_FlutterMane __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_GimmighoulChest __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Glimmet __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Glimmora __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_IronJugulis __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_IronMoth __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const u8 gMonFootprint_Meowscarada[32] __attribute__((alias("gMonFootprint_Floragato")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Miraidon __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Orthworm __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_PalafinZero __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Clefairy) gMonFootprint_Pawmot __attribute__((alias("gMonFootprint_Clefairy")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Pecharunt __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Poltchageist __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Rabsca __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Revavroom __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const u8 gMonFootprint_Shroodle[32] __attribute__((alias("gMonFootprint_Capsakid")));
-
-extern const __typeof__(gMonFootprint_Caterpie) gMonFootprint_Sinistcha __attribute__((alias("gMonFootprint_Caterpie")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Tadbulb __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Caterpie) gMonFootprint_Tarountula __attribute__((alias("gMonFootprint_Caterpie")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_TatsugiriCurly __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_TerapagosStellar __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_TerapagosTerastal __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Varoom __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Veluza __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_VivillonIcySnow __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Wiglett __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_WoChien __attribute__((alias("gMonFootprint_Metapod")));
-
-extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Wugtrio __attribute__((alias("gMonFootprint_Metapod")));
-
-#endif
-#if OW_POKEMON_OBJECT_EVENTS
-
-#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
-#endif
-#endif
-#endif
-
-#if OW_POKEMON_OBJECT_EVENTS
-
-extern const __typeof__(gObjectEventPic_LatiasMega) gObjectEventPic_LatiosMega __attribute__((alias("gObjectEventPic_LatiasMega")));
-
-extern const __typeof__(gObjectEventPic_ArceusNormal) gObjectEventPic_ArceusFighting __attribute__((alias("gObjectEventPic_ArceusNormal")));
-extern const __typeof__(gObjectEventPic_ArceusNormal) gObjectEventPic_ArceusFlying __attribute__((alias("gObjectEventPic_ArceusNormal")));
-extern const __typeof__(gObjectEventPic_ArceusNormal) gObjectEventPic_ArceusPoison __attribute__((alias("gObjectEventPic_ArceusNormal")));
-extern const __typeof__(gObjectEventPic_ArceusNormal) gObjectEventPic_ArceusGround __attribute__((alias("gObjectEventPic_ArceusNormal")));
-extern const __typeof__(gObjectEventPic_ArceusNormal) gObjectEventPic_ArceusRock __attribute__((alias("gObjectEventPic_ArceusNormal")));
-extern const __typeof__(gObjectEventPic_ArceusNormal) gObjectEventPic_ArceusBug __attribute__((alias("gObjectEventPic_ArceusNormal")));
-extern const __typeof__(gObjectEventPic_ArceusNormal) gObjectEventPic_ArceusGhost __attribute__((alias("gObjectEventPic_ArceusNormal")));
-extern const __typeof__(gObjectEventPic_ArceusNormal) gObjectEventPic_ArceusSteel __attribute__((alias("gObjectEventPic_ArceusNormal")));
-extern const __typeof__(gObjectEventPic_ArceusNormal) gObjectEventPic_ArceusFire __attribute__((alias("gObjectEventPic_ArceusNormal")));
-extern const __typeof__(gObjectEventPic_ArceusNormal) gObjectEventPic_ArceusWater __attribute__((alias("gObjectEventPic_ArceusNormal")));
-extern const __typeof__(gObjectEventPic_ArceusNormal) gObjectEventPic_ArceusGrass __attribute__((alias("gObjectEventPic_ArceusNormal")));
-extern const __typeof__(gObjectEventPic_ArceusNormal) gObjectEventPic_ArceusElectric __attribute__((alias("gObjectEventPic_ArceusNormal")));
-extern const __typeof__(gObjectEventPic_ArceusNormal) gObjectEventPic_ArceusPsychic __attribute__((alias("gObjectEventPic_ArceusNormal")));
-extern const __typeof__(gObjectEventPic_ArceusNormal) gObjectEventPic_ArceusIce __attribute__((alias("gObjectEventPic_ArceusNormal")));
-extern const __typeof__(gObjectEventPic_ArceusNormal) gObjectEventPic_ArceusDragon __attribute__((alias("gObjectEventPic_ArceusNormal")));
-extern const __typeof__(gObjectEventPic_ArceusNormal) gObjectEventPic_ArceusDark __attribute__((alias("gObjectEventPic_ArceusNormal")));
-extern const __typeof__(gObjectEventPic_ArceusNormal) gObjectEventPic_ArceusFairy __attribute__((alias("gObjectEventPic_ArceusNormal")));
-
-extern const __typeof__(gObjectEventPic_FlabebeYellow) gObjectEventPic_FlabebeOrange __attribute__((alias("gObjectEventPic_FlabebeYellow")));
-
-extern const __typeof__(gObjectEventPic_FloetteRed) gObjectEventPic_FloetteYellow __attribute__((alias("gObjectEventPic_FloetteRed")));
-extern const __typeof__(gObjectEventPic_FloetteRed) gObjectEventPic_FloetteOrange __attribute__((alias("gObjectEventPic_FloetteRed")));
-extern const __typeof__(gObjectEventPic_FloetteRed) gObjectEventPic_FloetteBlue __attribute__((alias("gObjectEventPic_FloetteRed")));
-
-extern const __typeof__(gObjectEventPic_FlorgesRed) gObjectEventPic_FlorgesOrange __attribute__((alias("gObjectEventPic_FlorgesRed")));
-extern const __typeof__(gObjectEventPic_FlorgesRed) gObjectEventPic_FlorgesBlue __attribute__((alias("gObjectEventPic_FlorgesRed")));
-extern const __typeof__(gObjectEventPic_FlorgesRed) gObjectEventPic_FlorgesWhite __attribute__((alias("gObjectEventPic_FlorgesRed")));
-
-const u16 gOverworldPalette_FurfrouNatural[] = INCBIN_U16("graphics/pokemon/furfrou/overworld_normal.gbapal");
-const u16 gOverworldPalette_FurfrouHeart[] = INCBIN_U16("graphics/pokemon/furfrou/heart/overworld_normal.gbapal");
-const u16 gOverworldPalette_FurfrouStar[] = INCBIN_U16("graphics/pokemon/furfrou/star/overworld_normal.gbapal");
-const u16 gOverworldPalette_FurfrouDiamond[] = INCBIN_U16("graphics/pokemon/furfrou/diamond/overworld_normal.gbapal");
-const u16 gOverworldPalette_FurfrouDebutante[] = INCBIN_U16("graphics/pokemon/furfrou/debutante/overworld_normal.gbapal");
-const u16 gOverworldPalette_FurfrouMatron[] = INCBIN_U16("graphics/pokemon/furfrou/matron/overworld_normal.gbapal");
-const u16 gOverworldPalette_FurfrouDandy[] = INCBIN_U16("graphics/pokemon/furfrou/dandy/overworld_normal.gbapal");
-const u16 gOverworldPalette_FurfrouLaReine[] = INCBIN_U16("graphics/pokemon/furfrou/la_reine/overworld_normal.gbapal");
-const u16 gOverworldPalette_FurfrouKabuki[] = INCBIN_U16("graphics/pokemon/furfrou/kabuki/overworld_normal.gbapal");
-const u16 gOverworldPalette_FurfrouPharaoh[] = INCBIN_U16("graphics/pokemon/furfrou/pharaoh/overworld_normal.gbapal");
-extern const u16 gShinyOverworldPalette_FurfrouNatural[16] __attribute__((alias("gOverworldPalette_FurfrouNatural")));
-extern const u16 gShinyOverworldPalette_FurfrouHeart[16] __attribute__((alias("gOverworldPalette_FurfrouHeart")));
-extern const u16 gShinyOverworldPalette_FurfrouStar[16] __attribute__((alias("gOverworldPalette_FurfrouStar")));
-extern const u16 gShinyOverworldPalette_FurfrouDiamond[16] __attribute__((alias("gOverworldPalette_FurfrouDiamond")));
-extern const u16 gShinyOverworldPalette_FurfrouDebutante[16] __attribute__((alias("gOverworldPalette_FurfrouDebutante")));
-extern const u16 gShinyOverworldPalette_FurfrouMatron[16] __attribute__((alias("gOverworldPalette_FurfrouMatron")));
-extern const u16 gShinyOverworldPalette_FurfrouDandy[16] __attribute__((alias("gOverworldPalette_FurfrouDandy")));
-extern const u16 gShinyOverworldPalette_FurfrouLaReine[16] __attribute__((alias("gOverworldPalette_FurfrouLaReine")));
-extern const u16 gShinyOverworldPalette_FurfrouKabuki[16] __attribute__((alias("gOverworldPalette_FurfrouKabuki")));
-extern const u16 gShinyOverworldPalette_FurfrouPharaoh[16] __attribute__((alias("gOverworldPalette_FurfrouPharaoh")));
-
-extern const __typeof__(gObjectEventPic_SquawkabillyGreen) gObjectEventPic_SquawkabillyBlue __attribute__((alias("gObjectEventPic_SquawkabillyGreen")));
-extern const __typeof__(gObjectEventPic_SquawkabillyGreen) gObjectEventPic_SquawkabillyYellow __attribute__((alias("gObjectEventPic_SquawkabillyGreen")));
-extern const __typeof__(gObjectEventPic_SquawkabillyGreen) gObjectEventPic_SquawkabillyWhite __attribute__((alias("gObjectEventPic_SquawkabillyGreen")));
-
-extern const __typeof__(gObjectEventPic_OgerponTeal) gObjectEventPic_OgerponTealTera __attribute__((alias("gObjectEventPic_OgerponTeal")));
-extern const __typeof__(gObjectEventPic_OgerponWellspring) gObjectEventPic_OgerponWellspringTera __attribute__((alias("gObjectEventPic_OgerponWellspring")));
-extern const __typeof__(gObjectEventPic_OgerponHearthflame) gObjectEventPic_OgerponHearthflameTera __attribute__((alias("gObjectEventPic_OgerponHearthflame")));
-extern const __typeof__(gObjectEventPic_OgerponCornerstone) gObjectEventPic_OgerponCornerstoneTera __attribute__((alias("gObjectEventPic_OgerponCornerstone")));
-
-#endif
-
-#define gOverworldPalette_Bulbasaur gOverworldPalette_Bulbasaur
-const u16 gOverworldPalette_Bulbasaur[] = INCBIN_U16("graphics/pokemon/bulbasaur/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Bulbasaur gShinyOverworldPalette_Bulbasaur
-const u16 gShinyOverworldPalette_Bulbasaur[] = INCBIN_U16("graphics/pokemon/bulbasaur/overworld_shiny.gbapal");
-#define gOverworldPalette_Ivysaur gOverworldPalette_Ivysaur
-const u16 gOverworldPalette_Ivysaur[] = INCBIN_U16("graphics/pokemon/ivysaur/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Ivysaur gShinyOverworldPalette_Ivysaur
-const u16 gShinyOverworldPalette_Ivysaur[] = INCBIN_U16("graphics/pokemon/ivysaur/overworld_shiny.gbapal");
-#define gOverworldPalette_Venusaur gOverworldPalette_Venusaur
-const u16 gOverworldPalette_Venusaur[] = INCBIN_U16("graphics/pokemon/venusaur/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Venusaur gShinyOverworldPalette_Venusaur
-const u16 gShinyOverworldPalette_Venusaur[] = INCBIN_U16("graphics/pokemon/venusaur/overworld_shiny.gbapal");
-#define gOverworldPalette_Charmander gOverworldPalette_Charmander
-const u16 gOverworldPalette_Charmander[] = INCBIN_U16("graphics/pokemon/charmander/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Charmander gShinyOverworldPalette_Charmander
-const u16 gShinyOverworldPalette_Charmander[] = INCBIN_U16("graphics/pokemon/charmander/overworld_shiny.gbapal");
-#define gOverworldPalette_Charmeleon gOverworldPalette_Charmeleon
-const u16 gOverworldPalette_Charmeleon[] = INCBIN_U16("graphics/pokemon/charmeleon/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Charmeleon gShinyOverworldPalette_Charmeleon
-const u16 gShinyOverworldPalette_Charmeleon[] = INCBIN_U16("graphics/pokemon/charmeleon/overworld_shiny.gbapal");
-#define gOverworldPalette_Charizard gOverworldPalette_Charizard
-const u16 gOverworldPalette_Charizard[] = INCBIN_U16("graphics/pokemon/charizard/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Charizard gShinyOverworldPalette_Charizard
-const u16 gShinyOverworldPalette_Charizard[] = INCBIN_U16("graphics/pokemon/charizard/overworld_shiny.gbapal");
-#define gOverworldPalette_Squirtle gOverworldPalette_Squirtle
-const u16 gOverworldPalette_Squirtle[] = INCBIN_U16("graphics/pokemon/squirtle/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Squirtle gShinyOverworldPalette_Squirtle
-const u16 gShinyOverworldPalette_Squirtle[] = INCBIN_U16("graphics/pokemon/squirtle/overworld_shiny.gbapal");
-#define gOverworldPalette_Wartortle gOverworldPalette_Wartortle
-const u16 gOverworldPalette_Wartortle[] = INCBIN_U16("graphics/pokemon/wartortle/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Wartortle gShinyOverworldPalette_Wartortle
-const u16 gShinyOverworldPalette_Wartortle[] = INCBIN_U16("graphics/pokemon/wartortle/overworld_shiny.gbapal");
-#define gOverworldPalette_Blastoise gOverworldPalette_Blastoise
-const u16 gOverworldPalette_Blastoise[] = INCBIN_U16("graphics/pokemon/blastoise/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Blastoise gShinyOverworldPalette_Blastoise
-const u16 gShinyOverworldPalette_Blastoise[] = INCBIN_U16("graphics/pokemon/blastoise/overworld_shiny.gbapal");
-#define gOverworldPalette_Caterpie gOverworldPalette_Caterpie
-const u16 gOverworldPalette_Caterpie[] = INCBIN_U16("graphics/pokemon/caterpie/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Caterpie gShinyOverworldPalette_Caterpie
-const u16 gShinyOverworldPalette_Caterpie[] = INCBIN_U16("graphics/pokemon/caterpie/overworld_shiny.gbapal");
-#define gOverworldPalette_Metapod gOverworldPalette_Metapod
-const u16 gOverworldPalette_Metapod[] = INCBIN_U16("graphics/pokemon/metapod/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Metapod gShinyOverworldPalette_Metapod
-const u16 gShinyOverworldPalette_Metapod[] = INCBIN_U16("graphics/pokemon/metapod/overworld_shiny.gbapal");
-#define gOverworldPalette_Butterfree gOverworldPalette_Butterfree
-const u16 gOverworldPalette_Butterfree[] = INCBIN_U16("graphics/pokemon/butterfree/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Butterfree gShinyOverworldPalette_Butterfree
-const u16 gShinyOverworldPalette_Butterfree[] = INCBIN_U16("graphics/pokemon/butterfree/overworld_shiny.gbapal");
-#define gOverworldPalette_Weedle gOverworldPalette_Weedle
-const u16 gOverworldPalette_Weedle[] = INCBIN_U16("graphics/pokemon/weedle/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Weedle gShinyOverworldPalette_Weedle
-extern const u16 gShinyOverworldPalette_Weedle[16] __attribute__((alias("gOverworldPalette_Weedle")));
-#define gOverworldPalette_Kakuna gOverworldPalette_Kakuna
-const u16 gOverworldPalette_Kakuna[] = INCBIN_U16("graphics/pokemon/kakuna/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Kakuna gShinyOverworldPalette_Kakuna
-const u16 gShinyOverworldPalette_Kakuna[] = INCBIN_U16("graphics/pokemon/kakuna/overworld_shiny.gbapal");
-#define gOverworldPalette_Beedrill gOverworldPalette_Beedrill
-const u16 gOverworldPalette_Beedrill[] = INCBIN_U16("graphics/pokemon/beedrill/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Beedrill gShinyOverworldPalette_Beedrill
-const u16 gShinyOverworldPalette_Beedrill[] = INCBIN_U16("graphics/pokemon/beedrill/overworld_shiny.gbapal");
-#define gOverworldPalette_Pidgey gOverworldPalette_Pidgey
-const u16 gOverworldPalette_Pidgey[] = INCBIN_U16("graphics/pokemon/pidgey/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Pidgey gShinyOverworldPalette_Pidgey
-const u16 gShinyOverworldPalette_Pidgey[] = INCBIN_U16("graphics/pokemon/pidgey/overworld_shiny.gbapal");
-#define gOverworldPalette_Pidgeotto gOverworldPalette_Pidgeotto
-const u16 gOverworldPalette_Pidgeotto[] = INCBIN_U16("graphics/pokemon/pidgeotto/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Pidgeotto gShinyOverworldPalette_Pidgeotto
-const u16 gShinyOverworldPalette_Pidgeotto[] = INCBIN_U16("graphics/pokemon/pidgeotto/overworld_shiny.gbapal");
-#define gOverworldPalette_Pidgeot gOverworldPalette_Pidgeot
-const u16 gOverworldPalette_Pidgeot[] = INCBIN_U16("graphics/pokemon/pidgeot/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Pidgeot gShinyOverworldPalette_Pidgeot
-const u16 gShinyOverworldPalette_Pidgeot[] = INCBIN_U16("graphics/pokemon/pidgeot/overworld_shiny.gbapal");
-#define gOverworldPalette_Rattata gOverworldPalette_Rattata
-const u16 gOverworldPalette_Rattata[] = INCBIN_U16("graphics/pokemon/rattata/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Rattata gShinyOverworldPalette_Rattata
-const u16 gShinyOverworldPalette_Rattata[] = INCBIN_U16("graphics/pokemon/rattata/overworld_shiny.gbapal");
-#define gOverworldPalette_Raticate gOverworldPalette_Raticate
-const u16 gOverworldPalette_Raticate[] = INCBIN_U16("graphics/pokemon/raticate/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Raticate gShinyOverworldPalette_Raticate
-const u16 gShinyOverworldPalette_Raticate[] = INCBIN_U16("graphics/pokemon/raticate/overworld_shiny.gbapal");
-#define gOverworldPalette_Spearow gOverworldPalette_Spearow
-const u16 gOverworldPalette_Spearow[] = INCBIN_U16("graphics/pokemon/spearow/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Spearow gShinyOverworldPalette_Spearow
-const u16 gShinyOverworldPalette_Spearow[] = INCBIN_U16("graphics/pokemon/spearow/overworld_shiny.gbapal");
-#define gOverworldPalette_Fearow gOverworldPalette_Fearow
-const u16 gOverworldPalette_Fearow[] = INCBIN_U16("graphics/pokemon/fearow/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Fearow gShinyOverworldPalette_Fearow
-const u16 gShinyOverworldPalette_Fearow[] = INCBIN_U16("graphics/pokemon/fearow/overworld_shiny.gbapal");
-#define gOverworldPalette_Ekans gOverworldPalette_Ekans
-const u16 gOverworldPalette_Ekans[] = INCBIN_U16("graphics/pokemon/ekans/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Ekans gShinyOverworldPalette_Ekans
-const u16 gShinyOverworldPalette_Ekans[] = INCBIN_U16("graphics/pokemon/ekans/overworld_shiny.gbapal");
-#define gOverworldPalette_Arbok gOverworldPalette_Arbok
-const u16 gOverworldPalette_Arbok[] = INCBIN_U16("graphics/pokemon/arbok/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Arbok gShinyOverworldPalette_Arbok
-const u16 gShinyOverworldPalette_Arbok[] = INCBIN_U16("graphics/pokemon/arbok/overworld_shiny.gbapal");
-#define gOverworldPalette_Pikachu gOverworldPalette_Pikachu
-const u16 gOverworldPalette_Pikachu[] = INCBIN_U16("graphics/pokemon/pikachu/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Pikachu gShinyOverworldPalette_Pikachu
-const u16 gShinyOverworldPalette_Pikachu[] = INCBIN_U16("graphics/pokemon/pikachu/overworld_shiny.gbapal");
-#define gOverworldPalette_Raichu gOverworldPalette_Raichu
-const u16 gOverworldPalette_Raichu[] = INCBIN_U16("graphics/pokemon/raichu/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Raichu gShinyOverworldPalette_Raichu
-const u16 gShinyOverworldPalette_Raichu[] = INCBIN_U16("graphics/pokemon/raichu/overworld_shiny.gbapal");
-#define gOverworldPalette_Sandshrew gOverworldPalette_Sandshrew
-const u16 gOverworldPalette_Sandshrew[] = INCBIN_U16("graphics/pokemon/sandshrew/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Sandshrew gShinyOverworldPalette_Sandshrew
-const u16 gShinyOverworldPalette_Sandshrew[] = INCBIN_U16("graphics/pokemon/sandshrew/overworld_shiny.gbapal");
-#define gOverworldPalette_Sandslash gOverworldPalette_Sandslash
-const u16 gOverworldPalette_Sandslash[] = INCBIN_U16("graphics/pokemon/sandslash/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Sandslash gShinyOverworldPalette_Sandslash
-const u16 gShinyOverworldPalette_Sandslash[] = INCBIN_U16("graphics/pokemon/sandslash/overworld_shiny.gbapal");
-#define gOverworldPalette_NidoranF gOverworldPalette_NidoranF
-const u16 gOverworldPalette_NidoranF[] = INCBIN_U16("graphics/pokemon/nidoran_f/overworld_normal.gbapal");
-#define gShinyOverworldPalette_NidoranF gShinyOverworldPalette_NidoranF
-const u16 gShinyOverworldPalette_NidoranF[] = INCBIN_U16("graphics/pokemon/nidoran_f/overworld_shiny.gbapal");
-#define gOverworldPalette_Nidorina gOverworldPalette_Nidorina
-const u16 gOverworldPalette_Nidorina[] = INCBIN_U16("graphics/pokemon/nidorina/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Nidorina gShinyOverworldPalette_Nidorina
-const u16 gShinyOverworldPalette_Nidorina[] = INCBIN_U16("graphics/pokemon/nidorina/overworld_shiny.gbapal");
-#define gOverworldPalette_Nidoqueen gOverworldPalette_Nidoqueen
-const u16 gOverworldPalette_Nidoqueen[] = INCBIN_U16("graphics/pokemon/nidoqueen/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Nidoqueen gShinyOverworldPalette_Nidoqueen
-const u16 gShinyOverworldPalette_Nidoqueen[] = INCBIN_U16("graphics/pokemon/nidoqueen/overworld_shiny.gbapal");
-#define gOverworldPalette_NidoranM gOverworldPalette_NidoranM
-const u16 gOverworldPalette_NidoranM[] = INCBIN_U16("graphics/pokemon/nidoran_m/overworld_normal.gbapal");
-#define gShinyOverworldPalette_NidoranM gShinyOverworldPalette_NidoranM
-const u16 gShinyOverworldPalette_NidoranM[] = INCBIN_U16("graphics/pokemon/nidoran_m/overworld_shiny.gbapal");
-#define gOverworldPalette_Nidorino gOverworldPalette_Nidorino
-const u16 gOverworldPalette_Nidorino[] = INCBIN_U16("graphics/pokemon/nidorino/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Nidorino gShinyOverworldPalette_Nidorino
-const u16 gShinyOverworldPalette_Nidorino[] = INCBIN_U16("graphics/pokemon/nidorino/overworld_shiny.gbapal");
-#define gOverworldPalette_Nidoking gOverworldPalette_Nidoking
-const u16 gOverworldPalette_Nidoking[] = INCBIN_U16("graphics/pokemon/nidoking/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Nidoking gShinyOverworldPalette_Nidoking
-const u16 gShinyOverworldPalette_Nidoking[] = INCBIN_U16("graphics/pokemon/nidoking/overworld_shiny.gbapal");
-#define gOverworldPalette_Clefairy gOverworldPalette_Clefairy
-const u16 gOverworldPalette_Clefairy[] = INCBIN_U16("graphics/pokemon/clefairy/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Clefairy gShinyOverworldPalette_Clefairy
-const u16 gShinyOverworldPalette_Clefairy[] = INCBIN_U16("graphics/pokemon/clefairy/overworld_shiny.gbapal");
-#define gOverworldPalette_Clefable gOverworldPalette_Clefable
-const u16 gOverworldPalette_Clefable[] = INCBIN_U16("graphics/pokemon/clefable/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Clefable gShinyOverworldPalette_Clefable
-const u16 gShinyOverworldPalette_Clefable[] = INCBIN_U16("graphics/pokemon/clefable/overworld_shiny.gbapal");
-#define gOverworldPalette_Vulpix gOverworldPalette_Vulpix
-const u16 gOverworldPalette_Vulpix[] = INCBIN_U16("graphics/pokemon/vulpix/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Vulpix gShinyOverworldPalette_Vulpix
-const u16 gShinyOverworldPalette_Vulpix[] = INCBIN_U16("graphics/pokemon/vulpix/overworld_shiny.gbapal");
-#define gOverworldPalette_Ninetales gOverworldPalette_Ninetales
-const u16 gOverworldPalette_Ninetales[] = INCBIN_U16("graphics/pokemon/ninetales/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Ninetales gShinyOverworldPalette_Ninetales
-const u16 gShinyOverworldPalette_Ninetales[] = INCBIN_U16("graphics/pokemon/ninetales/overworld_shiny.gbapal");
-#define gOverworldPalette_Jigglypuff gOverworldPalette_Jigglypuff
-const u16 gOverworldPalette_Jigglypuff[] = INCBIN_U16("graphics/pokemon/jigglypuff/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Jigglypuff gShinyOverworldPalette_Jigglypuff
-const u16 gShinyOverworldPalette_Jigglypuff[] = INCBIN_U16("graphics/pokemon/jigglypuff/overworld_shiny.gbapal");
-#define gOverworldPalette_Wigglytuff gOverworldPalette_Wigglytuff
-const u16 gOverworldPalette_Wigglytuff[] = INCBIN_U16("graphics/pokemon/wigglytuff/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Wigglytuff gShinyOverworldPalette_Wigglytuff
-const u16 gShinyOverworldPalette_Wigglytuff[] = INCBIN_U16("graphics/pokemon/wigglytuff/overworld_shiny.gbapal");
-#define gOverworldPalette_Zubat gOverworldPalette_Zubat
-const u16 gOverworldPalette_Zubat[] = INCBIN_U16("graphics/pokemon/zubat/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Zubat gShinyOverworldPalette_Zubat
-const u16 gShinyOverworldPalette_Zubat[] = INCBIN_U16("graphics/pokemon/zubat/overworld_shiny.gbapal");
-#define gOverworldPalette_Golbat gOverworldPalette_Golbat
-const u16 gOverworldPalette_Golbat[] = INCBIN_U16("graphics/pokemon/golbat/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Golbat gShinyOverworldPalette_Golbat
-const u16 gShinyOverworldPalette_Golbat[] = INCBIN_U16("graphics/pokemon/golbat/overworld_shiny.gbapal");
-#define gOverworldPalette_Oddish gOverworldPalette_Oddish
-const u16 gOverworldPalette_Oddish[] = INCBIN_U16("graphics/pokemon/oddish/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Oddish gShinyOverworldPalette_Oddish
-const u16 gShinyOverworldPalette_Oddish[] = INCBIN_U16("graphics/pokemon/oddish/overworld_shiny.gbapal");
-#define gOverworldPalette_Gloom gOverworldPalette_Gloom
-const u16 gOverworldPalette_Gloom[] = INCBIN_U16("graphics/pokemon/gloom/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Gloom gShinyOverworldPalette_Gloom
-const u16 gShinyOverworldPalette_Gloom[] = INCBIN_U16("graphics/pokemon/gloom/overworld_shiny.gbapal");
-#define gOverworldPalette_Vileplume gOverworldPalette_Vileplume
-const u16 gOverworldPalette_Vileplume[] = INCBIN_U16("graphics/pokemon/vileplume/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Vileplume gShinyOverworldPalette_Vileplume
-const u16 gShinyOverworldPalette_Vileplume[] = INCBIN_U16("graphics/pokemon/vileplume/overworld_shiny.gbapal");
-#define gOverworldPalette_Paras gOverworldPalette_Paras
-const u16 gOverworldPalette_Paras[] = INCBIN_U16("graphics/pokemon/paras/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Paras gShinyOverworldPalette_Paras
-const u16 gShinyOverworldPalette_Paras[] = INCBIN_U16("graphics/pokemon/paras/overworld_shiny.gbapal");
-#define gOverworldPalette_Parasect gOverworldPalette_Parasect
-const u16 gOverworldPalette_Parasect[] = INCBIN_U16("graphics/pokemon/parasect/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Parasect gShinyOverworldPalette_Parasect
-const u16 gShinyOverworldPalette_Parasect[] = INCBIN_U16("graphics/pokemon/parasect/overworld_shiny.gbapal");
-#define gOverworldPalette_Venonat gOverworldPalette_Venonat
-const u16 gOverworldPalette_Venonat[] = INCBIN_U16("graphics/pokemon/venonat/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Venonat gShinyOverworldPalette_Venonat
-const u16 gShinyOverworldPalette_Venonat[] = INCBIN_U16("graphics/pokemon/venonat/overworld_shiny.gbapal");
-#define gOverworldPalette_Venomoth gOverworldPalette_Venomoth
-const u16 gOverworldPalette_Venomoth[] = INCBIN_U16("graphics/pokemon/venomoth/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Venomoth gShinyOverworldPalette_Venomoth
-const u16 gShinyOverworldPalette_Venomoth[] = INCBIN_U16("graphics/pokemon/venomoth/overworld_shiny.gbapal");
-#define gOverworldPalette_Diglett gOverworldPalette_Diglett
-const u16 gOverworldPalette_Diglett[] = INCBIN_U16("graphics/pokemon/diglett/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Diglett gShinyOverworldPalette_Diglett
-const u16 gShinyOverworldPalette_Diglett[] = INCBIN_U16("graphics/pokemon/diglett/overworld_shiny.gbapal");
-#define gOverworldPalette_Dugtrio gOverworldPalette_Dugtrio
-const u16 gOverworldPalette_Dugtrio[] = INCBIN_U16("graphics/pokemon/dugtrio/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Dugtrio gShinyOverworldPalette_Dugtrio
-const u16 gShinyOverworldPalette_Dugtrio[] = INCBIN_U16("graphics/pokemon/dugtrio/overworld_shiny.gbapal");
-#define gOverworldPalette_Meowth gOverworldPalette_Meowth
-const u16 gOverworldPalette_Meowth[] = INCBIN_U16("graphics/pokemon/meowth/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Meowth gShinyOverworldPalette_Meowth
-const u16 gShinyOverworldPalette_Meowth[] = INCBIN_U16("graphics/pokemon/meowth/overworld_shiny.gbapal");
-#define gOverworldPalette_Persian gOverworldPalette_Persian
-const u16 gOverworldPalette_Persian[] = INCBIN_U16("graphics/pokemon/persian/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Persian gShinyOverworldPalette_Persian
-const u16 gShinyOverworldPalette_Persian[] = INCBIN_U16("graphics/pokemon/persian/overworld_shiny.gbapal");
-#define gOverworldPalette_Psyduck gOverworldPalette_Psyduck
-const u16 gOverworldPalette_Psyduck[] = INCBIN_U16("graphics/pokemon/psyduck/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Psyduck gShinyOverworldPalette_Psyduck
-const u16 gShinyOverworldPalette_Psyduck[] = INCBIN_U16("graphics/pokemon/psyduck/overworld_shiny.gbapal");
-#define gOverworldPalette_Golduck gOverworldPalette_Golduck
-const u16 gOverworldPalette_Golduck[] = INCBIN_U16("graphics/pokemon/golduck/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Golduck gShinyOverworldPalette_Golduck
-const u16 gShinyOverworldPalette_Golduck[] = INCBIN_U16("graphics/pokemon/golduck/overworld_shiny.gbapal");
-#define gOverworldPalette_Mankey gOverworldPalette_Mankey
-const u16 gOverworldPalette_Mankey[] = INCBIN_U16("graphics/pokemon/mankey/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Mankey gShinyOverworldPalette_Mankey
-const u16 gShinyOverworldPalette_Mankey[] = INCBIN_U16("graphics/pokemon/mankey/overworld_shiny.gbapal");
-#define gOverworldPalette_Primeape gOverworldPalette_Primeape
-const u16 gOverworldPalette_Primeape[] = INCBIN_U16("graphics/pokemon/primeape/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Primeape gShinyOverworldPalette_Primeape
-const u16 gShinyOverworldPalette_Primeape[] = INCBIN_U16("graphics/pokemon/primeape/overworld_shiny.gbapal");
-#define gOverworldPalette_Growlithe gOverworldPalette_Growlithe
-const u16 gOverworldPalette_Growlithe[] = INCBIN_U16("graphics/pokemon/growlithe/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Growlithe gShinyOverworldPalette_Growlithe
-const u16 gShinyOverworldPalette_Growlithe[] = INCBIN_U16("graphics/pokemon/growlithe/overworld_shiny.gbapal");
-#define gOverworldPalette_Arcanine gOverworldPalette_Arcanine
-const u16 gOverworldPalette_Arcanine[] = INCBIN_U16("graphics/pokemon/arcanine/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Arcanine gShinyOverworldPalette_Arcanine
-const u16 gShinyOverworldPalette_Arcanine[] = INCBIN_U16("graphics/pokemon/arcanine/overworld_shiny.gbapal");
-#define gOverworldPalette_Poliwag gOverworldPalette_Poliwag
-const u16 gOverworldPalette_Poliwag[] = INCBIN_U16("graphics/pokemon/poliwag/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Poliwag gShinyOverworldPalette_Poliwag
-const u16 gShinyOverworldPalette_Poliwag[] = INCBIN_U16("graphics/pokemon/poliwag/overworld_shiny.gbapal");
-#define gOverworldPalette_Poliwhirl gOverworldPalette_Poliwhirl
-const u16 gOverworldPalette_Poliwhirl[] = INCBIN_U16("graphics/pokemon/poliwhirl/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Poliwhirl gShinyOverworldPalette_Poliwhirl
-const u16 gShinyOverworldPalette_Poliwhirl[] = INCBIN_U16("graphics/pokemon/poliwhirl/overworld_shiny.gbapal");
-#define gOverworldPalette_Poliwrath gOverworldPalette_Poliwrath
-const u16 gOverworldPalette_Poliwrath[] = INCBIN_U16("graphics/pokemon/poliwrath/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Poliwrath gShinyOverworldPalette_Poliwrath
-const u16 gShinyOverworldPalette_Poliwrath[] = INCBIN_U16("graphics/pokemon/poliwrath/overworld_shiny.gbapal");
-#define gOverworldPalette_Abra gOverworldPalette_Abra
-const u16 gOverworldPalette_Abra[] = INCBIN_U16("graphics/pokemon/abra/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Abra gShinyOverworldPalette_Abra
-const u16 gShinyOverworldPalette_Abra[] = INCBIN_U16("graphics/pokemon/abra/overworld_shiny.gbapal");
-#define gOverworldPalette_Kadabra gOverworldPalette_Kadabra
-const u16 gOverworldPalette_Kadabra[] = INCBIN_U16("graphics/pokemon/kadabra/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Kadabra gShinyOverworldPalette_Kadabra
-const u16 gShinyOverworldPalette_Kadabra[] = INCBIN_U16("graphics/pokemon/kadabra/overworld_shiny.gbapal");
-#define gOverworldPalette_Alakazam gOverworldPalette_Alakazam
-const u16 gOverworldPalette_Alakazam[] = INCBIN_U16("graphics/pokemon/alakazam/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Alakazam gShinyOverworldPalette_Alakazam
-const u16 gShinyOverworldPalette_Alakazam[] = INCBIN_U16("graphics/pokemon/alakazam/overworld_shiny.gbapal");
-#define gOverworldPalette_Machop gOverworldPalette_Machop
-const u16 gOverworldPalette_Machop[] = INCBIN_U16("graphics/pokemon/machop/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Machop gShinyOverworldPalette_Machop
-const u16 gShinyOverworldPalette_Machop[] = INCBIN_U16("graphics/pokemon/machop/overworld_shiny.gbapal");
-#define gOverworldPalette_Machoke gOverworldPalette_Machoke
-const u16 gOverworldPalette_Machoke[] = INCBIN_U16("graphics/pokemon/machoke/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Machoke gShinyOverworldPalette_Machoke
-const u16 gShinyOverworldPalette_Machoke[] = INCBIN_U16("graphics/pokemon/machoke/overworld_shiny.gbapal");
-#define gOverworldPalette_Machamp gOverworldPalette_Machamp
-const u16 gOverworldPalette_Machamp[] = INCBIN_U16("graphics/pokemon/machamp/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Machamp gShinyOverworldPalette_Machamp
-const u16 gShinyOverworldPalette_Machamp[] = INCBIN_U16("graphics/pokemon/machamp/overworld_shiny.gbapal");
-#define gOverworldPalette_Bellsprout gOverworldPalette_Bellsprout
-const u16 gOverworldPalette_Bellsprout[] = INCBIN_U16("graphics/pokemon/bellsprout/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Bellsprout gShinyOverworldPalette_Bellsprout
-const u16 gShinyOverworldPalette_Bellsprout[] = INCBIN_U16("graphics/pokemon/bellsprout/overworld_shiny.gbapal");
-#define gOverworldPalette_Weepinbell gOverworldPalette_Weepinbell
-const u16 gOverworldPalette_Weepinbell[] = INCBIN_U16("graphics/pokemon/weepinbell/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Weepinbell gShinyOverworldPalette_Weepinbell
-const u16 gShinyOverworldPalette_Weepinbell[] = INCBIN_U16("graphics/pokemon/weepinbell/overworld_shiny.gbapal");
-#define gOverworldPalette_Victreebel gOverworldPalette_Victreebel
-const u16 gOverworldPalette_Victreebel[] = INCBIN_U16("graphics/pokemon/victreebel/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Victreebel gShinyOverworldPalette_Victreebel
-const u16 gShinyOverworldPalette_Victreebel[] = INCBIN_U16("graphics/pokemon/victreebel/overworld_shiny.gbapal");
-#define gOverworldPalette_Tentacool gOverworldPalette_Tentacool
-const u16 gOverworldPalette_Tentacool[] = INCBIN_U16("graphics/pokemon/tentacool/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Tentacool gShinyOverworldPalette_Tentacool
-const u16 gShinyOverworldPalette_Tentacool[] = INCBIN_U16("graphics/pokemon/tentacool/overworld_shiny.gbapal");
-#define gOverworldPalette_Tentacruel gOverworldPalette_Tentacruel
-const u16 gOverworldPalette_Tentacruel[] = INCBIN_U16("graphics/pokemon/tentacruel/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Tentacruel gShinyOverworldPalette_Tentacruel
-const u16 gShinyOverworldPalette_Tentacruel[] = INCBIN_U16("graphics/pokemon/tentacruel/overworld_shiny.gbapal");
-#define gOverworldPalette_Geodude gOverworldPalette_Geodude
-const u16 gOverworldPalette_Geodude[] = INCBIN_U16("graphics/pokemon/geodude/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Geodude gShinyOverworldPalette_Geodude
-const u16 gShinyOverworldPalette_Geodude[] = INCBIN_U16("graphics/pokemon/geodude/overworld_shiny.gbapal");
-#define gOverworldPalette_Graveler gOverworldPalette_Graveler
-const u16 gOverworldPalette_Graveler[] = INCBIN_U16("graphics/pokemon/graveler/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Graveler gShinyOverworldPalette_Graveler
-const u16 gShinyOverworldPalette_Graveler[] = INCBIN_U16("graphics/pokemon/graveler/overworld_shiny.gbapal");
-#define gOverworldPalette_Golem gOverworldPalette_Golem
-const u16 gOverworldPalette_Golem[] = INCBIN_U16("graphics/pokemon/golem/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Golem gShinyOverworldPalette_Golem
-const u16 gShinyOverworldPalette_Golem[] = INCBIN_U16("graphics/pokemon/golem/overworld_shiny.gbapal");
-#define gOverworldPalette_Ponyta gOverworldPalette_Ponyta
-const u16 gOverworldPalette_Ponyta[] = INCBIN_U16("graphics/pokemon/ponyta/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Ponyta gShinyOverworldPalette_Ponyta
-const u16 gShinyOverworldPalette_Ponyta[] = INCBIN_U16("graphics/pokemon/ponyta/overworld_shiny.gbapal");
-#define gOverworldPalette_Rapidash gOverworldPalette_Rapidash
-const u16 gOverworldPalette_Rapidash[] = INCBIN_U16("graphics/pokemon/rapidash/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Rapidash gShinyOverworldPalette_Rapidash
-const u16 gShinyOverworldPalette_Rapidash[] = INCBIN_U16("graphics/pokemon/rapidash/overworld_shiny.gbapal");
-#define gOverworldPalette_Slowpoke gOverworldPalette_Slowpoke
-const u16 gOverworldPalette_Slowpoke[] = INCBIN_U16("graphics/pokemon/slowpoke/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Slowpoke gShinyOverworldPalette_Slowpoke
-const u16 gShinyOverworldPalette_Slowpoke[] = INCBIN_U16("graphics/pokemon/slowpoke/overworld_shiny.gbapal");
-#define gOverworldPalette_Slowbro gOverworldPalette_Slowbro
-const u16 gOverworldPalette_Slowbro[] = INCBIN_U16("graphics/pokemon/slowbro/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Slowbro gShinyOverworldPalette_Slowbro
-extern const u16 gShinyOverworldPalette_Slowbro[16] __attribute__((alias("gOverworldPalette_Slowbro")));
-#define gOverworldPalette_Magnemite gOverworldPalette_Magnemite
-const u16 gOverworldPalette_Magnemite[] = INCBIN_U16("graphics/pokemon/magnemite/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Magnemite gShinyOverworldPalette_Magnemite
-const u16 gShinyOverworldPalette_Magnemite[] = INCBIN_U16("graphics/pokemon/magnemite/overworld_shiny.gbapal");
-#define gOverworldPalette_Magneton gOverworldPalette_Magneton
-const u16 gOverworldPalette_Magneton[] = INCBIN_U16("graphics/pokemon/magneton/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Magneton gShinyOverworldPalette_Magneton
-const u16 gShinyOverworldPalette_Magneton[] = INCBIN_U16("graphics/pokemon/magneton/overworld_shiny.gbapal");
-#define gOverworldPalette_Farfetchd gOverworldPalette_Farfetchd
-const u16 gOverworldPalette_Farfetchd[] = INCBIN_U16("graphics/pokemon/farfetchd/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Farfetchd gShinyOverworldPalette_Farfetchd
-const u16 gShinyOverworldPalette_Farfetchd[] = INCBIN_U16("graphics/pokemon/farfetchd/overworld_shiny.gbapal");
-#define gOverworldPalette_Doduo gOverworldPalette_Doduo
-const u16 gOverworldPalette_Doduo[] = INCBIN_U16("graphics/pokemon/doduo/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Doduo gShinyOverworldPalette_Doduo
-const u16 gShinyOverworldPalette_Doduo[] = INCBIN_U16("graphics/pokemon/doduo/overworld_shiny.gbapal");
-#define gOverworldPalette_Dodrio gOverworldPalette_Dodrio
-const u16 gOverworldPalette_Dodrio[] = INCBIN_U16("graphics/pokemon/dodrio/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Dodrio gShinyOverworldPalette_Dodrio
-const u16 gShinyOverworldPalette_Dodrio[] = INCBIN_U16("graphics/pokemon/dodrio/overworld_shiny.gbapal");
-#define gOverworldPalette_Seel gOverworldPalette_Seel
-const u16 gOverworldPalette_Seel[] = INCBIN_U16("graphics/pokemon/seel/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Seel gShinyOverworldPalette_Seel
-const u16 gShinyOverworldPalette_Seel[] = INCBIN_U16("graphics/pokemon/seel/overworld_shiny.gbapal");
-#define gOverworldPalette_Dewgong gOverworldPalette_Dewgong
-const u16 gOverworldPalette_Dewgong[] = INCBIN_U16("graphics/pokemon/dewgong/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Dewgong gShinyOverworldPalette_Dewgong
-const u16 gShinyOverworldPalette_Dewgong[] = INCBIN_U16("graphics/pokemon/dewgong/overworld_shiny.gbapal");
-#define gOverworldPalette_Grimer gOverworldPalette_Grimer
-const u16 gOverworldPalette_Grimer[] = INCBIN_U16("graphics/pokemon/grimer/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Grimer gShinyOverworldPalette_Grimer
-const u16 gShinyOverworldPalette_Grimer[] = INCBIN_U16("graphics/pokemon/grimer/overworld_shiny.gbapal");
-#define gOverworldPalette_Muk gOverworldPalette_Muk
-const u16 gOverworldPalette_Muk[] = INCBIN_U16("graphics/pokemon/muk/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Muk gShinyOverworldPalette_Muk
-const u16 gShinyOverworldPalette_Muk[] = INCBIN_U16("graphics/pokemon/muk/overworld_shiny.gbapal");
-#define gOverworldPalette_Shellder gOverworldPalette_Shellder
-const u16 gOverworldPalette_Shellder[] = INCBIN_U16("graphics/pokemon/shellder/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Shellder gShinyOverworldPalette_Shellder
-const u16 gShinyOverworldPalette_Shellder[] = INCBIN_U16("graphics/pokemon/shellder/overworld_shiny.gbapal");
-#define gOverworldPalette_Cloyster gOverworldPalette_Cloyster
-const u16 gOverworldPalette_Cloyster[] = INCBIN_U16("graphics/pokemon/cloyster/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Cloyster gShinyOverworldPalette_Cloyster
-const u16 gShinyOverworldPalette_Cloyster[] = INCBIN_U16("graphics/pokemon/cloyster/overworld_shiny.gbapal");
-#define gOverworldPalette_Gastly gOverworldPalette_Gastly
-const u16 gOverworldPalette_Gastly[] = INCBIN_U16("graphics/pokemon/gastly/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Gastly gShinyOverworldPalette_Gastly
-const u16 gShinyOverworldPalette_Gastly[] = INCBIN_U16("graphics/pokemon/gastly/overworld_shiny.gbapal");
-#define gOverworldPalette_Haunter gOverworldPalette_Haunter
-const u16 gOverworldPalette_Haunter[] = INCBIN_U16("graphics/pokemon/haunter/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Haunter gShinyOverworldPalette_Haunter
-const u16 gShinyOverworldPalette_Haunter[] = INCBIN_U16("graphics/pokemon/haunter/overworld_shiny.gbapal");
-#define gOverworldPalette_Gengar gOverworldPalette_Gengar
-const u16 gOverworldPalette_Gengar[] = INCBIN_U16("graphics/pokemon/gengar/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Gengar gShinyOverworldPalette_Gengar
-const u16 gShinyOverworldPalette_Gengar[] = INCBIN_U16("graphics/pokemon/gengar/overworld_shiny.gbapal");
-#define gOverworldPalette_Onix gOverworldPalette_Onix
-const u16 gOverworldPalette_Onix[] = INCBIN_U16("graphics/pokemon/onix/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Onix gShinyOverworldPalette_Onix
-const u16 gShinyOverworldPalette_Onix[] = INCBIN_U16("graphics/pokemon/onix/overworld_shiny.gbapal");
-#define gOverworldPalette_Drowzee gOverworldPalette_Drowzee
-const u16 gOverworldPalette_Drowzee[] = INCBIN_U16("graphics/pokemon/drowzee/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Drowzee gShinyOverworldPalette_Drowzee
-const u16 gShinyOverworldPalette_Drowzee[] = INCBIN_U16("graphics/pokemon/drowzee/overworld_shiny.gbapal");
-#define gOverworldPalette_Hypno gOverworldPalette_Hypno
-const u16 gOverworldPalette_Hypno[] = INCBIN_U16("graphics/pokemon/hypno/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Hypno gShinyOverworldPalette_Hypno
-const u16 gShinyOverworldPalette_Hypno[] = INCBIN_U16("graphics/pokemon/hypno/overworld_shiny.gbapal");
-#define gOverworldPalette_Krabby gOverworldPalette_Krabby
-const u16 gOverworldPalette_Krabby[] = INCBIN_U16("graphics/pokemon/krabby/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Krabby gShinyOverworldPalette_Krabby
-const u16 gShinyOverworldPalette_Krabby[] = INCBIN_U16("graphics/pokemon/krabby/overworld_shiny.gbapal");
-#define gOverworldPalette_Kingler gOverworldPalette_Kingler
-const u16 gOverworldPalette_Kingler[] = INCBIN_U16("graphics/pokemon/kingler/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Kingler gShinyOverworldPalette_Kingler
-const u16 gShinyOverworldPalette_Kingler[] = INCBIN_U16("graphics/pokemon/kingler/overworld_shiny.gbapal");
-#define gOverworldPalette_Voltorb gOverworldPalette_Voltorb
-const u16 gOverworldPalette_Voltorb[] = INCBIN_U16("graphics/pokemon/voltorb/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Voltorb gShinyOverworldPalette_Voltorb
-const u16 gShinyOverworldPalette_Voltorb[] = INCBIN_U16("graphics/pokemon/voltorb/overworld_shiny.gbapal");
-#define gOverworldPalette_Electrode gOverworldPalette_Electrode
-const u16 gOverworldPalette_Electrode[] = INCBIN_U16("graphics/pokemon/electrode/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Electrode gShinyOverworldPalette_Electrode
-const u16 gShinyOverworldPalette_Electrode[] = INCBIN_U16("graphics/pokemon/electrode/overworld_shiny.gbapal");
-#define gOverworldPalette_Exeggcute gOverworldPalette_Exeggcute
-const u16 gOverworldPalette_Exeggcute[] = INCBIN_U16("graphics/pokemon/exeggcute/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Exeggcute gShinyOverworldPalette_Exeggcute
-const u16 gShinyOverworldPalette_Exeggcute[] = INCBIN_U16("graphics/pokemon/exeggcute/overworld_shiny.gbapal");
-#define gOverworldPalette_Exeggutor gOverworldPalette_Exeggutor
-const u16 gOverworldPalette_Exeggutor[] = INCBIN_U16("graphics/pokemon/exeggutor/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Exeggutor gShinyOverworldPalette_Exeggutor
-const u16 gShinyOverworldPalette_Exeggutor[] = INCBIN_U16("graphics/pokemon/exeggutor/overworld_shiny.gbapal");
-#define gOverworldPalette_Cubone gOverworldPalette_Cubone
-const u16 gOverworldPalette_Cubone[] = INCBIN_U16("graphics/pokemon/cubone/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Cubone gShinyOverworldPalette_Cubone
-const u16 gShinyOverworldPalette_Cubone[] = INCBIN_U16("graphics/pokemon/cubone/overworld_shiny.gbapal");
-#define gOverworldPalette_Marowak gOverworldPalette_Marowak
-const u16 gOverworldPalette_Marowak[] = INCBIN_U16("graphics/pokemon/marowak/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Marowak gShinyOverworldPalette_Marowak
-const u16 gShinyOverworldPalette_Marowak[] = INCBIN_U16("graphics/pokemon/marowak/overworld_shiny.gbapal");
-#define gOverworldPalette_Hitmonlee gOverworldPalette_Hitmonlee
-const u16 gOverworldPalette_Hitmonlee[] = INCBIN_U16("graphics/pokemon/hitmonlee/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Hitmonlee gShinyOverworldPalette_Hitmonlee
-const u16 gShinyOverworldPalette_Hitmonlee[] = INCBIN_U16("graphics/pokemon/hitmonlee/overworld_shiny.gbapal");
-#define gOverworldPalette_Hitmonchan gOverworldPalette_Hitmonchan
-const u16 gOverworldPalette_Hitmonchan[] = INCBIN_U16("graphics/pokemon/hitmonchan/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Hitmonchan gShinyOverworldPalette_Hitmonchan
-const u16 gShinyOverworldPalette_Hitmonchan[] = INCBIN_U16("graphics/pokemon/hitmonchan/overworld_shiny.gbapal");
-#define gOverworldPalette_Lickitung gOverworldPalette_Lickitung
-const u16 gOverworldPalette_Lickitung[] = INCBIN_U16("graphics/pokemon/lickitung/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Lickitung gShinyOverworldPalette_Lickitung
-const u16 gShinyOverworldPalette_Lickitung[] = INCBIN_U16("graphics/pokemon/lickitung/overworld_shiny.gbapal");
-#define gOverworldPalette_Koffing gOverworldPalette_Koffing
-const u16 gOverworldPalette_Koffing[] = INCBIN_U16("graphics/pokemon/koffing/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Koffing gShinyOverworldPalette_Koffing
-const u16 gShinyOverworldPalette_Koffing[] = INCBIN_U16("graphics/pokemon/koffing/overworld_shiny.gbapal");
-#define gOverworldPalette_Weezing gOverworldPalette_Weezing
-const u16 gOverworldPalette_Weezing[] = INCBIN_U16("graphics/pokemon/weezing/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Weezing gShinyOverworldPalette_Weezing
-const u16 gShinyOverworldPalette_Weezing[] = INCBIN_U16("graphics/pokemon/weezing/overworld_shiny.gbapal");
-#define gOverworldPalette_Rhyhorn gOverworldPalette_Rhyhorn
-const u16 gOverworldPalette_Rhyhorn[] = INCBIN_U16("graphics/pokemon/rhyhorn/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Rhyhorn gShinyOverworldPalette_Rhyhorn
-const u16 gShinyOverworldPalette_Rhyhorn[] = INCBIN_U16("graphics/pokemon/rhyhorn/overworld_shiny.gbapal");
-#define gOverworldPalette_Rhydon gOverworldPalette_Rhydon
-const u16 gOverworldPalette_Rhydon[] = INCBIN_U16("graphics/pokemon/rhydon/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Rhydon gShinyOverworldPalette_Rhydon
-const u16 gShinyOverworldPalette_Rhydon[] = INCBIN_U16("graphics/pokemon/rhydon/overworld_shiny.gbapal");
-#define gOverworldPalette_Chansey gOverworldPalette_Chansey
-const u16 gOverworldPalette_Chansey[] = INCBIN_U16("graphics/pokemon/chansey/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Chansey gShinyOverworldPalette_Chansey
-const u16 gShinyOverworldPalette_Chansey[] = INCBIN_U16("graphics/pokemon/chansey/overworld_shiny.gbapal");
-#define gOverworldPalette_Tangela gOverworldPalette_Tangela
-const u16 gOverworldPalette_Tangela[] = INCBIN_U16("graphics/pokemon/tangela/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Tangela gShinyOverworldPalette_Tangela
-const u16 gShinyOverworldPalette_Tangela[] = INCBIN_U16("graphics/pokemon/tangela/overworld_shiny.gbapal");
-#define gOverworldPalette_Kangaskhan gOverworldPalette_Kangaskhan
-const u16 gOverworldPalette_Kangaskhan[] = INCBIN_U16("graphics/pokemon/kangaskhan/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Kangaskhan gShinyOverworldPalette_Kangaskhan
-const u16 gShinyOverworldPalette_Kangaskhan[] = INCBIN_U16("graphics/pokemon/kangaskhan/overworld_shiny.gbapal");
-#define gOverworldPalette_Horsea gOverworldPalette_Horsea
-const u16 gOverworldPalette_Horsea[] = INCBIN_U16("graphics/pokemon/horsea/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Horsea gShinyOverworldPalette_Horsea
-const u16 gShinyOverworldPalette_Horsea[] = INCBIN_U16("graphics/pokemon/horsea/overworld_shiny.gbapal");
-#define gOverworldPalette_Seadra gOverworldPalette_Seadra
-const u16 gOverworldPalette_Seadra[] = INCBIN_U16("graphics/pokemon/seadra/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Seadra gShinyOverworldPalette_Seadra
-const u16 gShinyOverworldPalette_Seadra[] = INCBIN_U16("graphics/pokemon/seadra/overworld_shiny.gbapal");
-#define gOverworldPalette_Goldeen gOverworldPalette_Goldeen
-const u16 gOverworldPalette_Goldeen[] = INCBIN_U16("graphics/pokemon/goldeen/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Goldeen gShinyOverworldPalette_Goldeen
-const u16 gShinyOverworldPalette_Goldeen[] = INCBIN_U16("graphics/pokemon/goldeen/overworld_shiny.gbapal");
-#define gOverworldPalette_Seaking gOverworldPalette_Seaking
-const u16 gOverworldPalette_Seaking[] = INCBIN_U16("graphics/pokemon/seaking/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Seaking gShinyOverworldPalette_Seaking
-const u16 gShinyOverworldPalette_Seaking[] = INCBIN_U16("graphics/pokemon/seaking/overworld_shiny.gbapal");
-#define gOverworldPalette_Staryu gOverworldPalette_Staryu
-const u16 gOverworldPalette_Staryu[] = INCBIN_U16("graphics/pokemon/staryu/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Staryu gShinyOverworldPalette_Staryu
-const u16 gShinyOverworldPalette_Staryu[] = INCBIN_U16("graphics/pokemon/staryu/overworld_shiny.gbapal");
-#define gOverworldPalette_Starmie gOverworldPalette_Starmie
-const u16 gOverworldPalette_Starmie[] = INCBIN_U16("graphics/pokemon/starmie/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Starmie gShinyOverworldPalette_Starmie
-const u16 gShinyOverworldPalette_Starmie[] = INCBIN_U16("graphics/pokemon/starmie/overworld_shiny.gbapal");
-#define gOverworldPalette_MrMime gOverworldPalette_MrMime
-const u16 gOverworldPalette_MrMime[] = INCBIN_U16("graphics/pokemon/mr_mime/overworld_normal.gbapal");
-#define gShinyOverworldPalette_MrMime gShinyOverworldPalette_MrMime
-const u16 gShinyOverworldPalette_MrMime[] = INCBIN_U16("graphics/pokemon/mr_mime/overworld_shiny.gbapal");
-#define gOverworldPalette_Scyther gOverworldPalette_Scyther
-const u16 gOverworldPalette_Scyther[] = INCBIN_U16("graphics/pokemon/scyther/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Scyther gShinyOverworldPalette_Scyther
-extern const u16 gShinyOverworldPalette_Scyther[16] __attribute__((alias("gOverworldPalette_Scyther")));
-#define gOverworldPalette_Jynx gOverworldPalette_Jynx
-const u16 gOverworldPalette_Jynx[] = INCBIN_U16("graphics/pokemon/jynx/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Jynx gShinyOverworldPalette_Jynx
-const u16 gShinyOverworldPalette_Jynx[] = INCBIN_U16("graphics/pokemon/jynx/overworld_shiny.gbapal");
-#define gOverworldPalette_Electabuzz gOverworldPalette_Electabuzz
-const u16 gOverworldPalette_Electabuzz[] = INCBIN_U16("graphics/pokemon/electabuzz/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Electabuzz gShinyOverworldPalette_Electabuzz
-const u16 gShinyOverworldPalette_Electabuzz[] = INCBIN_U16("graphics/pokemon/electabuzz/overworld_shiny.gbapal");
-#define gOverworldPalette_Magmar gOverworldPalette_Magmar
-const u16 gOverworldPalette_Magmar[] = INCBIN_U16("graphics/pokemon/magmar/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Magmar gShinyOverworldPalette_Magmar
-const u16 gShinyOverworldPalette_Magmar[] = INCBIN_U16("graphics/pokemon/magmar/overworld_shiny.gbapal");
-#define gOverworldPalette_Pinsir gOverworldPalette_Pinsir
-const u16 gOverworldPalette_Pinsir[] = INCBIN_U16("graphics/pokemon/pinsir/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Pinsir gShinyOverworldPalette_Pinsir
-const u16 gShinyOverworldPalette_Pinsir[] = INCBIN_U16("graphics/pokemon/pinsir/overworld_shiny.gbapal");
-#define gOverworldPalette_Tauros gOverworldPalette_Tauros
-const u16 gOverworldPalette_Tauros[] = INCBIN_U16("graphics/pokemon/tauros/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Tauros gShinyOverworldPalette_Tauros
-const u16 gShinyOverworldPalette_Tauros[] = INCBIN_U16("graphics/pokemon/tauros/overworld_shiny.gbapal");
-#define gOverworldPalette_Magikarp gOverworldPalette_Magikarp
-const u16 gOverworldPalette_Magikarp[] = INCBIN_U16("graphics/pokemon/magikarp/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Magikarp gShinyOverworldPalette_Magikarp
-const u16 gShinyOverworldPalette_Magikarp[] = INCBIN_U16("graphics/pokemon/magikarp/overworld_shiny.gbapal");
-#define gOverworldPalette_Gyarados gOverworldPalette_Gyarados
-const u16 gOverworldPalette_Gyarados[] = INCBIN_U16("graphics/pokemon/gyarados/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Gyarados gShinyOverworldPalette_Gyarados
-const u16 gShinyOverworldPalette_Gyarados[] = INCBIN_U16("graphics/pokemon/gyarados/overworld_shiny.gbapal");
-#define gOverworldPalette_Lapras gOverworldPalette_Lapras
-const u16 gOverworldPalette_Lapras[] = INCBIN_U16("graphics/pokemon/lapras/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Lapras gShinyOverworldPalette_Lapras
-const u16 gShinyOverworldPalette_Lapras[] = INCBIN_U16("graphics/pokemon/lapras/overworld_shiny.gbapal");
-#define gOverworldPalette_Ditto gOverworldPalette_Ditto
-const u16 gOverworldPalette_Ditto[] = INCBIN_U16("graphics/pokemon/ditto/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Ditto gShinyOverworldPalette_Ditto
-const u16 gShinyOverworldPalette_Ditto[] = INCBIN_U16("graphics/pokemon/ditto/overworld_shiny.gbapal");
-#define gOverworldPalette_Eevee gOverworldPalette_Eevee
-const u16 gOverworldPalette_Eevee[] = INCBIN_U16("graphics/pokemon/eevee/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Eevee gShinyOverworldPalette_Eevee
-const u16 gShinyOverworldPalette_Eevee[] = INCBIN_U16("graphics/pokemon/eevee/overworld_shiny.gbapal");
-#define gOverworldPalette_Vaporeon gOverworldPalette_Vaporeon
-const u16 gOverworldPalette_Vaporeon[] = INCBIN_U16("graphics/pokemon/vaporeon/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Vaporeon gShinyOverworldPalette_Vaporeon
-const u16 gShinyOverworldPalette_Vaporeon[] = INCBIN_U16("graphics/pokemon/vaporeon/overworld_shiny.gbapal");
-#define gOverworldPalette_Jolteon gOverworldPalette_Jolteon
-const u16 gOverworldPalette_Jolteon[] = INCBIN_U16("graphics/pokemon/jolteon/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Jolteon gShinyOverworldPalette_Jolteon
-const u16 gShinyOverworldPalette_Jolteon[] = INCBIN_U16("graphics/pokemon/jolteon/overworld_shiny.gbapal");
-#define gOverworldPalette_Flareon gOverworldPalette_Flareon
-const u16 gOverworldPalette_Flareon[] = INCBIN_U16("graphics/pokemon/flareon/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Flareon gShinyOverworldPalette_Flareon
-const u16 gShinyOverworldPalette_Flareon[] = INCBIN_U16("graphics/pokemon/flareon/overworld_shiny.gbapal");
-#define gOverworldPalette_Porygon gOverworldPalette_Porygon
-const u16 gOverworldPalette_Porygon[] = INCBIN_U16("graphics/pokemon/porygon/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Porygon gShinyOverworldPalette_Porygon
-const u16 gShinyOverworldPalette_Porygon[] = INCBIN_U16("graphics/pokemon/porygon/overworld_shiny.gbapal");
-#define gOverworldPalette_Omanyte gOverworldPalette_Omanyte
-const u16 gOverworldPalette_Omanyte[] = INCBIN_U16("graphics/pokemon/omanyte/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Omanyte gShinyOverworldPalette_Omanyte
-const u16 gShinyOverworldPalette_Omanyte[] = INCBIN_U16("graphics/pokemon/omanyte/overworld_shiny.gbapal");
-#define gOverworldPalette_Omastar gOverworldPalette_Omastar
-const u16 gOverworldPalette_Omastar[] = INCBIN_U16("graphics/pokemon/omastar/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Omastar gShinyOverworldPalette_Omastar
-const u16 gShinyOverworldPalette_Omastar[] = INCBIN_U16("graphics/pokemon/omastar/overworld_shiny.gbapal");
-#define gOverworldPalette_Kabuto gOverworldPalette_Kabuto
-const u16 gOverworldPalette_Kabuto[] = INCBIN_U16("graphics/pokemon/kabuto/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Kabuto gShinyOverworldPalette_Kabuto
-const u16 gShinyOverworldPalette_Kabuto[] = INCBIN_U16("graphics/pokemon/kabuto/overworld_shiny.gbapal");
-#define gOverworldPalette_Kabutops gOverworldPalette_Kabutops
-const u16 gOverworldPalette_Kabutops[] = INCBIN_U16("graphics/pokemon/kabutops/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Kabutops gShinyOverworldPalette_Kabutops
-const u16 gShinyOverworldPalette_Kabutops[] = INCBIN_U16("graphics/pokemon/kabutops/overworld_shiny.gbapal");
-#define gOverworldPalette_Aerodactyl gOverworldPalette_Aerodactyl
-const u16 gOverworldPalette_Aerodactyl[] = INCBIN_U16("graphics/pokemon/aerodactyl/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Aerodactyl gShinyOverworldPalette_Aerodactyl
-const u16 gShinyOverworldPalette_Aerodactyl[] = INCBIN_U16("graphics/pokemon/aerodactyl/overworld_shiny.gbapal");
-#define gOverworldPalette_Snorlax gOverworldPalette_Snorlax
-const u16 gOverworldPalette_Snorlax[] = INCBIN_U16("graphics/pokemon/snorlax/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Snorlax gShinyOverworldPalette_Snorlax
-const u16 gShinyOverworldPalette_Snorlax[] = INCBIN_U16("graphics/pokemon/snorlax/overworld_shiny.gbapal");
-#define gOverworldPalette_Articuno gOverworldPalette_Articuno
-const u16 gOverworldPalette_Articuno[] = INCBIN_U16("graphics/pokemon/articuno/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Articuno gShinyOverworldPalette_Articuno
-const u16 gShinyOverworldPalette_Articuno[] = INCBIN_U16("graphics/pokemon/articuno/overworld_shiny.gbapal");
-#define gOverworldPalette_Zapdos gOverworldPalette_Zapdos
-const u16 gOverworldPalette_Zapdos[] = INCBIN_U16("graphics/pokemon/zapdos/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Zapdos gShinyOverworldPalette_Zapdos
-const u16 gShinyOverworldPalette_Zapdos[] = INCBIN_U16("graphics/pokemon/zapdos/overworld_shiny.gbapal");
-#define gOverworldPalette_Moltres gOverworldPalette_Moltres
-const u16 gOverworldPalette_Moltres[] = INCBIN_U16("graphics/pokemon/moltres/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Moltres gShinyOverworldPalette_Moltres
-const u16 gShinyOverworldPalette_Moltres[] = INCBIN_U16("graphics/pokemon/moltres/overworld_shiny.gbapal");
-#define gOverworldPalette_Dratini gOverworldPalette_Dratini
-const u16 gOverworldPalette_Dratini[] = INCBIN_U16("graphics/pokemon/dratini/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Dratini gShinyOverworldPalette_Dratini
-const u16 gShinyOverworldPalette_Dratini[] = INCBIN_U16("graphics/pokemon/dratini/overworld_shiny.gbapal");
-#define gOverworldPalette_Dragonair gOverworldPalette_Dragonair
-const u16 gOverworldPalette_Dragonair[] = INCBIN_U16("graphics/pokemon/dragonair/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Dragonair gShinyOverworldPalette_Dragonair
-const u16 gShinyOverworldPalette_Dragonair[] = INCBIN_U16("graphics/pokemon/dragonair/overworld_shiny.gbapal");
-#define gOverworldPalette_Dragonite gOverworldPalette_Dragonite
-const u16 gOverworldPalette_Dragonite[] = INCBIN_U16("graphics/pokemon/dragonite/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Dragonite gShinyOverworldPalette_Dragonite
-const u16 gShinyOverworldPalette_Dragonite[] = INCBIN_U16("graphics/pokemon/dragonite/overworld_shiny.gbapal");
-#define gOverworldPalette_Mewtwo gOverworldPalette_Mewtwo
-const u16 gOverworldPalette_Mewtwo[] = INCBIN_U16("graphics/pokemon/mewtwo/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Mewtwo gShinyOverworldPalette_Mewtwo
-const u16 gShinyOverworldPalette_Mewtwo[] = INCBIN_U16("graphics/pokemon/mewtwo/overworld_shiny.gbapal");
-#define gOverworldPalette_Mew gOverworldPalette_Mew
-const u16 gOverworldPalette_Mew[] = INCBIN_U16("graphics/pokemon/mew/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Mew gShinyOverworldPalette_Mew
-const u16 gShinyOverworldPalette_Mew[] = INCBIN_U16("graphics/pokemon/mew/overworld_shiny.gbapal");
-#define gOverworldPalette_Chikorita gOverworldPalette_Chikorita
-const u16 gOverworldPalette_Chikorita[] = INCBIN_U16("graphics/pokemon/chikorita/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Chikorita gShinyOverworldPalette_Chikorita
-const u16 gShinyOverworldPalette_Chikorita[] = INCBIN_U16("graphics/pokemon/chikorita/overworld_shiny.gbapal");
-#define gOverworldPalette_Bayleef gOverworldPalette_Bayleef
-const u16 gOverworldPalette_Bayleef[] = INCBIN_U16("graphics/pokemon/bayleef/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Bayleef gShinyOverworldPalette_Bayleef
-const u16 gShinyOverworldPalette_Bayleef[] = INCBIN_U16("graphics/pokemon/bayleef/overworld_shiny.gbapal");
-#define gOverworldPalette_Meganium gOverworldPalette_Meganium
-const u16 gOverworldPalette_Meganium[] = INCBIN_U16("graphics/pokemon/meganium/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Meganium gShinyOverworldPalette_Meganium
-const u16 gShinyOverworldPalette_Meganium[] = INCBIN_U16("graphics/pokemon/meganium/overworld_shiny.gbapal");
-#define gOverworldPalette_Cyndaquil gOverworldPalette_Cyndaquil
-const u16 gOverworldPalette_Cyndaquil[] = INCBIN_U16("graphics/pokemon/cyndaquil/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Cyndaquil gShinyOverworldPalette_Cyndaquil
-const u16 gShinyOverworldPalette_Cyndaquil[] = INCBIN_U16("graphics/pokemon/cyndaquil/overworld_shiny.gbapal");
-#define gOverworldPalette_Quilava gOverworldPalette_Quilava
-const u16 gOverworldPalette_Quilava[] = INCBIN_U16("graphics/pokemon/quilava/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Quilava gShinyOverworldPalette_Quilava
-const u16 gShinyOverworldPalette_Quilava[] = INCBIN_U16("graphics/pokemon/quilava/overworld_shiny.gbapal");
-#define gOverworldPalette_Typhlosion gOverworldPalette_Typhlosion
-const u16 gOverworldPalette_Typhlosion[] = INCBIN_U16("graphics/pokemon/typhlosion/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Typhlosion gShinyOverworldPalette_Typhlosion
-const u16 gShinyOverworldPalette_Typhlosion[] = INCBIN_U16("graphics/pokemon/typhlosion/overworld_shiny.gbapal");
-#define gOverworldPalette_Totodile gOverworldPalette_Totodile
-const u16 gOverworldPalette_Totodile[] = INCBIN_U16("graphics/pokemon/totodile/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Totodile gShinyOverworldPalette_Totodile
-const u16 gShinyOverworldPalette_Totodile[] = INCBIN_U16("graphics/pokemon/totodile/overworld_shiny.gbapal");
-#define gOverworldPalette_Croconaw gOverworldPalette_Croconaw
-const u16 gOverworldPalette_Croconaw[] = INCBIN_U16("graphics/pokemon/croconaw/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Croconaw gShinyOverworldPalette_Croconaw
-const u16 gShinyOverworldPalette_Croconaw[] = INCBIN_U16("graphics/pokemon/croconaw/overworld_shiny.gbapal");
-#define gOverworldPalette_Feraligatr gOverworldPalette_Feraligatr
-const u16 gOverworldPalette_Feraligatr[] = INCBIN_U16("graphics/pokemon/feraligatr/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Feraligatr gShinyOverworldPalette_Feraligatr
-const u16 gShinyOverworldPalette_Feraligatr[] = INCBIN_U16("graphics/pokemon/feraligatr/overworld_shiny.gbapal");
-#define gOverworldPalette_Sentret gOverworldPalette_Sentret
-const u16 gOverworldPalette_Sentret[] = INCBIN_U16("graphics/pokemon/sentret/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Sentret gShinyOverworldPalette_Sentret
-const u16 gShinyOverworldPalette_Sentret[] = INCBIN_U16("graphics/pokemon/sentret/overworld_shiny.gbapal");
-#define gOverworldPalette_Furret gOverworldPalette_Furret
-const u16 gOverworldPalette_Furret[] = INCBIN_U16("graphics/pokemon/furret/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Furret gShinyOverworldPalette_Furret
-const u16 gShinyOverworldPalette_Furret[] = INCBIN_U16("graphics/pokemon/furret/overworld_shiny.gbapal");
-#define gOverworldPalette_Hoothoot gOverworldPalette_Hoothoot
-const u16 gOverworldPalette_Hoothoot[] = INCBIN_U16("graphics/pokemon/hoothoot/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Hoothoot gShinyOverworldPalette_Hoothoot
-const u16 gShinyOverworldPalette_Hoothoot[] = INCBIN_U16("graphics/pokemon/hoothoot/overworld_shiny.gbapal");
-#define gOverworldPalette_Noctowl gOverworldPalette_Noctowl
-const u16 gOverworldPalette_Noctowl[] = INCBIN_U16("graphics/pokemon/noctowl/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Noctowl gShinyOverworldPalette_Noctowl
-const u16 gShinyOverworldPalette_Noctowl[] = INCBIN_U16("graphics/pokemon/noctowl/overworld_shiny.gbapal");
-#define gOverworldPalette_Ledyba gOverworldPalette_Ledyba
-const u16 gOverworldPalette_Ledyba[] = INCBIN_U16("graphics/pokemon/ledyba/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Ledyba gShinyOverworldPalette_Ledyba
-const u16 gShinyOverworldPalette_Ledyba[] = INCBIN_U16("graphics/pokemon/ledyba/overworld_shiny.gbapal");
-#define gOverworldPalette_Ledian gOverworldPalette_Ledian
-const u16 gOverworldPalette_Ledian[] = INCBIN_U16("graphics/pokemon/ledian/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Ledian gShinyOverworldPalette_Ledian
-const u16 gShinyOverworldPalette_Ledian[] = INCBIN_U16("graphics/pokemon/ledian/overworld_shiny.gbapal");
-#define gOverworldPalette_Spinarak gOverworldPalette_Spinarak
-const u16 gOverworldPalette_Spinarak[] = INCBIN_U16("graphics/pokemon/spinarak/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Spinarak gShinyOverworldPalette_Spinarak
-const u16 gShinyOverworldPalette_Spinarak[] = INCBIN_U16("graphics/pokemon/spinarak/overworld_shiny.gbapal");
-#define gOverworldPalette_Ariados gOverworldPalette_Ariados
-const u16 gOverworldPalette_Ariados[] = INCBIN_U16("graphics/pokemon/ariados/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Ariados gShinyOverworldPalette_Ariados
-const u16 gShinyOverworldPalette_Ariados[] = INCBIN_U16("graphics/pokemon/ariados/overworld_shiny.gbapal");
-#define gOverworldPalette_Crobat gOverworldPalette_Crobat
-const u16 gOverworldPalette_Crobat[] = INCBIN_U16("graphics/pokemon/crobat/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Crobat gShinyOverworldPalette_Crobat
-const u16 gShinyOverworldPalette_Crobat[] = INCBIN_U16("graphics/pokemon/crobat/overworld_shiny.gbapal");
-#define gOverworldPalette_Chinchou gOverworldPalette_Chinchou
-const u16 gOverworldPalette_Chinchou[] = INCBIN_U16("graphics/pokemon/chinchou/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Chinchou gShinyOverworldPalette_Chinchou
-const u16 gShinyOverworldPalette_Chinchou[] = INCBIN_U16("graphics/pokemon/chinchou/overworld_shiny.gbapal");
-#define gOverworldPalette_Lanturn gOverworldPalette_Lanturn
-const u16 gOverworldPalette_Lanturn[] = INCBIN_U16("graphics/pokemon/lanturn/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Lanturn gShinyOverworldPalette_Lanturn
-const u16 gShinyOverworldPalette_Lanturn[] = INCBIN_U16("graphics/pokemon/lanturn/overworld_shiny.gbapal");
-#define gOverworldPalette_Pichu gOverworldPalette_Pichu
-const u16 gOverworldPalette_Pichu[] = INCBIN_U16("graphics/pokemon/pichu/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Pichu gShinyOverworldPalette_Pichu
-const u16 gShinyOverworldPalette_Pichu[] = INCBIN_U16("graphics/pokemon/pichu/overworld_shiny.gbapal");
-#define gOverworldPalette_Cleffa gOverworldPalette_Cleffa
-const u16 gOverworldPalette_Cleffa[] = INCBIN_U16("graphics/pokemon/cleffa/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Cleffa gShinyOverworldPalette_Cleffa
-const u16 gShinyOverworldPalette_Cleffa[] = INCBIN_U16("graphics/pokemon/cleffa/overworld_shiny.gbapal");
-#define gOverworldPalette_Igglybuff gOverworldPalette_Igglybuff
-const u16 gOverworldPalette_Igglybuff[] = INCBIN_U16("graphics/pokemon/igglybuff/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Igglybuff gShinyOverworldPalette_Igglybuff
-const u16 gShinyOverworldPalette_Igglybuff[] = INCBIN_U16("graphics/pokemon/igglybuff/overworld_shiny.gbapal");
-#define gOverworldPalette_Togepi gOverworldPalette_Togepi
-const u16 gOverworldPalette_Togepi[] = INCBIN_U16("graphics/pokemon/togepi/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Togepi gShinyOverworldPalette_Togepi
-const u16 gShinyOverworldPalette_Togepi[] = INCBIN_U16("graphics/pokemon/togepi/overworld_shiny.gbapal");
-#define gOverworldPalette_Togetic gOverworldPalette_Togetic
-const u16 gOverworldPalette_Togetic[] = INCBIN_U16("graphics/pokemon/togetic/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Togetic gShinyOverworldPalette_Togetic
-const u16 gShinyOverworldPalette_Togetic[] = INCBIN_U16("graphics/pokemon/togetic/overworld_shiny.gbapal");
-#define gOverworldPalette_Natu gOverworldPalette_Natu
-const u16 gOverworldPalette_Natu[] = INCBIN_U16("graphics/pokemon/natu/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Natu gShinyOverworldPalette_Natu
-const u16 gShinyOverworldPalette_Natu[] = INCBIN_U16("graphics/pokemon/natu/overworld_shiny.gbapal");
-#define gOverworldPalette_Xatu gOverworldPalette_Xatu
-const u16 gOverworldPalette_Xatu[] = INCBIN_U16("graphics/pokemon/xatu/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Xatu gShinyOverworldPalette_Xatu
-const u16 gShinyOverworldPalette_Xatu[] = INCBIN_U16("graphics/pokemon/xatu/overworld_shiny.gbapal");
-#define gOverworldPalette_Mareep gOverworldPalette_Mareep
-const u16 gOverworldPalette_Mareep[] = INCBIN_U16("graphics/pokemon/mareep/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Mareep gShinyOverworldPalette_Mareep
-const u16 gShinyOverworldPalette_Mareep[] = INCBIN_U16("graphics/pokemon/mareep/overworld_shiny.gbapal");
-#define gOverworldPalette_Flaaffy gOverworldPalette_Flaaffy
-const u16 gOverworldPalette_Flaaffy[] = INCBIN_U16("graphics/pokemon/flaaffy/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Flaaffy gShinyOverworldPalette_Flaaffy
-const u16 gShinyOverworldPalette_Flaaffy[] = INCBIN_U16("graphics/pokemon/flaaffy/overworld_shiny.gbapal");
-#define gOverworldPalette_FlabebeRed gOverworldPalette_FlabebeRed
-const u16 gOverworldPalette_FlabebeRed[] = INCBIN_U16("graphics/pokemon/flabebe/overworld_normal.gbapal");
-#define gShinyOverworldPalette_FlabebeRed gShinyOverworldPalette_FlabebeRed
-const u16 gShinyOverworldPalette_FlabebeRed[] = INCBIN_U16("graphics/pokemon/flabebe/overworld_shiny.gbapal");
-#define gOverworldPalette_FlabebeYellow gOverworldPalette_FlabebeYellow
-const u16 gOverworldPalette_FlabebeYellow[] = INCBIN_U16("graphics/pokemon/flabebe/yellow/overworld_normal.gbapal");
-#define gShinyOverworldPalette_FlabebeYellow gShinyOverworldPalette_FlabebeYellow
-const u16 gShinyOverworldPalette_FlabebeYellow[] = INCBIN_U16("graphics/pokemon/flabebe/yellow/overworld_shiny.gbapal");
-#define gOverworldPalette_FlabebeOrange gOverworldPalette_FlabebeOrange
-const u16 gOverworldPalette_FlabebeOrange[] = INCBIN_U16("graphics/pokemon/flabebe/orange/overworld_normal.gbapal");
-#define gShinyOverworldPalette_FlabebeOrange gShinyOverworldPalette_FlabebeOrange
-const u16 gShinyOverworldPalette_FlabebeOrange[] = INCBIN_U16("graphics/pokemon/flabebe/orange/overworld_shiny.gbapal");
-#define gOverworldPalette_FlabebeBlue gOverworldPalette_FlabebeBlue
-const u16 gOverworldPalette_FlabebeBlue[] = INCBIN_U16("graphics/pokemon/flabebe/blue/overworld_normal.gbapal");
-#define gShinyOverworldPalette_FlabebeBlue gShinyOverworldPalette_FlabebeBlue
-const u16 gShinyOverworldPalette_FlabebeBlue[] = INCBIN_U16("graphics/pokemon/flabebe/blue/overworld_shiny.gbapal");
-#define gOverworldPalette_FlabebeWhite gOverworldPalette_FlabebeWhite
-const u16 gOverworldPalette_FlabebeWhite[] = INCBIN_U16("graphics/pokemon/flabebe/white/overworld_normal.gbapal");
-#define gShinyOverworldPalette_FlabebeWhite gShinyOverworldPalette_FlabebeWhite
-const u16 gShinyOverworldPalette_FlabebeWhite[] = INCBIN_U16("graphics/pokemon/flabebe/white/overworld_shiny.gbapal");
-#define gOverworldPalette_FloetteRed gOverworldPalette_FloetteRed
-const u16 gOverworldPalette_FloetteRed[] = INCBIN_U16("graphics/pokemon/floette/overworld_normal.gbapal");
-#define gShinyOverworldPalette_FloetteRed gShinyOverworldPalette_FloetteRed
-const u16 gShinyOverworldPalette_FloetteRed[] = INCBIN_U16("graphics/pokemon/floette/overworld_shiny.gbapal");
-#define gOverworldPalette_FloetteYellow gOverworldPalette_FloetteYellow
-const u16 gOverworldPalette_FloetteYellow[] = INCBIN_U16("graphics/pokemon/floette/yellow/overworld_normal.gbapal");
-#define gShinyOverworldPalette_FloetteYellow gShinyOverworldPalette_FloetteYellow
-const u16 gShinyOverworldPalette_FloetteYellow[] = INCBIN_U16("graphics/pokemon/floette/yellow/overworld_shiny.gbapal");
-#define gOverworldPalette_FloetteOrange gOverworldPalette_FloetteOrange
-const u16 gOverworldPalette_FloetteOrange[] = INCBIN_U16("graphics/pokemon/floette/orange/overworld_normal.gbapal");
-#define gShinyOverworldPalette_FloetteOrange gShinyOverworldPalette_FloetteOrange
-const u16 gShinyOverworldPalette_FloetteOrange[] = INCBIN_U16("graphics/pokemon/floette/orange/overworld_shiny.gbapal");
-#define gOverworldPalette_FloetteBlue gOverworldPalette_FloetteBlue
-const u16 gOverworldPalette_FloetteBlue[] = INCBIN_U16("graphics/pokemon/floette/blue/overworld_normal.gbapal");
-#define gShinyOverworldPalette_FloetteBlue gShinyOverworldPalette_FloetteBlue
-const u16 gShinyOverworldPalette_FloetteBlue[] = INCBIN_U16("graphics/pokemon/floette/blue/overworld_shiny.gbapal");
-#define gOverworldPalette_FloetteWhite gOverworldPalette_FloetteWhite
-const u16 gOverworldPalette_FloetteWhite[] = INCBIN_U16("graphics/pokemon/floette/white/overworld_normal.gbapal");
-#define gShinyOverworldPalette_FloetteWhite gShinyOverworldPalette_FloetteWhite
-const u16 gShinyOverworldPalette_FloetteWhite[] = INCBIN_U16("graphics/pokemon/floette/white/overworld_shiny.gbapal");
-#define gOverworldPalette_FloetteEternal gOverworldPalette_FloetteEternal
-const u16 gOverworldPalette_FloetteEternal[] = INCBIN_U16("graphics/pokemon/floette/eternal/overworld_normal.gbapal");
-#define gShinyOverworldPalette_FloetteEternal gShinyOverworldPalette_FloetteEternal
-const u16 gShinyOverworldPalette_FloetteEternal[] = INCBIN_U16("graphics/pokemon/floette/eternal/overworld_shiny.gbapal");
-#define gOverworldPalette_FlorgesRed gOverworldPalette_FlorgesRed
-const u16 gOverworldPalette_FlorgesRed[] = INCBIN_U16("graphics/pokemon/florges/overworld_normal.gbapal");
-#define gShinyOverworldPalette_FlorgesRed gShinyOverworldPalette_FlorgesRed
-const u16 gShinyOverworldPalette_FlorgesRed[] = INCBIN_U16("graphics/pokemon/florges/overworld_shiny.gbapal");
-#define gOverworldPalette_FlorgesYellow gOverworldPalette_FlorgesYellow
-const u16 gOverworldPalette_FlorgesYellow[] = INCBIN_U16("graphics/pokemon/florges/yellow/overworld_normal.gbapal");
-#define gShinyOverworldPalette_FlorgesYellow gShinyOverworldPalette_FlorgesYellow
-const u16 gShinyOverworldPalette_FlorgesYellow[] = INCBIN_U16("graphics/pokemon/florges/yellow/overworld_shiny.gbapal");
-#define gOverworldPalette_FlorgesOrange gOverworldPalette_FlorgesOrange
-const u16 gOverworldPalette_FlorgesOrange[] = INCBIN_U16("graphics/pokemon/florges/orange/overworld_normal.gbapal");
-#define gShinyOverworldPalette_FlorgesOrange gShinyOverworldPalette_FlorgesOrange
-const u16 gShinyOverworldPalette_FlorgesOrange[] = INCBIN_U16("graphics/pokemon/florges/orange/overworld_shiny.gbapal");
-#define gOverworldPalette_FlorgesBlue gOverworldPalette_FlorgesBlue
-const u16 gOverworldPalette_FlorgesBlue[] = INCBIN_U16("graphics/pokemon/florges/blue/overworld_normal.gbapal");
-#define gShinyOverworldPalette_FlorgesBlue gShinyOverworldPalette_FlorgesBlue
-const u16 gShinyOverworldPalette_FlorgesBlue[] = INCBIN_U16("graphics/pokemon/florges/blue/overworld_shiny.gbapal");
-#define gOverworldPalette_FlorgesWhite gOverworldPalette_FlorgesWhite
-const u16 gOverworldPalette_FlorgesWhite[] = INCBIN_U16("graphics/pokemon/florges/white/overworld_normal.gbapal");
-#define gShinyOverworldPalette_FlorgesWhite gShinyOverworldPalette_FlorgesWhite
-const u16 gShinyOverworldPalette_FlorgesWhite[] = INCBIN_U16("graphics/pokemon/florges/white/overworld_shiny.gbapal");
-#define gOverworldPalette_Ampharos gOverworldPalette_Ampharos
-const u16 gOverworldPalette_Ampharos[] = INCBIN_U16("graphics/pokemon/ampharos/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Ampharos gShinyOverworldPalette_Ampharos
-const u16 gShinyOverworldPalette_Ampharos[] = INCBIN_U16("graphics/pokemon/ampharos/overworld_shiny.gbapal");
-#define gOverworldPalette_Bellossom gOverworldPalette_Bellossom
-const u16 gOverworldPalette_Bellossom[] = INCBIN_U16("graphics/pokemon/bellossom/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Bellossom gShinyOverworldPalette_Bellossom
-const u16 gShinyOverworldPalette_Bellossom[] = INCBIN_U16("graphics/pokemon/bellossom/overworld_shiny.gbapal");
-#define gOverworldPalette_Marill gOverworldPalette_Marill
-const u16 gOverworldPalette_Marill[] = INCBIN_U16("graphics/pokemon/marill/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Marill gShinyOverworldPalette_Marill
-const u16 gShinyOverworldPalette_Marill[] = INCBIN_U16("graphics/pokemon/marill/overworld_shiny.gbapal");
-#define gOverworldPalette_Azumarill gOverworldPalette_Azumarill
-const u16 gOverworldPalette_Azumarill[] = INCBIN_U16("graphics/pokemon/azumarill/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Azumarill gShinyOverworldPalette_Azumarill
-const u16 gShinyOverworldPalette_Azumarill[] = INCBIN_U16("graphics/pokemon/azumarill/overworld_shiny.gbapal");
-#define gOverworldPalette_Sudowoodo gOverworldPalette_Sudowoodo
-const u16 gOverworldPalette_Sudowoodo[] = INCBIN_U16("graphics/pokemon/sudowoodo/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Sudowoodo gShinyOverworldPalette_Sudowoodo
-const u16 gShinyOverworldPalette_Sudowoodo[] = INCBIN_U16("graphics/pokemon/sudowoodo/overworld_shiny.gbapal");
-#define gOverworldPalette_Politoed gOverworldPalette_Politoed
-const u16 gOverworldPalette_Politoed[] = INCBIN_U16("graphics/pokemon/politoed/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Politoed gShinyOverworldPalette_Politoed
-const u16 gShinyOverworldPalette_Politoed[] = INCBIN_U16("graphics/pokemon/politoed/overworld_shiny.gbapal");
-#define gOverworldPalette_Hoppip gOverworldPalette_Hoppip
-const u16 gOverworldPalette_Hoppip[] = INCBIN_U16("graphics/pokemon/hoppip/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Hoppip gShinyOverworldPalette_Hoppip
-const u16 gShinyOverworldPalette_Hoppip[] = INCBIN_U16("graphics/pokemon/hoppip/overworld_shiny.gbapal");
-#define gOverworldPalette_Skiploom gOverworldPalette_Skiploom
-const u16 gOverworldPalette_Skiploom[] = INCBIN_U16("graphics/pokemon/skiploom/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Skiploom gShinyOverworldPalette_Skiploom
-const u16 gShinyOverworldPalette_Skiploom[] = INCBIN_U16("graphics/pokemon/skiploom/overworld_shiny.gbapal");
-#define gOverworldPalette_Jumpluff gOverworldPalette_Jumpluff
-const u16 gOverworldPalette_Jumpluff[] = INCBIN_U16("graphics/pokemon/jumpluff/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Jumpluff gShinyOverworldPalette_Jumpluff
-const u16 gShinyOverworldPalette_Jumpluff[] = INCBIN_U16("graphics/pokemon/jumpluff/overworld_shiny.gbapal");
-#define gOverworldPalette_Aipom gOverworldPalette_Aipom
-const u16 gOverworldPalette_Aipom[] = INCBIN_U16("graphics/pokemon/aipom/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Aipom gShinyOverworldPalette_Aipom
-const u16 gShinyOverworldPalette_Aipom[] = INCBIN_U16("graphics/pokemon/aipom/overworld_shiny.gbapal");
-#define gOverworldPalette_Sunkern gOverworldPalette_Sunkern
-const u16 gOverworldPalette_Sunkern[] = INCBIN_U16("graphics/pokemon/sunkern/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Sunkern gShinyOverworldPalette_Sunkern
-const u16 gShinyOverworldPalette_Sunkern[] = INCBIN_U16("graphics/pokemon/sunkern/overworld_shiny.gbapal");
-#define gOverworldPalette_Sunflora gOverworldPalette_Sunflora
-const u16 gOverworldPalette_Sunflora[] = INCBIN_U16("graphics/pokemon/sunflora/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Sunflora gShinyOverworldPalette_Sunflora
-const u16 gShinyOverworldPalette_Sunflora[] = INCBIN_U16("graphics/pokemon/sunflora/overworld_shiny.gbapal");
-#define gOverworldPalette_Yanma gOverworldPalette_Yanma
-const u16 gOverworldPalette_Yanma[] = INCBIN_U16("graphics/pokemon/yanma/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Yanma gShinyOverworldPalette_Yanma
-const u16 gShinyOverworldPalette_Yanma[] = INCBIN_U16("graphics/pokemon/yanma/overworld_shiny.gbapal");
-#define gOverworldPalette_Wooper gOverworldPalette_Wooper
-const u16 gOverworldPalette_Wooper[] = INCBIN_U16("graphics/pokemon/wooper/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Wooper gShinyOverworldPalette_Wooper
-const u16 gShinyOverworldPalette_Wooper[] = INCBIN_U16("graphics/pokemon/wooper/overworld_shiny.gbapal");
-#define gOverworldPalette_Quagsire gOverworldPalette_Quagsire
-const u16 gOverworldPalette_Quagsire[] = INCBIN_U16("graphics/pokemon/quagsire/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Quagsire gShinyOverworldPalette_Quagsire
-const u16 gShinyOverworldPalette_Quagsire[] = INCBIN_U16("graphics/pokemon/quagsire/overworld_shiny.gbapal");
-#define gOverworldPalette_Espeon gOverworldPalette_Espeon
-const u16 gOverworldPalette_Espeon[] = INCBIN_U16("graphics/pokemon/espeon/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Espeon gShinyOverworldPalette_Espeon
-const u16 gShinyOverworldPalette_Espeon[] = INCBIN_U16("graphics/pokemon/espeon/overworld_shiny.gbapal");
-#define gOverworldPalette_Umbreon gOverworldPalette_Umbreon
-const u16 gOverworldPalette_Umbreon[] = INCBIN_U16("graphics/pokemon/umbreon/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Umbreon gShinyOverworldPalette_Umbreon
-const u16 gShinyOverworldPalette_Umbreon[] = INCBIN_U16("graphics/pokemon/umbreon/overworld_shiny.gbapal");
-#define gOverworldPalette_Murkrow gOverworldPalette_Murkrow
-const u16 gOverworldPalette_Murkrow[] = INCBIN_U16("graphics/pokemon/murkrow/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Murkrow gShinyOverworldPalette_Murkrow
-const u16 gShinyOverworldPalette_Murkrow[] = INCBIN_U16("graphics/pokemon/murkrow/overworld_shiny.gbapal");
-#define gOverworldPalette_Slowking gOverworldPalette_Slowking
-const u16 gOverworldPalette_Slowking[] = INCBIN_U16("graphics/pokemon/slowking/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Slowking gShinyOverworldPalette_Slowking
-const u16 gShinyOverworldPalette_Slowking[] = INCBIN_U16("graphics/pokemon/slowking/overworld_shiny.gbapal");
-#define gOverworldPalette_Misdreavus gOverworldPalette_Misdreavus
-const u16 gOverworldPalette_Misdreavus[] = INCBIN_U16("graphics/pokemon/misdreavus/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Misdreavus gShinyOverworldPalette_Misdreavus
-const u16 gShinyOverworldPalette_Misdreavus[] = INCBIN_U16("graphics/pokemon/misdreavus/overworld_shiny.gbapal");
-#define gOverworldPalette_Unown gOverworldPalette_Unown
-const u16 gOverworldPalette_Unown[] = INCBIN_U16("graphics/pokemon/unown/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Unown gShinyOverworldPalette_Unown
-const u16 gShinyOverworldPalette_Unown[] = INCBIN_U16("graphics/pokemon/unown/overworld_shiny.gbapal");
-#define gOverworldPalette_Wobbuffet gOverworldPalette_Wobbuffet
-const u16 gOverworldPalette_Wobbuffet[] = INCBIN_U16("graphics/pokemon/wobbuffet/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Wobbuffet gShinyOverworldPalette_Wobbuffet
-const u16 gShinyOverworldPalette_Wobbuffet[] = INCBIN_U16("graphics/pokemon/wobbuffet/overworld_shiny.gbapal");
-#define gOverworldPalette_Girafarig gOverworldPalette_Girafarig
-const u16 gOverworldPalette_Girafarig[] = INCBIN_U16("graphics/pokemon/girafarig/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Girafarig gShinyOverworldPalette_Girafarig
-const u16 gShinyOverworldPalette_Girafarig[] = INCBIN_U16("graphics/pokemon/girafarig/overworld_shiny.gbapal");
-#define gOverworldPalette_Pineco gOverworldPalette_Pineco
-const u16 gOverworldPalette_Pineco[] = INCBIN_U16("graphics/pokemon/pineco/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Pineco gShinyOverworldPalette_Pineco
-const u16 gShinyOverworldPalette_Pineco[] = INCBIN_U16("graphics/pokemon/pineco/overworld_shiny.gbapal");
-#define gOverworldPalette_Forretress gOverworldPalette_Forretress
-const u16 gOverworldPalette_Forretress[] = INCBIN_U16("graphics/pokemon/forretress/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Forretress gShinyOverworldPalette_Forretress
-const u16 gShinyOverworldPalette_Forretress[] = INCBIN_U16("graphics/pokemon/forretress/overworld_shiny.gbapal");
-#define gOverworldPalette_Dunsparce gOverworldPalette_Dunsparce
-const u16 gOverworldPalette_Dunsparce[] = INCBIN_U16("graphics/pokemon/dunsparce/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Dunsparce gShinyOverworldPalette_Dunsparce
-const u16 gShinyOverworldPalette_Dunsparce[] = INCBIN_U16("graphics/pokemon/dunsparce/overworld_shiny.gbapal");
-#define gOverworldPalette_Gligar gOverworldPalette_Gligar
-const u16 gOverworldPalette_Gligar[] = INCBIN_U16("graphics/pokemon/gligar/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Gligar gShinyOverworldPalette_Gligar
-const u16 gShinyOverworldPalette_Gligar[] = INCBIN_U16("graphics/pokemon/gligar/overworld_shiny.gbapal");
-#define gOverworldPalette_Steelix gOverworldPalette_Steelix
-const u16 gOverworldPalette_Steelix[] = INCBIN_U16("graphics/pokemon/steelix/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Steelix gShinyOverworldPalette_Steelix
-const u16 gShinyOverworldPalette_Steelix[] = INCBIN_U16("graphics/pokemon/steelix/overworld_shiny.gbapal");
-#define gOverworldPalette_Snubbull gOverworldPalette_Snubbull
-const u16 gOverworldPalette_Snubbull[] = INCBIN_U16("graphics/pokemon/snubbull/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Snubbull gShinyOverworldPalette_Snubbull
-const u16 gShinyOverworldPalette_Snubbull[] = INCBIN_U16("graphics/pokemon/snubbull/overworld_shiny.gbapal");
-#define gOverworldPalette_Granbull gOverworldPalette_Granbull
-const u16 gOverworldPalette_Granbull[] = INCBIN_U16("graphics/pokemon/granbull/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Granbull gShinyOverworldPalette_Granbull
-const u16 gShinyOverworldPalette_Granbull[] = INCBIN_U16("graphics/pokemon/granbull/overworld_shiny.gbapal");
-#define gOverworldPalette_Qwilfish gOverworldPalette_Qwilfish
-const u16 gOverworldPalette_Qwilfish[] = INCBIN_U16("graphics/pokemon/qwilfish/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Qwilfish gShinyOverworldPalette_Qwilfish
-const u16 gShinyOverworldPalette_Qwilfish[] = INCBIN_U16("graphics/pokemon/qwilfish/overworld_shiny.gbapal");
-#define gOverworldPalette_Scizor gOverworldPalette_Scizor
-const u16 gOverworldPalette_Scizor[] = INCBIN_U16("graphics/pokemon/scizor/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Scizor gShinyOverworldPalette_Scizor
-const u16 gShinyOverworldPalette_Scizor[] = INCBIN_U16("graphics/pokemon/scizor/overworld_shiny.gbapal");
-#define gOverworldPalette_Shuckle gOverworldPalette_Shuckle
-const u16 gOverworldPalette_Shuckle[] = INCBIN_U16("graphics/pokemon/shuckle/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Shuckle gShinyOverworldPalette_Shuckle
-const u16 gShinyOverworldPalette_Shuckle[] = INCBIN_U16("graphics/pokemon/shuckle/overworld_shiny.gbapal");
-#define gOverworldPalette_Heracross gOverworldPalette_Heracross
-const u16 gOverworldPalette_Heracross[] = INCBIN_U16("graphics/pokemon/heracross/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Heracross gShinyOverworldPalette_Heracross
-const u16 gShinyOverworldPalette_Heracross[] = INCBIN_U16("graphics/pokemon/heracross/overworld_shiny.gbapal");
-#define gOverworldPalette_Sneasel gOverworldPalette_Sneasel
-const u16 gOverworldPalette_Sneasel[] = INCBIN_U16("graphics/pokemon/sneasel/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Sneasel gShinyOverworldPalette_Sneasel
-const u16 gShinyOverworldPalette_Sneasel[] = INCBIN_U16("graphics/pokemon/sneasel/overworld_shiny.gbapal");
-#define gOverworldPalette_Teddiursa gOverworldPalette_Teddiursa
-const u16 gOverworldPalette_Teddiursa[] = INCBIN_U16("graphics/pokemon/teddiursa/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Teddiursa gShinyOverworldPalette_Teddiursa
-const u16 gShinyOverworldPalette_Teddiursa[] = INCBIN_U16("graphics/pokemon/teddiursa/overworld_shiny.gbapal");
-#define gOverworldPalette_Ursaring gOverworldPalette_Ursaring
-const u16 gOverworldPalette_Ursaring[] = INCBIN_U16("graphics/pokemon/ursaring/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Ursaring gShinyOverworldPalette_Ursaring
-const u16 gShinyOverworldPalette_Ursaring[] = INCBIN_U16("graphics/pokemon/ursaring/overworld_shiny.gbapal");
-#define gOverworldPalette_Slugma gOverworldPalette_Slugma
-const u16 gOverworldPalette_Slugma[] = INCBIN_U16("graphics/pokemon/slugma/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Slugma gShinyOverworldPalette_Slugma
-const u16 gShinyOverworldPalette_Slugma[] = INCBIN_U16("graphics/pokemon/slugma/overworld_shiny.gbapal");
-#define gOverworldPalette_Magcargo gOverworldPalette_Magcargo
-const u16 gOverworldPalette_Magcargo[] = INCBIN_U16("graphics/pokemon/magcargo/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Magcargo gShinyOverworldPalette_Magcargo
-const u16 gShinyOverworldPalette_Magcargo[] = INCBIN_U16("graphics/pokemon/magcargo/overworld_shiny.gbapal");
-#define gOverworldPalette_Swinub gOverworldPalette_Swinub
-const u16 gOverworldPalette_Swinub[] = INCBIN_U16("graphics/pokemon/swinub/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Swinub gShinyOverworldPalette_Swinub
-const u16 gShinyOverworldPalette_Swinub[] = INCBIN_U16("graphics/pokemon/swinub/overworld_shiny.gbapal");
-#define gOverworldPalette_Piloswine gOverworldPalette_Piloswine
-const u16 gOverworldPalette_Piloswine[] = INCBIN_U16("graphics/pokemon/piloswine/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Piloswine gShinyOverworldPalette_Piloswine
-const u16 gShinyOverworldPalette_Piloswine[] = INCBIN_U16("graphics/pokemon/piloswine/overworld_shiny.gbapal");
-#define gOverworldPalette_Corsola gOverworldPalette_Corsola
-const u16 gOverworldPalette_Corsola[] = INCBIN_U16("graphics/pokemon/corsola/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Corsola gShinyOverworldPalette_Corsola
-const u16 gShinyOverworldPalette_Corsola[] = INCBIN_U16("graphics/pokemon/corsola/overworld_shiny.gbapal");
-#define gOverworldPalette_Remoraid gOverworldPalette_Remoraid
-const u16 gOverworldPalette_Remoraid[] = INCBIN_U16("graphics/pokemon/remoraid/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Remoraid gShinyOverworldPalette_Remoraid
-const u16 gShinyOverworldPalette_Remoraid[] = INCBIN_U16("graphics/pokemon/remoraid/overworld_shiny.gbapal");
-#define gOverworldPalette_Octillery gOverworldPalette_Octillery
-const u16 gOverworldPalette_Octillery[] = INCBIN_U16("graphics/pokemon/octillery/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Octillery gShinyOverworldPalette_Octillery
-const u16 gShinyOverworldPalette_Octillery[] = INCBIN_U16("graphics/pokemon/octillery/overworld_shiny.gbapal");
-#define gOverworldPalette_Delibird gOverworldPalette_Delibird
-const u16 gOverworldPalette_Delibird[] = INCBIN_U16("graphics/pokemon/delibird/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Delibird gShinyOverworldPalette_Delibird
-const u16 gShinyOverworldPalette_Delibird[] = INCBIN_U16("graphics/pokemon/delibird/overworld_shiny.gbapal");
-#define gOverworldPalette_Mantine gOverworldPalette_Mantine
-const u16 gOverworldPalette_Mantine[] = INCBIN_U16("graphics/pokemon/mantine/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Mantine gShinyOverworldPalette_Mantine
-const u16 gShinyOverworldPalette_Mantine[] = INCBIN_U16("graphics/pokemon/mantine/overworld_shiny.gbapal");
-#define gOverworldPalette_Skarmory gOverworldPalette_Skarmory
-const u16 gOverworldPalette_Skarmory[] = INCBIN_U16("graphics/pokemon/skarmory/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Skarmory gShinyOverworldPalette_Skarmory
-const u16 gShinyOverworldPalette_Skarmory[] = INCBIN_U16("graphics/pokemon/skarmory/overworld_shiny.gbapal");
-#define gOverworldPalette_Houndour gOverworldPalette_Houndour
-const u16 gOverworldPalette_Houndour[] = INCBIN_U16("graphics/pokemon/houndour/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Houndour gShinyOverworldPalette_Houndour
-const u16 gShinyOverworldPalette_Houndour[] = INCBIN_U16("graphics/pokemon/houndour/overworld_shiny.gbapal");
-#define gOverworldPalette_Houndoom gOverworldPalette_Houndoom
-const u16 gOverworldPalette_Houndoom[] = INCBIN_U16("graphics/pokemon/houndoom/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Houndoom gShinyOverworldPalette_Houndoom
-const u16 gShinyOverworldPalette_Houndoom[] = INCBIN_U16("graphics/pokemon/houndoom/overworld_shiny.gbapal");
-#define gOverworldPalette_Kingdra gOverworldPalette_Kingdra
-const u16 gOverworldPalette_Kingdra[] = INCBIN_U16("graphics/pokemon/kingdra/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Kingdra gShinyOverworldPalette_Kingdra
-const u16 gShinyOverworldPalette_Kingdra[] = INCBIN_U16("graphics/pokemon/kingdra/overworld_shiny.gbapal");
-#define gOverworldPalette_Phanpy gOverworldPalette_Phanpy
-const u16 gOverworldPalette_Phanpy[] = INCBIN_U16("graphics/pokemon/phanpy/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Phanpy gShinyOverworldPalette_Phanpy
-const u16 gShinyOverworldPalette_Phanpy[] = INCBIN_U16("graphics/pokemon/phanpy/overworld_shiny.gbapal");
-#define gOverworldPalette_Donphan gOverworldPalette_Donphan
-const u16 gOverworldPalette_Donphan[] = INCBIN_U16("graphics/pokemon/donphan/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Donphan gShinyOverworldPalette_Donphan
-const u16 gShinyOverworldPalette_Donphan[] = INCBIN_U16("graphics/pokemon/donphan/overworld_shiny.gbapal");
-#define gOverworldPalette_Porygon2 gOverworldPalette_Porygon2
-const u16 gOverworldPalette_Porygon2[] = INCBIN_U16("graphics/pokemon/porygon2/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Porygon2 gShinyOverworldPalette_Porygon2
-const u16 gShinyOverworldPalette_Porygon2[] = INCBIN_U16("graphics/pokemon/porygon2/overworld_shiny.gbapal");
-#define gOverworldPalette_Stantler gOverworldPalette_Stantler
-const u16 gOverworldPalette_Stantler[] = INCBIN_U16("graphics/pokemon/stantler/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Stantler gShinyOverworldPalette_Stantler
-const u16 gShinyOverworldPalette_Stantler[] = INCBIN_U16("graphics/pokemon/stantler/overworld_shiny.gbapal");
-#define gOverworldPalette_Smeargle gOverworldPalette_Smeargle
-const u16 gOverworldPalette_Smeargle[] = INCBIN_U16("graphics/pokemon/smeargle/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Smeargle gShinyOverworldPalette_Smeargle
-const u16 gShinyOverworldPalette_Smeargle[] = INCBIN_U16("graphics/pokemon/smeargle/overworld_shiny.gbapal");
-#define gOverworldPalette_Tyrogue gOverworldPalette_Tyrogue
-const u16 gOverworldPalette_Tyrogue[] = INCBIN_U16("graphics/pokemon/tyrogue/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Tyrogue gShinyOverworldPalette_Tyrogue
-const u16 gShinyOverworldPalette_Tyrogue[] = INCBIN_U16("graphics/pokemon/tyrogue/overworld_shiny.gbapal");
-#define gOverworldPalette_Hitmontop gOverworldPalette_Hitmontop
-const u16 gOverworldPalette_Hitmontop[] = INCBIN_U16("graphics/pokemon/hitmontop/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Hitmontop gShinyOverworldPalette_Hitmontop
-const u16 gShinyOverworldPalette_Hitmontop[] = INCBIN_U16("graphics/pokemon/hitmontop/overworld_shiny.gbapal");
-#define gOverworldPalette_Smoochum gOverworldPalette_Smoochum
-const u16 gOverworldPalette_Smoochum[] = INCBIN_U16("graphics/pokemon/smoochum/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Smoochum gShinyOverworldPalette_Smoochum
-const u16 gShinyOverworldPalette_Smoochum[] = INCBIN_U16("graphics/pokemon/smoochum/overworld_shiny.gbapal");
-#define gOverworldPalette_Elekid gOverworldPalette_Elekid
-const u16 gOverworldPalette_Elekid[] = INCBIN_U16("graphics/pokemon/elekid/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Elekid gShinyOverworldPalette_Elekid
-const u16 gShinyOverworldPalette_Elekid[] = INCBIN_U16("graphics/pokemon/elekid/overworld_shiny.gbapal");
-#define gOverworldPalette_Magby gOverworldPalette_Magby
-const u16 gOverworldPalette_Magby[] = INCBIN_U16("graphics/pokemon/magby/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Magby gShinyOverworldPalette_Magby
-const u16 gShinyOverworldPalette_Magby[] = INCBIN_U16("graphics/pokemon/magby/overworld_shiny.gbapal");
-#define gOverworldPalette_Miltank gOverworldPalette_Miltank
-const u16 gOverworldPalette_Miltank[] = INCBIN_U16("graphics/pokemon/miltank/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Miltank gShinyOverworldPalette_Miltank
-const u16 gShinyOverworldPalette_Miltank[] = INCBIN_U16("graphics/pokemon/miltank/overworld_shiny.gbapal");
-#define gOverworldPalette_Blissey gOverworldPalette_Blissey
-const u16 gOverworldPalette_Blissey[] = INCBIN_U16("graphics/pokemon/blissey/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Blissey gShinyOverworldPalette_Blissey
-const u16 gShinyOverworldPalette_Blissey[] = INCBIN_U16("graphics/pokemon/blissey/overworld_shiny.gbapal");
-#define gOverworldPalette_Raikou gOverworldPalette_Raikou
-const u16 gOverworldPalette_Raikou[] = INCBIN_U16("graphics/pokemon/raikou/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Raikou gShinyOverworldPalette_Raikou
-const u16 gShinyOverworldPalette_Raikou[] = INCBIN_U16("graphics/pokemon/raikou/overworld_shiny.gbapal");
-#define gOverworldPalette_Entei gOverworldPalette_Entei
-const u16 gOverworldPalette_Entei[] = INCBIN_U16("graphics/pokemon/entei/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Entei gShinyOverworldPalette_Entei
-const u16 gShinyOverworldPalette_Entei[] = INCBIN_U16("graphics/pokemon/entei/overworld_shiny.gbapal");
-#define gOverworldPalette_Suicune gOverworldPalette_Suicune
-const u16 gOverworldPalette_Suicune[] = INCBIN_U16("graphics/pokemon/suicune/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Suicune gShinyOverworldPalette_Suicune
-const u16 gShinyOverworldPalette_Suicune[] = INCBIN_U16("graphics/pokemon/suicune/overworld_shiny.gbapal");
-#define gOverworldPalette_Larvitar gOverworldPalette_Larvitar
-const u16 gOverworldPalette_Larvitar[] = INCBIN_U16("graphics/pokemon/larvitar/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Larvitar gShinyOverworldPalette_Larvitar
-const u16 gShinyOverworldPalette_Larvitar[] = INCBIN_U16("graphics/pokemon/larvitar/overworld_shiny.gbapal");
-#define gOverworldPalette_Pupitar gOverworldPalette_Pupitar
-const u16 gOverworldPalette_Pupitar[] = INCBIN_U16("graphics/pokemon/pupitar/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Pupitar gShinyOverworldPalette_Pupitar
-const u16 gShinyOverworldPalette_Pupitar[] = INCBIN_U16("graphics/pokemon/pupitar/overworld_shiny.gbapal");
-#define gOverworldPalette_Tyranitar gOverworldPalette_Tyranitar
-const u16 gOverworldPalette_Tyranitar[] = INCBIN_U16("graphics/pokemon/tyranitar/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Tyranitar gShinyOverworldPalette_Tyranitar
-const u16 gShinyOverworldPalette_Tyranitar[] = INCBIN_U16("graphics/pokemon/tyranitar/overworld_shiny.gbapal");
-#define gOverworldPalette_Lugia gOverworldPalette_Lugia
-const u16 gOverworldPalette_Lugia[] = INCBIN_U16("graphics/pokemon/lugia/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Lugia gShinyOverworldPalette_Lugia
-const u16 gShinyOverworldPalette_Lugia[] = INCBIN_U16("graphics/pokemon/lugia/overworld_shiny.gbapal");
-#define gOverworldPalette_HoOh gOverworldPalette_HoOh
-const u16 gOverworldPalette_HoOh[] = INCBIN_U16("graphics/pokemon/ho_oh/overworld_normal.gbapal");
-#define gShinyOverworldPalette_HoOh gShinyOverworldPalette_HoOh
-const u16 gShinyOverworldPalette_HoOh[] = INCBIN_U16("graphics/pokemon/ho_oh/overworld_shiny.gbapal");
-#define gOverworldPalette_Celebi gOverworldPalette_Celebi
-const u16 gOverworldPalette_Celebi[] = INCBIN_U16("graphics/pokemon/celebi/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Celebi gShinyOverworldPalette_Celebi
-const u16 gShinyOverworldPalette_Celebi[] = INCBIN_U16("graphics/pokemon/celebi/overworld_shiny.gbapal");
-#define gOverworldPalette_DoubleQuestionMark gOverworldPalette_DoubleQuestionMark
-const u16 gOverworldPalette_DoubleQuestionMark[] = INCBIN_U16("graphics/pokemon/question_mark/double/overworld_normal.gbapal");
-#define gShinyOverworldPalette_DoubleQuestionMark gShinyOverworldPalette_DoubleQuestionMark
-const u16 gShinyOverworldPalette_DoubleQuestionMark[] = INCBIN_U16("graphics/pokemon/question_mark/double/overworld_shiny.gbapal");
-#define gOverworldPalette_Treecko gOverworldPalette_Treecko
-const u16 gOverworldPalette_Treecko[] = INCBIN_U16("graphics/pokemon/treecko/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Treecko gShinyOverworldPalette_Treecko
-const u16 gShinyOverworldPalette_Treecko[] = INCBIN_U16("graphics/pokemon/treecko/overworld_shiny.gbapal");
-#define gOverworldPalette_Grovyle gOverworldPalette_Grovyle
-const u16 gOverworldPalette_Grovyle[] = INCBIN_U16("graphics/pokemon/grovyle/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Grovyle gShinyOverworldPalette_Grovyle
-const u16 gShinyOverworldPalette_Grovyle[] = INCBIN_U16("graphics/pokemon/grovyle/overworld_shiny.gbapal");
-#define gOverworldPalette_Sceptile gOverworldPalette_Sceptile
-const u16 gOverworldPalette_Sceptile[] = INCBIN_U16("graphics/pokemon/sceptile/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Sceptile gShinyOverworldPalette_Sceptile
-const u16 gShinyOverworldPalette_Sceptile[] = INCBIN_U16("graphics/pokemon/sceptile/overworld_shiny.gbapal");
-#define gOverworldPalette_Torchic gOverworldPalette_Torchic
-const u16 gOverworldPalette_Torchic[] = INCBIN_U16("graphics/pokemon/torchic/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Torchic gShinyOverworldPalette_Torchic
-const u16 gShinyOverworldPalette_Torchic[] = INCBIN_U16("graphics/pokemon/torchic/overworld_shiny.gbapal");
-#define gOverworldPalette_Combusken gOverworldPalette_Combusken
-const u16 gOverworldPalette_Combusken[] = INCBIN_U16("graphics/pokemon/combusken/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Combusken gShinyOverworldPalette_Combusken
-const u16 gShinyOverworldPalette_Combusken[] = INCBIN_U16("graphics/pokemon/combusken/overworld_shiny.gbapal");
-#define gOverworldPalette_Blaziken gOverworldPalette_Blaziken
-const u16 gOverworldPalette_Blaziken[] = INCBIN_U16("graphics/pokemon/blaziken/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Blaziken gShinyOverworldPalette_Blaziken
-const u16 gShinyOverworldPalette_Blaziken[] = INCBIN_U16("graphics/pokemon/blaziken/overworld_shiny.gbapal");
-#define gOverworldPalette_Mudkip gOverworldPalette_Mudkip
-const u16 gOverworldPalette_Mudkip[] = INCBIN_U16("graphics/pokemon/mudkip/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Mudkip gShinyOverworldPalette_Mudkip
-const u16 gShinyOverworldPalette_Mudkip[] = INCBIN_U16("graphics/pokemon/mudkip/overworld_shiny.gbapal");
-#define gOverworldPalette_Marshtomp gOverworldPalette_Marshtomp
-const u16 gOverworldPalette_Marshtomp[] = INCBIN_U16("graphics/pokemon/marshtomp/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Marshtomp gShinyOverworldPalette_Marshtomp
-const u16 gShinyOverworldPalette_Marshtomp[] = INCBIN_U16("graphics/pokemon/marshtomp/overworld_shiny.gbapal");
-#define gOverworldPalette_Swampert gOverworldPalette_Swampert
-const u16 gOverworldPalette_Swampert[] = INCBIN_U16("graphics/pokemon/swampert/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Swampert gShinyOverworldPalette_Swampert
-const u16 gShinyOverworldPalette_Swampert[] = INCBIN_U16("graphics/pokemon/swampert/overworld_shiny.gbapal");
-#define gOverworldPalette_Poochyena gOverworldPalette_Poochyena
-const u16 gOverworldPalette_Poochyena[] = INCBIN_U16("graphics/pokemon/poochyena/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Poochyena gShinyOverworldPalette_Poochyena
-extern const u16 gShinyOverworldPalette_Poochyena[16] __attribute__((alias("gOverworldPalette_Poochyena")));
-#define gOverworldPalette_Mightyena gOverworldPalette_Mightyena
-const u16 gOverworldPalette_Mightyena[] = INCBIN_U16("graphics/pokemon/mightyena/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Mightyena gShinyOverworldPalette_Mightyena
-const u16 gShinyOverworldPalette_Mightyena[] = INCBIN_U16("graphics/pokemon/mightyena/overworld_shiny.gbapal");
-#define gOverworldPalette_Zigzagoon gOverworldPalette_Zigzagoon
-const u16 gOverworldPalette_Zigzagoon[] = INCBIN_U16("graphics/pokemon/zigzagoon/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Zigzagoon gShinyOverworldPalette_Zigzagoon
-const u16 gShinyOverworldPalette_Zigzagoon[] = INCBIN_U16("graphics/pokemon/zigzagoon/overworld_shiny.gbapal");
-#define gOverworldPalette_Linoone gOverworldPalette_Linoone
-const u16 gOverworldPalette_Linoone[] = INCBIN_U16("graphics/pokemon/linoone/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Linoone gShinyOverworldPalette_Linoone
-const u16 gShinyOverworldPalette_Linoone[] = INCBIN_U16("graphics/pokemon/linoone/overworld_shiny.gbapal");
-#define gOverworldPalette_Wurmple gOverworldPalette_Wurmple
-const u16 gOverworldPalette_Wurmple[] = INCBIN_U16("graphics/pokemon/wurmple/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Wurmple gShinyOverworldPalette_Wurmple
-const u16 gShinyOverworldPalette_Wurmple[] = INCBIN_U16("graphics/pokemon/wurmple/overworld_shiny.gbapal");
-#define gOverworldPalette_Silcoon gOverworldPalette_Silcoon
-const u16 gOverworldPalette_Silcoon[] = INCBIN_U16("graphics/pokemon/silcoon/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Silcoon gShinyOverworldPalette_Silcoon
-const u16 gShinyOverworldPalette_Silcoon[] = INCBIN_U16("graphics/pokemon/silcoon/overworld_shiny.gbapal");
-#define gOverworldPalette_Beautifly gOverworldPalette_Beautifly
-const u16 gOverworldPalette_Beautifly[] = INCBIN_U16("graphics/pokemon/beautifly/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Beautifly gShinyOverworldPalette_Beautifly
-const u16 gShinyOverworldPalette_Beautifly[] = INCBIN_U16("graphics/pokemon/beautifly/overworld_shiny.gbapal");
-#define gOverworldPalette_Cascoon gOverworldPalette_Cascoon
-const u16 gOverworldPalette_Cascoon[] = INCBIN_U16("graphics/pokemon/cascoon/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Cascoon gShinyOverworldPalette_Cascoon
-const u16 gShinyOverworldPalette_Cascoon[] = INCBIN_U16("graphics/pokemon/cascoon/overworld_shiny.gbapal");
-#define gOverworldPalette_Dustox gOverworldPalette_Dustox
-const u16 gOverworldPalette_Dustox[] = INCBIN_U16("graphics/pokemon/dustox/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Dustox gShinyOverworldPalette_Dustox
-const u16 gShinyOverworldPalette_Dustox[] = INCBIN_U16("graphics/pokemon/dustox/overworld_shiny.gbapal");
-#define gOverworldPalette_Lotad gOverworldPalette_Lotad
-const u16 gOverworldPalette_Lotad[] = INCBIN_U16("graphics/pokemon/lotad/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Lotad gShinyOverworldPalette_Lotad
-const u16 gShinyOverworldPalette_Lotad[] = INCBIN_U16("graphics/pokemon/lotad/overworld_shiny.gbapal");
-#define gOverworldPalette_Lombre gOverworldPalette_Lombre
-const u16 gOverworldPalette_Lombre[] = INCBIN_U16("graphics/pokemon/lombre/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Lombre gShinyOverworldPalette_Lombre
-const u16 gShinyOverworldPalette_Lombre[] = INCBIN_U16("graphics/pokemon/lombre/overworld_shiny.gbapal");
-#define gOverworldPalette_Ludicolo gOverworldPalette_Ludicolo
-const u16 gOverworldPalette_Ludicolo[] = INCBIN_U16("graphics/pokemon/ludicolo/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Ludicolo gShinyOverworldPalette_Ludicolo
-const u16 gShinyOverworldPalette_Ludicolo[] = INCBIN_U16("graphics/pokemon/ludicolo/overworld_shiny.gbapal");
-#define gOverworldPalette_Seedot gOverworldPalette_Seedot
-const u16 gOverworldPalette_Seedot[] = INCBIN_U16("graphics/pokemon/seedot/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Seedot gShinyOverworldPalette_Seedot
-const u16 gShinyOverworldPalette_Seedot[] = INCBIN_U16("graphics/pokemon/seedot/overworld_shiny.gbapal");
-#define gOverworldPalette_Nuzleaf gOverworldPalette_Nuzleaf
-const u16 gOverworldPalette_Nuzleaf[] = INCBIN_U16("graphics/pokemon/nuzleaf/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Nuzleaf gShinyOverworldPalette_Nuzleaf
-const u16 gShinyOverworldPalette_Nuzleaf[] = INCBIN_U16("graphics/pokemon/nuzleaf/overworld_shiny.gbapal");
-#define gOverworldPalette_Shiftry gOverworldPalette_Shiftry
-const u16 gOverworldPalette_Shiftry[] = INCBIN_U16("graphics/pokemon/shiftry/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Shiftry gShinyOverworldPalette_Shiftry
-const u16 gShinyOverworldPalette_Shiftry[] = INCBIN_U16("graphics/pokemon/shiftry/overworld_shiny.gbapal");
-#define gOverworldPalette_Nincada gOverworldPalette_Nincada
-const u16 gOverworldPalette_Nincada[] = INCBIN_U16("graphics/pokemon/nincada/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Nincada gShinyOverworldPalette_Nincada
-const u16 gShinyOverworldPalette_Nincada[] = INCBIN_U16("graphics/pokemon/nincada/overworld_shiny.gbapal");
-#define gOverworldPalette_Ninjask gOverworldPalette_Ninjask
-const u16 gOverworldPalette_Ninjask[] = INCBIN_U16("graphics/pokemon/ninjask/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Ninjask gShinyOverworldPalette_Ninjask
-const u16 gShinyOverworldPalette_Ninjask[] = INCBIN_U16("graphics/pokemon/ninjask/overworld_shiny.gbapal");
-#define gOverworldPalette_Shedinja gOverworldPalette_Shedinja
-const u16 gOverworldPalette_Shedinja[] = INCBIN_U16("graphics/pokemon/shedinja/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Shedinja gShinyOverworldPalette_Shedinja
-const u16 gShinyOverworldPalette_Shedinja[] = INCBIN_U16("graphics/pokemon/shedinja/overworld_shiny.gbapal");
-#define gOverworldPalette_Taillow gOverworldPalette_Taillow
-const u16 gOverworldPalette_Taillow[] = INCBIN_U16("graphics/pokemon/taillow/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Taillow gShinyOverworldPalette_Taillow
-const u16 gShinyOverworldPalette_Taillow[] = INCBIN_U16("graphics/pokemon/taillow/overworld_shiny.gbapal");
-#define gOverworldPalette_Swellow gOverworldPalette_Swellow
-const u16 gOverworldPalette_Swellow[] = INCBIN_U16("graphics/pokemon/swellow/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Swellow gShinyOverworldPalette_Swellow
-const u16 gShinyOverworldPalette_Swellow[] = INCBIN_U16("graphics/pokemon/swellow/overworld_shiny.gbapal");
-#define gOverworldPalette_Shroomish gOverworldPalette_Shroomish
-const u16 gOverworldPalette_Shroomish[] = INCBIN_U16("graphics/pokemon/shroomish/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Shroomish gShinyOverworldPalette_Shroomish
-const u16 gShinyOverworldPalette_Shroomish[] = INCBIN_U16("graphics/pokemon/shroomish/overworld_shiny.gbapal");
-#define gOverworldPalette_Breloom gOverworldPalette_Breloom
-const u16 gOverworldPalette_Breloom[] = INCBIN_U16("graphics/pokemon/breloom/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Breloom gShinyOverworldPalette_Breloom
-const u16 gShinyOverworldPalette_Breloom[] = INCBIN_U16("graphics/pokemon/breloom/overworld_shiny.gbapal");
-#define gOverworldPalette_Spinda gOverworldPalette_Spinda
-const u16 gOverworldPalette_Spinda[] = INCBIN_U16("graphics/pokemon/spinda/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Spinda gShinyOverworldPalette_Spinda
-const u16 gShinyOverworldPalette_Spinda[] = INCBIN_U16("graphics/pokemon/spinda/overworld_shiny.gbapal");
-#define gOverworldPalette_Wingull gOverworldPalette_Wingull
-const u16 gOverworldPalette_Wingull[] = INCBIN_U16("graphics/pokemon/wingull/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Wingull gShinyOverworldPalette_Wingull
-const u16 gShinyOverworldPalette_Wingull[] = INCBIN_U16("graphics/pokemon/wingull/overworld_shiny.gbapal");
-#define gOverworldPalette_Pelipper gOverworldPalette_Pelipper
-const u16 gOverworldPalette_Pelipper[] = INCBIN_U16("graphics/pokemon/pelipper/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Pelipper gShinyOverworldPalette_Pelipper
-const u16 gShinyOverworldPalette_Pelipper[] = INCBIN_U16("graphics/pokemon/pelipper/overworld_shiny.gbapal");
-#define gOverworldPalette_Surskit gOverworldPalette_Surskit
-const u16 gOverworldPalette_Surskit[] = INCBIN_U16("graphics/pokemon/surskit/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Surskit gShinyOverworldPalette_Surskit
-const u16 gShinyOverworldPalette_Surskit[] = INCBIN_U16("graphics/pokemon/surskit/overworld_shiny.gbapal");
-#define gOverworldPalette_Masquerain gOverworldPalette_Masquerain
-const u16 gOverworldPalette_Masquerain[] = INCBIN_U16("graphics/pokemon/masquerain/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Masquerain gShinyOverworldPalette_Masquerain
-extern const u16 gShinyOverworldPalette_Masquerain[16] __attribute__((alias("gOverworldPalette_Masquerain")));
-#define gOverworldPalette_Wailmer gOverworldPalette_Wailmer
-const u16 gOverworldPalette_Wailmer[] = INCBIN_U16("graphics/pokemon/wailmer/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Wailmer gShinyOverworldPalette_Wailmer
-const u16 gShinyOverworldPalette_Wailmer[] = INCBIN_U16("graphics/pokemon/wailmer/overworld_shiny.gbapal");
-#define gOverworldPalette_Wailord gOverworldPalette_Wailord
-const u16 gOverworldPalette_Wailord[] = INCBIN_U16("graphics/pokemon/wailord/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Wailord gShinyOverworldPalette_Wailord
-const u16 gShinyOverworldPalette_Wailord[] = INCBIN_U16("graphics/pokemon/wailord/overworld_shiny.gbapal");
-#define gOverworldPalette_Skitty gOverworldPalette_Skitty
-const u16 gOverworldPalette_Skitty[] = INCBIN_U16("graphics/pokemon/skitty/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Skitty gShinyOverworldPalette_Skitty
-const u16 gShinyOverworldPalette_Skitty[] = INCBIN_U16("graphics/pokemon/skitty/overworld_shiny.gbapal");
-#define gOverworldPalette_Delcatty gOverworldPalette_Delcatty
-const u16 gOverworldPalette_Delcatty[] = INCBIN_U16("graphics/pokemon/delcatty/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Delcatty gShinyOverworldPalette_Delcatty
-const u16 gShinyOverworldPalette_Delcatty[] = INCBIN_U16("graphics/pokemon/delcatty/overworld_shiny.gbapal");
-#define gOverworldPalette_Kecleon gOverworldPalette_Kecleon
-const u16 gOverworldPalette_Kecleon[] = INCBIN_U16("graphics/pokemon/kecleon/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Kecleon gShinyOverworldPalette_Kecleon
-const u16 gShinyOverworldPalette_Kecleon[] = INCBIN_U16("graphics/pokemon/kecleon/overworld_shiny.gbapal");
-#define gOverworldPalette_Baltoy gOverworldPalette_Baltoy
-const u16 gOverworldPalette_Baltoy[] = INCBIN_U16("graphics/pokemon/baltoy/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Baltoy gShinyOverworldPalette_Baltoy
-const u16 gShinyOverworldPalette_Baltoy[] = INCBIN_U16("graphics/pokemon/baltoy/overworld_shiny.gbapal");
-#define gOverworldPalette_Claydol gOverworldPalette_Claydol
-const u16 gOverworldPalette_Claydol[] = INCBIN_U16("graphics/pokemon/claydol/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Claydol gShinyOverworldPalette_Claydol
-const u16 gShinyOverworldPalette_Claydol[] = INCBIN_U16("graphics/pokemon/claydol/overworld_shiny.gbapal");
-#define gOverworldPalette_Nosepass gOverworldPalette_Nosepass
-const u16 gOverworldPalette_Nosepass[] = INCBIN_U16("graphics/pokemon/nosepass/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Nosepass gShinyOverworldPalette_Nosepass
-const u16 gShinyOverworldPalette_Nosepass[] = INCBIN_U16("graphics/pokemon/nosepass/overworld_shiny.gbapal");
-#define gOverworldPalette_Torkoal gOverworldPalette_Torkoal
-const u16 gOverworldPalette_Torkoal[] = INCBIN_U16("graphics/pokemon/torkoal/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Torkoal gShinyOverworldPalette_Torkoal
-const u16 gShinyOverworldPalette_Torkoal[] = INCBIN_U16("graphics/pokemon/torkoal/overworld_shiny.gbapal");
-#define gOverworldPalette_Sableye gOverworldPalette_Sableye
-const u16 gOverworldPalette_Sableye[] = INCBIN_U16("graphics/pokemon/sableye/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Sableye gShinyOverworldPalette_Sableye
-const u16 gShinyOverworldPalette_Sableye[] = INCBIN_U16("graphics/pokemon/sableye/overworld_shiny.gbapal");
-#define gOverworldPalette_Barboach gOverworldPalette_Barboach
-const u16 gOverworldPalette_Barboach[] = INCBIN_U16("graphics/pokemon/barboach/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Barboach gShinyOverworldPalette_Barboach
-const u16 gShinyOverworldPalette_Barboach[] = INCBIN_U16("graphics/pokemon/barboach/overworld_shiny.gbapal");
-#define gOverworldPalette_Whiscash gOverworldPalette_Whiscash
-const u16 gOverworldPalette_Whiscash[] = INCBIN_U16("graphics/pokemon/whiscash/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Whiscash gShinyOverworldPalette_Whiscash
-const u16 gShinyOverworldPalette_Whiscash[] = INCBIN_U16("graphics/pokemon/whiscash/overworld_shiny.gbapal");
-#define gOverworldPalette_Luvdisc gOverworldPalette_Luvdisc
-const u16 gOverworldPalette_Luvdisc[] = INCBIN_U16("graphics/pokemon/luvdisc/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Luvdisc gShinyOverworldPalette_Luvdisc
-const u16 gShinyOverworldPalette_Luvdisc[] = INCBIN_U16("graphics/pokemon/luvdisc/overworld_shiny.gbapal");
-#define gOverworldPalette_Corphish gOverworldPalette_Corphish
-const u16 gOverworldPalette_Corphish[] = INCBIN_U16("graphics/pokemon/corphish/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Corphish gShinyOverworldPalette_Corphish
-const u16 gShinyOverworldPalette_Corphish[] = INCBIN_U16("graphics/pokemon/corphish/overworld_shiny.gbapal");
-#define gOverworldPalette_Crawdaunt gOverworldPalette_Crawdaunt
-const u16 gOverworldPalette_Crawdaunt[] = INCBIN_U16("graphics/pokemon/crawdaunt/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Crawdaunt gShinyOverworldPalette_Crawdaunt
-const u16 gShinyOverworldPalette_Crawdaunt[] = INCBIN_U16("graphics/pokemon/crawdaunt/overworld_shiny.gbapal");
-#define gOverworldPalette_Feebas gOverworldPalette_Feebas
-const u16 gOverworldPalette_Feebas[] = INCBIN_U16("graphics/pokemon/feebas/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Feebas gShinyOverworldPalette_Feebas
-const u16 gShinyOverworldPalette_Feebas[] = INCBIN_U16("graphics/pokemon/feebas/overworld_shiny.gbapal");
-#define gOverworldPalette_Milotic gOverworldPalette_Milotic
-const u16 gOverworldPalette_Milotic[] = INCBIN_U16("graphics/pokemon/milotic/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Milotic gShinyOverworldPalette_Milotic
-const u16 gShinyOverworldPalette_Milotic[] = INCBIN_U16("graphics/pokemon/milotic/overworld_shiny.gbapal");
-#define gOverworldPalette_Carvanha gOverworldPalette_Carvanha
-const u16 gOverworldPalette_Carvanha[] = INCBIN_U16("graphics/pokemon/carvanha/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Carvanha gShinyOverworldPalette_Carvanha
-const u16 gShinyOverworldPalette_Carvanha[] = INCBIN_U16("graphics/pokemon/carvanha/overworld_shiny.gbapal");
-#define gOverworldPalette_Sharpedo gOverworldPalette_Sharpedo
-const u16 gOverworldPalette_Sharpedo[] = INCBIN_U16("graphics/pokemon/sharpedo/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Sharpedo gShinyOverworldPalette_Sharpedo
-const u16 gShinyOverworldPalette_Sharpedo[] = INCBIN_U16("graphics/pokemon/sharpedo/overworld_shiny.gbapal");
-#define gOverworldPalette_Trapinch gOverworldPalette_Trapinch
-const u16 gOverworldPalette_Trapinch[] = INCBIN_U16("graphics/pokemon/trapinch/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Trapinch gShinyOverworldPalette_Trapinch
-const u16 gShinyOverworldPalette_Trapinch[] = INCBIN_U16("graphics/pokemon/trapinch/overworld_shiny.gbapal");
-#define gOverworldPalette_Vibrava gOverworldPalette_Vibrava
-const u16 gOverworldPalette_Vibrava[] = INCBIN_U16("graphics/pokemon/vibrava/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Vibrava gShinyOverworldPalette_Vibrava
-const u16 gShinyOverworldPalette_Vibrava[] = INCBIN_U16("graphics/pokemon/vibrava/overworld_shiny.gbapal");
-#define gOverworldPalette_Flygon gOverworldPalette_Flygon
-const u16 gOverworldPalette_Flygon[] = INCBIN_U16("graphics/pokemon/flygon/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Flygon gShinyOverworldPalette_Flygon
-const u16 gShinyOverworldPalette_Flygon[] = INCBIN_U16("graphics/pokemon/flygon/overworld_shiny.gbapal");
-#define gOverworldPalette_Makuhita gOverworldPalette_Makuhita
-const u16 gOverworldPalette_Makuhita[] = INCBIN_U16("graphics/pokemon/makuhita/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Makuhita gShinyOverworldPalette_Makuhita
-const u16 gShinyOverworldPalette_Makuhita[] = INCBIN_U16("graphics/pokemon/makuhita/overworld_shiny.gbapal");
-#define gOverworldPalette_Hariyama gOverworldPalette_Hariyama
-const u16 gOverworldPalette_Hariyama[] = INCBIN_U16("graphics/pokemon/hariyama/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Hariyama gShinyOverworldPalette_Hariyama
-const u16 gShinyOverworldPalette_Hariyama[] = INCBIN_U16("graphics/pokemon/hariyama/overworld_shiny.gbapal");
-#define gOverworldPalette_Electrike gOverworldPalette_Electrike
-const u16 gOverworldPalette_Electrike[] = INCBIN_U16("graphics/pokemon/electrike/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Electrike gShinyOverworldPalette_Electrike
-const u16 gShinyOverworldPalette_Electrike[] = INCBIN_U16("graphics/pokemon/electrike/overworld_shiny.gbapal");
-#define gOverworldPalette_Manectric gOverworldPalette_Manectric
-const u16 gOverworldPalette_Manectric[] = INCBIN_U16("graphics/pokemon/manectric/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Manectric gShinyOverworldPalette_Manectric
-const u16 gShinyOverworldPalette_Manectric[] = INCBIN_U16("graphics/pokemon/manectric/overworld_shiny.gbapal");
-#define gOverworldPalette_Numel gOverworldPalette_Numel
-const u16 gOverworldPalette_Numel[] = INCBIN_U16("graphics/pokemon/numel/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Numel gShinyOverworldPalette_Numel
-const u16 gShinyOverworldPalette_Numel[] = INCBIN_U16("graphics/pokemon/numel/overworld_shiny.gbapal");
-#define gOverworldPalette_Camerupt gOverworldPalette_Camerupt
-const u16 gOverworldPalette_Camerupt[] = INCBIN_U16("graphics/pokemon/camerupt/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Camerupt gShinyOverworldPalette_Camerupt
-const u16 gShinyOverworldPalette_Camerupt[] = INCBIN_U16("graphics/pokemon/camerupt/overworld_shiny.gbapal");
-#define gOverworldPalette_Spheal gOverworldPalette_Spheal
-const u16 gOverworldPalette_Spheal[] = INCBIN_U16("graphics/pokemon/spheal/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Spheal gShinyOverworldPalette_Spheal
-const u16 gShinyOverworldPalette_Spheal[] = INCBIN_U16("graphics/pokemon/spheal/overworld_shiny.gbapal");
-#define gOverworldPalette_Sealeo gOverworldPalette_Sealeo
-const u16 gOverworldPalette_Sealeo[] = INCBIN_U16("graphics/pokemon/sealeo/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Sealeo gShinyOverworldPalette_Sealeo
-const u16 gShinyOverworldPalette_Sealeo[] = INCBIN_U16("graphics/pokemon/sealeo/overworld_shiny.gbapal");
-#define gOverworldPalette_Walrein gOverworldPalette_Walrein
-const u16 gOverworldPalette_Walrein[] = INCBIN_U16("graphics/pokemon/walrein/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Walrein gShinyOverworldPalette_Walrein
-const u16 gShinyOverworldPalette_Walrein[] = INCBIN_U16("graphics/pokemon/walrein/overworld_shiny.gbapal");
-#define gOverworldPalette_Cacnea gOverworldPalette_Cacnea
-const u16 gOverworldPalette_Cacnea[] = INCBIN_U16("graphics/pokemon/cacnea/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Cacnea gShinyOverworldPalette_Cacnea
-const u16 gShinyOverworldPalette_Cacnea[] = INCBIN_U16("graphics/pokemon/cacnea/overworld_shiny.gbapal");
-#define gOverworldPalette_Cacturne gOverworldPalette_Cacturne
-const u16 gOverworldPalette_Cacturne[] = INCBIN_U16("graphics/pokemon/cacturne/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Cacturne gShinyOverworldPalette_Cacturne
-const u16 gShinyOverworldPalette_Cacturne[] = INCBIN_U16("graphics/pokemon/cacturne/overworld_shiny.gbapal");
-#define gOverworldPalette_Snorunt gOverworldPalette_Snorunt
-const u16 gOverworldPalette_Snorunt[] = INCBIN_U16("graphics/pokemon/snorunt/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Snorunt gShinyOverworldPalette_Snorunt
-const u16 gShinyOverworldPalette_Snorunt[] = INCBIN_U16("graphics/pokemon/snorunt/overworld_shiny.gbapal");
-#define gOverworldPalette_Glalie gOverworldPalette_Glalie
-const u16 gOverworldPalette_Glalie[] = INCBIN_U16("graphics/pokemon/glalie/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Glalie gShinyOverworldPalette_Glalie
-const u16 gShinyOverworldPalette_Glalie[] = INCBIN_U16("graphics/pokemon/glalie/overworld_shiny.gbapal");
-#define gOverworldPalette_Lunatone gOverworldPalette_Lunatone
-const u16 gOverworldPalette_Lunatone[] = INCBIN_U16("graphics/pokemon/lunatone/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Lunatone gShinyOverworldPalette_Lunatone
-const u16 gShinyOverworldPalette_Lunatone[] = INCBIN_U16("graphics/pokemon/lunatone/overworld_shiny.gbapal");
-#define gOverworldPalette_Solrock gOverworldPalette_Solrock
-const u16 gOverworldPalette_Solrock[] = INCBIN_U16("graphics/pokemon/solrock/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Solrock gShinyOverworldPalette_Solrock
-const u16 gShinyOverworldPalette_Solrock[] = INCBIN_U16("graphics/pokemon/solrock/overworld_shiny.gbapal");
-#define gOverworldPalette_Azurill gOverworldPalette_Azurill
-const u16 gOverworldPalette_Azurill[] = INCBIN_U16("graphics/pokemon/azurill/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Azurill gShinyOverworldPalette_Azurill
-const u16 gShinyOverworldPalette_Azurill[] = INCBIN_U16("graphics/pokemon/azurill/overworld_shiny.gbapal");
-#define gOverworldPalette_Spoink gOverworldPalette_Spoink
-const u16 gOverworldPalette_Spoink[] = INCBIN_U16("graphics/pokemon/spoink/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Spoink gShinyOverworldPalette_Spoink
-const u16 gShinyOverworldPalette_Spoink[] = INCBIN_U16("graphics/pokemon/spoink/overworld_shiny.gbapal");
-#define gOverworldPalette_Grumpig gOverworldPalette_Grumpig
-const u16 gOverworldPalette_Grumpig[] = INCBIN_U16("graphics/pokemon/grumpig/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Grumpig gShinyOverworldPalette_Grumpig
-const u16 gShinyOverworldPalette_Grumpig[] = INCBIN_U16("graphics/pokemon/grumpig/overworld_shiny.gbapal");
-#define gOverworldPalette_Plusle gOverworldPalette_Plusle
-const u16 gOverworldPalette_Plusle[] = INCBIN_U16("graphics/pokemon/plusle/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Plusle gShinyOverworldPalette_Plusle
-const u16 gShinyOverworldPalette_Plusle[] = INCBIN_U16("graphics/pokemon/plusle/overworld_shiny.gbapal");
-#define gOverworldPalette_Minun gOverworldPalette_Minun
-const u16 gOverworldPalette_Minun[] = INCBIN_U16("graphics/pokemon/minun/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Minun gShinyOverworldPalette_Minun
-const u16 gShinyOverworldPalette_Minun[] = INCBIN_U16("graphics/pokemon/minun/overworld_shiny.gbapal");
-#define gOverworldPalette_Mawile gOverworldPalette_Mawile
-const u16 gOverworldPalette_Mawile[] = INCBIN_U16("graphics/pokemon/mawile/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Mawile gShinyOverworldPalette_Mawile
-const u16 gShinyOverworldPalette_Mawile[] = INCBIN_U16("graphics/pokemon/mawile/overworld_shiny.gbapal");
-#define gOverworldPalette_Meditite gOverworldPalette_Meditite
-const u16 gOverworldPalette_Meditite[] = INCBIN_U16("graphics/pokemon/meditite/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Meditite gShinyOverworldPalette_Meditite
-const u16 gShinyOverworldPalette_Meditite[] = INCBIN_U16("graphics/pokemon/meditite/overworld_shiny.gbapal");
-#define gOverworldPalette_Medicham gOverworldPalette_Medicham
-const u16 gOverworldPalette_Medicham[] = INCBIN_U16("graphics/pokemon/medicham/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Medicham gShinyOverworldPalette_Medicham
-const u16 gShinyOverworldPalette_Medicham[] = INCBIN_U16("graphics/pokemon/medicham/overworld_shiny.gbapal");
-#define gOverworldPalette_Swablu gOverworldPalette_Swablu
-const u16 gOverworldPalette_Swablu[] = INCBIN_U16("graphics/pokemon/swablu/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Swablu gShinyOverworldPalette_Swablu
-const u16 gShinyOverworldPalette_Swablu[] = INCBIN_U16("graphics/pokemon/swablu/overworld_shiny.gbapal");
-#define gOverworldPalette_Altaria gOverworldPalette_Altaria
-const u16 gOverworldPalette_Altaria[] = INCBIN_U16("graphics/pokemon/altaria/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Altaria gShinyOverworldPalette_Altaria
-const u16 gShinyOverworldPalette_Altaria[] = INCBIN_U16("graphics/pokemon/altaria/overworld_shiny.gbapal");
-#define gOverworldPalette_Wynaut gOverworldPalette_Wynaut
-const u16 gOverworldPalette_Wynaut[] = INCBIN_U16("graphics/pokemon/wynaut/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Wynaut gShinyOverworldPalette_Wynaut
-const u16 gShinyOverworldPalette_Wynaut[] = INCBIN_U16("graphics/pokemon/wynaut/overworld_shiny.gbapal");
-#define gOverworldPalette_Duskull gOverworldPalette_Duskull
-const u16 gOverworldPalette_Duskull[] = INCBIN_U16("graphics/pokemon/duskull/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Duskull gShinyOverworldPalette_Duskull
-const u16 gShinyOverworldPalette_Duskull[] = INCBIN_U16("graphics/pokemon/duskull/overworld_shiny.gbapal");
-#define gOverworldPalette_Dusclops gOverworldPalette_Dusclops
-const u16 gOverworldPalette_Dusclops[] = INCBIN_U16("graphics/pokemon/dusclops/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Dusclops gShinyOverworldPalette_Dusclops
-const u16 gShinyOverworldPalette_Dusclops[] = INCBIN_U16("graphics/pokemon/dusclops/overworld_shiny.gbapal");
-#define gOverworldPalette_Roselia gOverworldPalette_Roselia
-const u16 gOverworldPalette_Roselia[] = INCBIN_U16("graphics/pokemon/roselia/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Roselia gShinyOverworldPalette_Roselia
-const u16 gShinyOverworldPalette_Roselia[] = INCBIN_U16("graphics/pokemon/roselia/overworld_shiny.gbapal");
-#define gOverworldPalette_Slakoth gOverworldPalette_Slakoth
-const u16 gOverworldPalette_Slakoth[] = INCBIN_U16("graphics/pokemon/slakoth/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Slakoth gShinyOverworldPalette_Slakoth
-const u16 gShinyOverworldPalette_Slakoth[] = INCBIN_U16("graphics/pokemon/slakoth/overworld_shiny.gbapal");
-#define gOverworldPalette_Vigoroth gOverworldPalette_Vigoroth
-const u16 gOverworldPalette_Vigoroth[] = INCBIN_U16("graphics/pokemon/vigoroth/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Vigoroth gShinyOverworldPalette_Vigoroth
-const u16 gShinyOverworldPalette_Vigoroth[] = INCBIN_U16("graphics/pokemon/vigoroth/overworld_shiny.gbapal");
-#define gOverworldPalette_Slaking gOverworldPalette_Slaking
-const u16 gOverworldPalette_Slaking[] = INCBIN_U16("graphics/pokemon/slaking/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Slaking gShinyOverworldPalette_Slaking
-const u16 gShinyOverworldPalette_Slaking[] = INCBIN_U16("graphics/pokemon/slaking/overworld_shiny.gbapal");
-#define gOverworldPalette_Gulpin gOverworldPalette_Gulpin
-const u16 gOverworldPalette_Gulpin[] = INCBIN_U16("graphics/pokemon/gulpin/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Gulpin gShinyOverworldPalette_Gulpin
-const u16 gShinyOverworldPalette_Gulpin[] = INCBIN_U16("graphics/pokemon/gulpin/overworld_shiny.gbapal");
-#define gOverworldPalette_Swalot gOverworldPalette_Swalot
-const u16 gOverworldPalette_Swalot[] = INCBIN_U16("graphics/pokemon/swalot/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Swalot gShinyOverworldPalette_Swalot
-const u16 gShinyOverworldPalette_Swalot[] = INCBIN_U16("graphics/pokemon/swalot/overworld_shiny.gbapal");
-#define gOverworldPalette_Tropius gOverworldPalette_Tropius
-const u16 gOverworldPalette_Tropius[] = INCBIN_U16("graphics/pokemon/tropius/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Tropius gShinyOverworldPalette_Tropius
-const u16 gShinyOverworldPalette_Tropius[] = INCBIN_U16("graphics/pokemon/tropius/overworld_shiny.gbapal");
-#define gOverworldPalette_Whismur gOverworldPalette_Whismur
-const u16 gOverworldPalette_Whismur[] = INCBIN_U16("graphics/pokemon/whismur/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Whismur gShinyOverworldPalette_Whismur
-const u16 gShinyOverworldPalette_Whismur[] = INCBIN_U16("graphics/pokemon/whismur/overworld_shiny.gbapal");
-#define gOverworldPalette_Loudred gOverworldPalette_Loudred
-const u16 gOverworldPalette_Loudred[] = INCBIN_U16("graphics/pokemon/loudred/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Loudred gShinyOverworldPalette_Loudred
-const u16 gShinyOverworldPalette_Loudred[] = INCBIN_U16("graphics/pokemon/loudred/overworld_shiny.gbapal");
-#define gOverworldPalette_Exploud gOverworldPalette_Exploud
-const u16 gOverworldPalette_Exploud[] = INCBIN_U16("graphics/pokemon/exploud/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Exploud gShinyOverworldPalette_Exploud
-const u16 gShinyOverworldPalette_Exploud[] = INCBIN_U16("graphics/pokemon/exploud/overworld_shiny.gbapal");
-#define gOverworldPalette_Clamperl gOverworldPalette_Clamperl
-const u16 gOverworldPalette_Clamperl[] = INCBIN_U16("graphics/pokemon/clamperl/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Clamperl gShinyOverworldPalette_Clamperl
-const u16 gShinyOverworldPalette_Clamperl[] = INCBIN_U16("graphics/pokemon/clamperl/overworld_shiny.gbapal");
-#define gOverworldPalette_Huntail gOverworldPalette_Huntail
-const u16 gOverworldPalette_Huntail[] = INCBIN_U16("graphics/pokemon/huntail/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Huntail gShinyOverworldPalette_Huntail
-const u16 gShinyOverworldPalette_Huntail[] = INCBIN_U16("graphics/pokemon/huntail/overworld_shiny.gbapal");
-#define gOverworldPalette_Gorebyss gOverworldPalette_Gorebyss
-const u16 gOverworldPalette_Gorebyss[] = INCBIN_U16("graphics/pokemon/gorebyss/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Gorebyss gShinyOverworldPalette_Gorebyss
-const u16 gShinyOverworldPalette_Gorebyss[] = INCBIN_U16("graphics/pokemon/gorebyss/overworld_shiny.gbapal");
-#define gOverworldPalette_Absol gOverworldPalette_Absol
-const u16 gOverworldPalette_Absol[] = INCBIN_U16("graphics/pokemon/absol/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Absol gShinyOverworldPalette_Absol
-extern const u16 gShinyOverworldPalette_Absol[16] __attribute__((alias("gOverworldPalette_Absol")));
-#define gOverworldPalette_Shuppet gOverworldPalette_Shuppet
-const u16 gOverworldPalette_Shuppet[] = INCBIN_U16("graphics/pokemon/shuppet/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Shuppet gShinyOverworldPalette_Shuppet
-const u16 gShinyOverworldPalette_Shuppet[] = INCBIN_U16("graphics/pokemon/shuppet/overworld_shiny.gbapal");
-#define gOverworldPalette_Banette gOverworldPalette_Banette
-const u16 gOverworldPalette_Banette[] = INCBIN_U16("graphics/pokemon/banette/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Banette gShinyOverworldPalette_Banette
-const u16 gShinyOverworldPalette_Banette[] = INCBIN_U16("graphics/pokemon/banette/overworld_shiny.gbapal");
-#define gOverworldPalette_Seviper gOverworldPalette_Seviper
-const u16 gOverworldPalette_Seviper[] = INCBIN_U16("graphics/pokemon/seviper/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Seviper gShinyOverworldPalette_Seviper
-const u16 gShinyOverworldPalette_Seviper[] = INCBIN_U16("graphics/pokemon/seviper/overworld_shiny.gbapal");
-#define gOverworldPalette_Zangoose gOverworldPalette_Zangoose
-const u16 gOverworldPalette_Zangoose[] = INCBIN_U16("graphics/pokemon/zangoose/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Zangoose gShinyOverworldPalette_Zangoose
-const u16 gShinyOverworldPalette_Zangoose[] = INCBIN_U16("graphics/pokemon/zangoose/overworld_shiny.gbapal");
-#define gOverworldPalette_Relicanth gOverworldPalette_Relicanth
-const u16 gOverworldPalette_Relicanth[] = INCBIN_U16("graphics/pokemon/relicanth/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Relicanth gShinyOverworldPalette_Relicanth
-const u16 gShinyOverworldPalette_Relicanth[] = INCBIN_U16("graphics/pokemon/relicanth/overworld_shiny.gbapal");
-#define gOverworldPalette_Aron gOverworldPalette_Aron
-const u16 gOverworldPalette_Aron[] = INCBIN_U16("graphics/pokemon/aron/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Aron gShinyOverworldPalette_Aron
-const u16 gShinyOverworldPalette_Aron[] = INCBIN_U16("graphics/pokemon/aron/overworld_shiny.gbapal");
-#define gOverworldPalette_Lairon gOverworldPalette_Lairon
-const u16 gOverworldPalette_Lairon[] = INCBIN_U16("graphics/pokemon/lairon/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Lairon gShinyOverworldPalette_Lairon
-const u16 gShinyOverworldPalette_Lairon[] = INCBIN_U16("graphics/pokemon/lairon/overworld_shiny.gbapal");
-#define gOverworldPalette_Aggron gOverworldPalette_Aggron
-const u16 gOverworldPalette_Aggron[] = INCBIN_U16("graphics/pokemon/aggron/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Aggron gShinyOverworldPalette_Aggron
-const u16 gShinyOverworldPalette_Aggron[] = INCBIN_U16("graphics/pokemon/aggron/overworld_shiny.gbapal");
-#define gOverworldPalette_Castform gOverworldPalette_Castform
-const u16 gOverworldPalette_Castform[] = INCBIN_U16("graphics/pokemon/castform/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Castform gShinyOverworldPalette_Castform
-extern const __typeof__(gOverworldPalette_Castform) gShinyOverworldPalette_Castform __attribute__((alias("gOverworldPalette_Castform")));
-#define gOverworldPalette_Volbeat gOverworldPalette_Volbeat
-const u16 gOverworldPalette_Volbeat[] = INCBIN_U16("graphics/pokemon/volbeat/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Volbeat gShinyOverworldPalette_Volbeat
-const u16 gShinyOverworldPalette_Volbeat[] = INCBIN_U16("graphics/pokemon/volbeat/overworld_shiny.gbapal");
-#define gOverworldPalette_Illumise gOverworldPalette_Illumise
-const u16 gOverworldPalette_Illumise[] = INCBIN_U16("graphics/pokemon/illumise/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Illumise gShinyOverworldPalette_Illumise
-const u16 gShinyOverworldPalette_Illumise[] = INCBIN_U16("graphics/pokemon/illumise/overworld_shiny.gbapal");
-#define gOverworldPalette_Lileep gOverworldPalette_Lileep
-const u16 gOverworldPalette_Lileep[] = INCBIN_U16("graphics/pokemon/lileep/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Lileep gShinyOverworldPalette_Lileep
-const u16 gShinyOverworldPalette_Lileep[] = INCBIN_U16("graphics/pokemon/lileep/overworld_shiny.gbapal");
-#define gOverworldPalette_Cradily gOverworldPalette_Cradily
-const u16 gOverworldPalette_Cradily[] = INCBIN_U16("graphics/pokemon/cradily/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Cradily gShinyOverworldPalette_Cradily
-const u16 gShinyOverworldPalette_Cradily[] = INCBIN_U16("graphics/pokemon/cradily/overworld_shiny.gbapal");
-#define gOverworldPalette_Anorith gOverworldPalette_Anorith
-const u16 gOverworldPalette_Anorith[] = INCBIN_U16("graphics/pokemon/anorith/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Anorith gShinyOverworldPalette_Anorith
-const u16 gShinyOverworldPalette_Anorith[] = INCBIN_U16("graphics/pokemon/anorith/overworld_shiny.gbapal");
-#define gOverworldPalette_Armaldo gOverworldPalette_Armaldo
-const u16 gOverworldPalette_Armaldo[] = INCBIN_U16("graphics/pokemon/armaldo/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Armaldo gShinyOverworldPalette_Armaldo
-const u16 gShinyOverworldPalette_Armaldo[] = INCBIN_U16("graphics/pokemon/armaldo/overworld_shiny.gbapal");
-#define gOverworldPalette_Ralts gOverworldPalette_Ralts
-const u16 gOverworldPalette_Ralts[] = INCBIN_U16("graphics/pokemon/ralts/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Ralts gShinyOverworldPalette_Ralts
-const u16 gShinyOverworldPalette_Ralts[] = INCBIN_U16("graphics/pokemon/ralts/overworld_shiny.gbapal");
-#define gOverworldPalette_Kirlia gOverworldPalette_Kirlia
-const u16 gOverworldPalette_Kirlia[] = INCBIN_U16("graphics/pokemon/kirlia/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Kirlia gShinyOverworldPalette_Kirlia
-const u16 gShinyOverworldPalette_Kirlia[] = INCBIN_U16("graphics/pokemon/kirlia/overworld_shiny.gbapal");
-#define gOverworldPalette_Gardevoir gOverworldPalette_Gardevoir
-const u16 gOverworldPalette_Gardevoir[] = INCBIN_U16("graphics/pokemon/gardevoir/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Gardevoir gShinyOverworldPalette_Gardevoir
-const u16 gShinyOverworldPalette_Gardevoir[] = INCBIN_U16("graphics/pokemon/gardevoir/overworld_shiny.gbapal");
-#define gOverworldPalette_Bagon gOverworldPalette_Bagon
-const u16 gOverworldPalette_Bagon[] = INCBIN_U16("graphics/pokemon/bagon/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Bagon gShinyOverworldPalette_Bagon
-const u16 gShinyOverworldPalette_Bagon[] = INCBIN_U16("graphics/pokemon/bagon/overworld_shiny.gbapal");
-#define gOverworldPalette_Shelgon gOverworldPalette_Shelgon
-const u16 gOverworldPalette_Shelgon[] = INCBIN_U16("graphics/pokemon/shelgon/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Shelgon gShinyOverworldPalette_Shelgon
-const u16 gShinyOverworldPalette_Shelgon[] = INCBIN_U16("graphics/pokemon/shelgon/overworld_shiny.gbapal");
-#define gOverworldPalette_Salamence gOverworldPalette_Salamence
-const u16 gOverworldPalette_Salamence[] = INCBIN_U16("graphics/pokemon/salamence/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Salamence gShinyOverworldPalette_Salamence
-const u16 gShinyOverworldPalette_Salamence[] = INCBIN_U16("graphics/pokemon/salamence/overworld_shiny.gbapal");
-#define gOverworldPalette_Beldum gOverworldPalette_Beldum
-const u16 gOverworldPalette_Beldum[] = INCBIN_U16("graphics/pokemon/beldum/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Beldum gShinyOverworldPalette_Beldum
-const u16 gShinyOverworldPalette_Beldum[] = INCBIN_U16("graphics/pokemon/beldum/overworld_shiny.gbapal");
-#define gOverworldPalette_Metang gOverworldPalette_Metang
-const u16 gOverworldPalette_Metang[] = INCBIN_U16("graphics/pokemon/metang/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Metang gShinyOverworldPalette_Metang
-const u16 gShinyOverworldPalette_Metang[] = INCBIN_U16("graphics/pokemon/metang/overworld_shiny.gbapal");
-#define gOverworldPalette_Metagross gOverworldPalette_Metagross
-const u16 gOverworldPalette_Metagross[] = INCBIN_U16("graphics/pokemon/metagross/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Metagross gShinyOverworldPalette_Metagross
-const u16 gShinyOverworldPalette_Metagross[] = INCBIN_U16("graphics/pokemon/metagross/overworld_shiny.gbapal");
-#define gOverworldPalette_Regirock gOverworldPalette_Regirock
-const u16 gOverworldPalette_Regirock[] = INCBIN_U16("graphics/pokemon/regirock/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Regirock gShinyOverworldPalette_Regirock
-const u16 gShinyOverworldPalette_Regirock[] = INCBIN_U16("graphics/pokemon/regirock/overworld_shiny.gbapal");
-#define gOverworldPalette_Regice gOverworldPalette_Regice
-const u16 gOverworldPalette_Regice[] = INCBIN_U16("graphics/pokemon/regice/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Regice gShinyOverworldPalette_Regice
-const u16 gShinyOverworldPalette_Regice[] = INCBIN_U16("graphics/pokemon/regice/overworld_shiny.gbapal");
-#define gOverworldPalette_Registeel gOverworldPalette_Registeel
-const u16 gOverworldPalette_Registeel[] = INCBIN_U16("graphics/pokemon/registeel/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Registeel gShinyOverworldPalette_Registeel
-const u16 gShinyOverworldPalette_Registeel[] = INCBIN_U16("graphics/pokemon/registeel/overworld_shiny.gbapal");
-#define gOverworldPalette_Kyogre gOverworldPalette_Kyogre
-const u16 gOverworldPalette_Kyogre[] = INCBIN_U16("graphics/pokemon/kyogre/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Kyogre gShinyOverworldPalette_Kyogre
-const u16 gShinyOverworldPalette_Kyogre[] = INCBIN_U16("graphics/pokemon/kyogre/overworld_shiny.gbapal");
-#define gOverworldPalette_Groudon gOverworldPalette_Groudon
-const u16 gOverworldPalette_Groudon[] = INCBIN_U16("graphics/pokemon/groudon/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Groudon gShinyOverworldPalette_Groudon
-const u16 gShinyOverworldPalette_Groudon[] = INCBIN_U16("graphics/pokemon/groudon/overworld_shiny.gbapal");
-#define gOverworldPalette_Rayquaza gOverworldPalette_Rayquaza
-const u16 gOverworldPalette_Rayquaza[] = INCBIN_U16("graphics/pokemon/rayquaza/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Rayquaza gShinyOverworldPalette_Rayquaza
-const u16 gShinyOverworldPalette_Rayquaza[] = INCBIN_U16("graphics/pokemon/rayquaza/overworld_shiny.gbapal");
-#define gOverworldPalette_Latias gOverworldPalette_Latias
-const u16 gOverworldPalette_Latias[] = INCBIN_U16("graphics/pokemon/latias/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Latias gShinyOverworldPalette_Latias
-const u16 gShinyOverworldPalette_Latias[] = INCBIN_U16("graphics/pokemon/latias/overworld_shiny.gbapal");
-#define gOverworldPalette_Latios gOverworldPalette_Latios
-const u16 gOverworldPalette_Latios[] = INCBIN_U16("graphics/pokemon/latios/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Latios gShinyOverworldPalette_Latios
-const u16 gShinyOverworldPalette_Latios[] = INCBIN_U16("graphics/pokemon/latios/overworld_shiny.gbapal");
-#define gOverworldPalette_Jirachi gOverworldPalette_Jirachi
-const u16 gOverworldPalette_Jirachi[] = INCBIN_U16("graphics/pokemon/jirachi/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Jirachi gShinyOverworldPalette_Jirachi
-const u16 gShinyOverworldPalette_Jirachi[] = INCBIN_U16("graphics/pokemon/jirachi/overworld_shiny.gbapal");
-#define gOverworldPalette_Deoxys gOverworldPalette_Deoxys
-const u16 gOverworldPalette_Deoxys[] = INCBIN_U16("graphics/pokemon/deoxys/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Deoxys gShinyOverworldPalette_Deoxys
-const u16 gShinyOverworldPalette_Deoxys[] = INCBIN_U16("graphics/pokemon/deoxys/overworld_shiny.gbapal");
-#define gOverworldPalette_Chimecho gOverworldPalette_Chimecho
-const u16 gOverworldPalette_Chimecho[] = INCBIN_U16("graphics/pokemon/chimecho/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Chimecho gShinyOverworldPalette_Chimecho
-const u16 gShinyOverworldPalette_Chimecho[] = INCBIN_U16("graphics/pokemon/chimecho/overworld_shiny.gbapal");
-#define gOverworldPalette_Egg gOverworldPalette_Egg
-const u16 gOverworldPalette_Egg[] = INCBIN_U16("graphics/pokemon/egg/overworld_normal.gbapal");
-#define gOverworldPalette_AerodactylAZ gOverworldPalette_AerodactylAZ
-const u16 gOverworldPalette_AerodactylAZ[] = INCBIN_U16("graphics/pokemon/aerodactyl_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_AerodactylAZ gShinyOverworldPalette_AerodactylAZ
-const u16 gShinyOverworldPalette_AerodactylAZ[] = INCBIN_U16("graphics/pokemon/aerodactyl_az/overworld_shiny.gbapal");
-#define gOverworldPalette_ArbokAZ gOverworldPalette_ArbokAZ
-const u16 gOverworldPalette_ArbokAZ[] = INCBIN_U16("graphics/pokemon/arbok_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_ArbokAZ gShinyOverworldPalette_ArbokAZ
-const u16 gShinyOverworldPalette_ArbokAZ[] = INCBIN_U16("graphics/pokemon/arbok_az/overworld_shiny.gbapal");
-#define gOverworldPalette_AriadosAZ gOverworldPalette_AriadosAZ
-const u16 gOverworldPalette_AriadosAZ[] = INCBIN_U16("graphics/pokemon/ariados_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_AriadosAZ gShinyOverworldPalette_AriadosAZ
-const u16 gShinyOverworldPalette_AriadosAZ[] = INCBIN_U16("graphics/pokemon/ariados_az/overworld_shiny.gbapal");
-#define gOverworldPalette_BaltoyAZ gOverworldPalette_BaltoyAZ
-const u16 gOverworldPalette_BaltoyAZ[] = INCBIN_U16("graphics/pokemon/baltoy_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_BaltoyAZ gShinyOverworldPalette_BaltoyAZ
-const u16 gShinyOverworldPalette_BaltoyAZ[] = INCBIN_U16("graphics/pokemon/baltoy_az/overworld_shiny.gbapal");
-#define gOverworldPalette_BearticAZ gOverworldPalette_BearticAZ
-const u16 gOverworldPalette_BearticAZ[] = INCBIN_U16("graphics/pokemon/beartic_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_BearticAZ gShinyOverworldPalette_BearticAZ
-const u16 gShinyOverworldPalette_BearticAZ[] = INCBIN_U16("graphics/pokemon/beartic_az/overworld_shiny.gbapal");
-#define gOverworldPalette_BeedrillAZ gOverworldPalette_BeedrillAZ
-const u16 gOverworldPalette_BeedrillAZ[] = INCBIN_U16("graphics/pokemon/beedrill_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_BeedrillAZ gShinyOverworldPalette_BeedrillAZ
-const u16 gShinyOverworldPalette_BeedrillAZ[] = INCBIN_U16("graphics/pokemon/beedrill_az/overworld_shiny.gbapal");
-#define gOverworldPalette_BoldoreAZ gOverworldPalette_BoldoreAZ
-const u16 gOverworldPalette_BoldoreAZ[] = INCBIN_U16("graphics/pokemon/boldore_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_BoldoreAZ gShinyOverworldPalette_BoldoreAZ
-const u16 gShinyOverworldPalette_BoldoreAZ[] = INCBIN_U16("graphics/pokemon/boldore_az/overworld_shiny.gbapal");
-#define gOverworldPalette_BonslyAZ gOverworldPalette_BonslyAZ
-const u16 gOverworldPalette_BonslyAZ[] = INCBIN_U16("graphics/pokemon/bonsly_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_BonslyAZ gShinyOverworldPalette_BonslyAZ
-const u16 gShinyOverworldPalette_BonslyAZ[] = INCBIN_U16("graphics/pokemon/bonsly_az/overworld_shiny.gbapal");
-#define gOverworldPalette_BreloomAZ gOverworldPalette_BreloomAZ
-const u16 gOverworldPalette_BreloomAZ[] = INCBIN_U16("graphics/pokemon/breloom_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_BreloomAZ gShinyOverworldPalette_BreloomAZ
-const u16 gShinyOverworldPalette_BreloomAZ[] = INCBIN_U16("graphics/pokemon/breloom_az/overworld_shiny.gbapal");
-#define gOverworldPalette_BronzongAZ gOverworldPalette_BronzongAZ
-const u16 gOverworldPalette_BronzongAZ[] = INCBIN_U16("graphics/pokemon/bronzong_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_BronzongAZ gShinyOverworldPalette_BronzongAZ
-const u16 gShinyOverworldPalette_BronzongAZ[] = INCBIN_U16("graphics/pokemon/bronzong_az/overworld_shiny.gbapal");
-#define gOverworldPalette_BronzorAZ gOverworldPalette_BronzorAZ
-const u16 gOverworldPalette_BronzorAZ[] = INCBIN_U16("graphics/pokemon/bronzor_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_BronzorAZ gShinyOverworldPalette_BronzorAZ
-const u16 gShinyOverworldPalette_BronzorAZ[] = INCBIN_U16("graphics/pokemon/bronzor_az/overworld_shiny.gbapal");
-#define gOverworldPalette_CarvanhaAZ gOverworldPalette_CarvanhaAZ
-const u16 gOverworldPalette_CarvanhaAZ[] = INCBIN_U16("graphics/pokemon/carvanha_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_CarvanhaAZ gShinyOverworldPalette_CarvanhaAZ
-const u16 gShinyOverworldPalette_CarvanhaAZ[] = INCBIN_U16("graphics/pokemon/carvanha_az/overworld_shiny.gbapal");
-#define gOverworldPalette_ChandelureAZ gOverworldPalette_ChandelureAZ
-const u16 gOverworldPalette_ChandelureAZ[] = INCBIN_U16("graphics/pokemon/chandelure_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_ChandelureAZ gShinyOverworldPalette_ChandelureAZ
-const u16 gShinyOverworldPalette_ChandelureAZ[] = INCBIN_U16("graphics/pokemon/chandelure_az/overworld_shiny.gbapal");
-#define gOverworldPalette_CinccinoAZ gOverworldPalette_CinccinoAZ
-const u16 gOverworldPalette_CinccinoAZ[] = INCBIN_U16("graphics/pokemon/cinccino_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_CinccinoAZ gShinyOverworldPalette_CinccinoAZ
-const u16 gShinyOverworldPalette_CinccinoAZ[] = INCBIN_U16("graphics/pokemon/cinccino_az/overworld_shiny.gbapal");
-#define gOverworldPalette_ClaydolAZ gOverworldPalette_ClaydolAZ
-const u16 gOverworldPalette_ClaydolAZ[] = INCBIN_U16("graphics/pokemon/claydol_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_ClaydolAZ gShinyOverworldPalette_ClaydolAZ
-const u16 gShinyOverworldPalette_ClaydolAZ[] = INCBIN_U16("graphics/pokemon/claydol_az/overworld_shiny.gbapal");
-#define gOverworldPalette_ConkeldurrAZ gOverworldPalette_ConkeldurrAZ
-const u16 gOverworldPalette_ConkeldurrAZ[] = INCBIN_U16("graphics/pokemon/conkeldurr_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_ConkeldurrAZ gShinyOverworldPalette_ConkeldurrAZ
-const u16 gShinyOverworldPalette_ConkeldurrAZ[] = INCBIN_U16("graphics/pokemon/conkeldurr_az/overworld_shiny.gbapal");
-#define gOverworldPalette_CrobatAZ gOverworldPalette_CrobatAZ
-const u16 gOverworldPalette_CrobatAZ[] = INCBIN_U16("graphics/pokemon/crobat_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_CrobatAZ gShinyOverworldPalette_CrobatAZ
-const u16 gShinyOverworldPalette_CrobatAZ[] = INCBIN_U16("graphics/pokemon/crobat_az/overworld_shiny.gbapal");
-#define gOverworldPalette_CubchooAZ gOverworldPalette_CubchooAZ
-const u16 gOverworldPalette_CubchooAZ[] = INCBIN_U16("graphics/pokemon/cubchoo_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_CubchooAZ gShinyOverworldPalette_CubchooAZ
-const u16 gShinyOverworldPalette_CubchooAZ[] = INCBIN_U16("graphics/pokemon/cubchoo_az/overworld_shiny.gbapal");
-#define gOverworldPalette_DewgongAZ gOverworldPalette_DewgongAZ
-const u16 gOverworldPalette_DewgongAZ[] = INCBIN_U16("graphics/pokemon/dewgong_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_DewgongAZ gShinyOverworldPalette_DewgongAZ
-const u16 gShinyOverworldPalette_DewgongAZ[] = INCBIN_U16("graphics/pokemon/dewgong_az/overworld_shiny.gbapal");
-#define gOverworldPalette_DragalgeAZ gOverworldPalette_DragalgeAZ
-const u16 gOverworldPalette_DragalgeAZ[] = INCBIN_U16("graphics/pokemon/dragalge_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_DragalgeAZ gShinyOverworldPalette_DragalgeAZ
-const u16 gShinyOverworldPalette_DragalgeAZ[] = INCBIN_U16("graphics/pokemon/dragalge_az/overworld_shiny.gbapal");
-#define gOverworldPalette_DrifblimAZ gOverworldPalette_DrifblimAZ
-const u16 gOverworldPalette_DrifblimAZ[] = INCBIN_U16("graphics/pokemon/drifblim_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_DrifblimAZ gShinyOverworldPalette_DrifblimAZ
-const u16 gShinyOverworldPalette_DrifblimAZ[] = INCBIN_U16("graphics/pokemon/drifblim_az/overworld_shiny.gbapal");
-#define gOverworldPalette_DrifloonAZ gOverworldPalette_DrifloonAZ
-const u16 gOverworldPalette_DrifloonAZ[] = INCBIN_U16("graphics/pokemon/drifloon_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_DrifloonAZ gShinyOverworldPalette_DrifloonAZ
-const u16 gShinyOverworldPalette_DrifloonAZ[] = INCBIN_U16("graphics/pokemon/drifloon_az/overworld_shiny.gbapal");
-#define gOverworldPalette_DrowzeeAZ gOverworldPalette_DrowzeeAZ
-const u16 gOverworldPalette_DrowzeeAZ[] = INCBIN_U16("graphics/pokemon/drowzee_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_DrowzeeAZ gShinyOverworldPalette_DrowzeeAZ
-const u16 gShinyOverworldPalette_DrowzeeAZ[] = INCBIN_U16("graphics/pokemon/drowzee_az/overworld_shiny.gbapal");
-#define gOverworldPalette_DruddigonAZ gOverworldPalette_DruddigonAZ
-const u16 gOverworldPalette_DruddigonAZ[] = INCBIN_U16("graphics/pokemon/druddigon_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_DruddigonAZ gShinyOverworldPalette_DruddigonAZ
-const u16 gShinyOverworldPalette_DruddigonAZ[] = INCBIN_U16("graphics/pokemon/druddigon_az/overworld_shiny.gbapal");
-#define gOverworldPalette_DucklettAZ gOverworldPalette_DucklettAZ
-const u16 gOverworldPalette_DucklettAZ[] = INCBIN_U16("graphics/pokemon/ducklett_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_DucklettAZ gShinyOverworldPalette_DucklettAZ
-const u16 gShinyOverworldPalette_DucklettAZ[] = INCBIN_U16("graphics/pokemon/ducklett_az/overworld_shiny.gbapal");
-#define gOverworldPalette_EkansAZ gOverworldPalette_EkansAZ
-const u16 gOverworldPalette_EkansAZ[] = INCBIN_U16("graphics/pokemon/ekans_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_EkansAZ gShinyOverworldPalette_EkansAZ
-const u16 gShinyOverworldPalette_EkansAZ[] = INCBIN_U16("graphics/pokemon/ekans_az/overworld_shiny.gbapal");
-#define gOverworldPalette_ElectrodeAZ gOverworldPalette_ElectrodeAZ
-const u16 gOverworldPalette_ElectrodeAZ[] = INCBIN_U16("graphics/pokemon/electrode_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_ElectrodeAZ gShinyOverworldPalette_ElectrodeAZ
-const u16 gShinyOverworldPalette_ElectrodeAZ[] = INCBIN_U16("graphics/pokemon/electrode_az/overworld_shiny.gbapal");
-#define gOverworldPalette_FinneonAZ gOverworldPalette_FinneonAZ
-const u16 gOverworldPalette_FinneonAZ[] = INCBIN_U16("graphics/pokemon/finneon_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_FinneonAZ gShinyOverworldPalette_FinneonAZ
-const u16 gShinyOverworldPalette_FinneonAZ[] = INCBIN_U16("graphics/pokemon/finneon_az/overworld_shiny.gbapal");
-#define gOverworldPalette_FletchinderAZ gOverworldPalette_FletchinderAZ
-const u16 gOverworldPalette_FletchinderAZ[] = INCBIN_U16("graphics/pokemon/fletchinder_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_FletchinderAZ gShinyOverworldPalette_FletchinderAZ
-const u16 gShinyOverworldPalette_FletchinderAZ[] = INCBIN_U16("graphics/pokemon/fletchinder_az/overworld_shiny.gbapal");
-#define gOverworldPalette_FletchlingAZ gOverworldPalette_FletchlingAZ
-const u16 gOverworldPalette_FletchlingAZ[] = INCBIN_U16("graphics/pokemon/fletchling_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_FletchlingAZ gShinyOverworldPalette_FletchlingAZ
-const u16 gShinyOverworldPalette_FletchlingAZ[] = INCBIN_U16("graphics/pokemon/fletchling_az/overworld_shiny.gbapal");
-#define gOverworldPalette_FroslassAZ gOverworldPalette_FroslassAZ
-const u16 gOverworldPalette_FroslassAZ[] = INCBIN_U16("graphics/pokemon/froslass_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_FroslassAZ gShinyOverworldPalette_FroslassAZ
-const u16 gShinyOverworldPalette_FroslassAZ[] = INCBIN_U16("graphics/pokemon/froslass_az/overworld_shiny.gbapal");
-#define gOverworldPalette_GigalithAZ gOverworldPalette_GigalithAZ
-const u16 gOverworldPalette_GigalithAZ[] = INCBIN_U16("graphics/pokemon/gigalith_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_GigalithAZ gShinyOverworldPalette_GigalithAZ
-const u16 gShinyOverworldPalette_GigalithAZ[] = INCBIN_U16("graphics/pokemon/gigalith_az/overworld_shiny.gbapal");
-#define gOverworldPalette_GlalieAZ gOverworldPalette_GlalieAZ
-const u16 gOverworldPalette_GlalieAZ[] = INCBIN_U16("graphics/pokemon/glalie_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_GlalieAZ gShinyOverworldPalette_GlalieAZ
-const u16 gShinyOverworldPalette_GlalieAZ[] = INCBIN_U16("graphics/pokemon/glalie_az/overworld_shiny.gbapal");
-#define gOverworldPalette_GligarAZ gOverworldPalette_GligarAZ
-const u16 gOverworldPalette_GligarAZ[] = INCBIN_U16("graphics/pokemon/gligar_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_GligarAZ gShinyOverworldPalette_GligarAZ
-const u16 gShinyOverworldPalette_GligarAZ[] = INCBIN_U16("graphics/pokemon/gligar_az/overworld_shiny.gbapal");
-#define gOverworldPalette_GliscorAZ gOverworldPalette_GliscorAZ
-const u16 gOverworldPalette_GliscorAZ[] = INCBIN_U16("graphics/pokemon/gliscor_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_GliscorAZ gShinyOverworldPalette_GliscorAZ
-const u16 gShinyOverworldPalette_GliscorAZ[] = INCBIN_U16("graphics/pokemon/gliscor_az/overworld_shiny.gbapal");
-#define gOverworldPalette_GolbatAZ gOverworldPalette_GolbatAZ
-const u16 gOverworldPalette_GolbatAZ[] = INCBIN_U16("graphics/pokemon/golbat_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_GolbatAZ gShinyOverworldPalette_GolbatAZ
-const u16 gShinyOverworldPalette_GolbatAZ[] = INCBIN_U16("graphics/pokemon/golbat_az/overworld_shiny.gbapal");
-#define gOverworldPalette_GolettAZ gOverworldPalette_GolettAZ
-const u16 gOverworldPalette_GolettAZ[] = INCBIN_U16("graphics/pokemon/golett_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_GolettAZ gShinyOverworldPalette_GolettAZ
-const u16 gShinyOverworldPalette_GolettAZ[] = INCBIN_U16("graphics/pokemon/golett_az/overworld_shiny.gbapal");
-#define gOverworldPalette_GolurkAZ gOverworldPalette_GolurkAZ
-const u16 gOverworldPalette_GolurkAZ[] = INCBIN_U16("graphics/pokemon/golurk_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_GolurkAZ gShinyOverworldPalette_GolurkAZ
-const u16 gShinyOverworldPalette_GolurkAZ[] = INCBIN_U16("graphics/pokemon/golurk_az/overworld_shiny.gbapal");
-#define gOverworldPalette_GulpinAZ gOverworldPalette_GulpinAZ
-const u16 gOverworldPalette_GulpinAZ[] = INCBIN_U16("graphics/pokemon/gulpin_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_GulpinAZ gShinyOverworldPalette_GulpinAZ
-const u16 gShinyOverworldPalette_GulpinAZ[] = INCBIN_U16("graphics/pokemon/gulpin_az/overworld_shiny.gbapal");
-#define gOverworldPalette_GurdurrAZ gOverworldPalette_GurdurrAZ
-const u16 gOverworldPalette_GurdurrAZ[] = INCBIN_U16("graphics/pokemon/gurdurr_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_GurdurrAZ gShinyOverworldPalette_GurdurrAZ
-const u16 gShinyOverworldPalette_GurdurrAZ[] = INCBIN_U16("graphics/pokemon/gurdurr_az/overworld_shiny.gbapal");
-#define gOverworldPalette_GyaradosAZ gOverworldPalette_GyaradosAZ
-const u16 gOverworldPalette_GyaradosAZ[] = INCBIN_U16("graphics/pokemon/gyarados_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_GyaradosAZ gShinyOverworldPalette_GyaradosAZ
-const u16 gShinyOverworldPalette_GyaradosAZ[] = INCBIN_U16("graphics/pokemon/gyarados_az/overworld_shiny.gbapal");
-#define gOverworldPalette_HerdierAZ gOverworldPalette_HerdierAZ
-const u16 gOverworldPalette_HerdierAZ[] = INCBIN_U16("graphics/pokemon/herdier_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_HerdierAZ gShinyOverworldPalette_HerdierAZ
-const u16 gShinyOverworldPalette_HerdierAZ[] = INCBIN_U16("graphics/pokemon/herdier_az/overworld_shiny.gbapal");
-#define gOverworldPalette_HoothootAZ gOverworldPalette_HoothootAZ
-const u16 gOverworldPalette_HoothootAZ[] = INCBIN_U16("graphics/pokemon/hoothoot_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_HoothootAZ gShinyOverworldPalette_HoothootAZ
-const u16 gShinyOverworldPalette_HoothootAZ[] = INCBIN_U16("graphics/pokemon/hoothoot_az/overworld_shiny.gbapal");
-#define gOverworldPalette_HypnoAZ gOverworldPalette_HypnoAZ
-const u16 gOverworldPalette_HypnoAZ[] = INCBIN_U16("graphics/pokemon/hypno_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_HypnoAZ gShinyOverworldPalette_HypnoAZ
-const u16 gShinyOverworldPalette_HypnoAZ[] = INCBIN_U16("graphics/pokemon/hypno_az/overworld_shiny.gbapal");
-#define gOverworldPalette_KabutoAZ gOverworldPalette_KabutoAZ
-const u16 gOverworldPalette_KabutoAZ[] = INCBIN_U16("graphics/pokemon/kabuto_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_KabutoAZ gShinyOverworldPalette_KabutoAZ
-const u16 gShinyOverworldPalette_KabutoAZ[] = INCBIN_U16("graphics/pokemon/kabuto_az/overworld_shiny.gbapal");
-#define gOverworldPalette_KabutopsAZ gOverworldPalette_KabutopsAZ
-const u16 gOverworldPalette_KabutopsAZ[] = INCBIN_U16("graphics/pokemon/kabutops_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_KabutopsAZ gShinyOverworldPalette_KabutopsAZ
-const u16 gShinyOverworldPalette_KabutopsAZ[] = INCBIN_U16("graphics/pokemon/kabutops_az/overworld_shiny.gbapal");
-#define gOverworldPalette_KakunaAZ gOverworldPalette_KakunaAZ
-const u16 gOverworldPalette_KakunaAZ[] = INCBIN_U16("graphics/pokemon/kakuna_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_KakunaAZ gShinyOverworldPalette_KakunaAZ
-const u16 gShinyOverworldPalette_KakunaAZ[] = INCBIN_U16("graphics/pokemon/kakuna_az/overworld_shiny.gbapal");
-#define gOverworldPalette_LampentAZ gOverworldPalette_LampentAZ
-const u16 gOverworldPalette_LampentAZ[] = INCBIN_U16("graphics/pokemon/lampent_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_LampentAZ gShinyOverworldPalette_LampentAZ
-const u16 gShinyOverworldPalette_LampentAZ[] = INCBIN_U16("graphics/pokemon/lampent_az/overworld_shiny.gbapal");
-#define gOverworldPalette_LaprasAZ gOverworldPalette_LaprasAZ
-const u16 gOverworldPalette_LaprasAZ[] = INCBIN_U16("graphics/pokemon/lapras_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_LaprasAZ gShinyOverworldPalette_LaprasAZ
-const u16 gShinyOverworldPalette_LaprasAZ[] = INCBIN_U16("graphics/pokemon/lapras_az/overworld_shiny.gbapal");
-#define gOverworldPalette_LarvestaAZ gOverworldPalette_LarvestaAZ
-const u16 gOverworldPalette_LarvestaAZ[] = INCBIN_U16("graphics/pokemon/larvesta_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_LarvestaAZ gShinyOverworldPalette_LarvestaAZ
-const u16 gShinyOverworldPalette_LarvestaAZ[] = INCBIN_U16("graphics/pokemon/larvesta_az/overworld_shiny.gbapal");
-#define gOverworldPalette_LillipupAZ gOverworldPalette_LillipupAZ
-const u16 gOverworldPalette_LillipupAZ[] = INCBIN_U16("graphics/pokemon/lillipup_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_LillipupAZ gShinyOverworldPalette_LillipupAZ
-const u16 gShinyOverworldPalette_LillipupAZ[] = INCBIN_U16("graphics/pokemon/lillipup_az/overworld_shiny.gbapal");
-#define gOverworldPalette_LitwickAZ gOverworldPalette_LitwickAZ
-const u16 gOverworldPalette_LitwickAZ[] = INCBIN_U16("graphics/pokemon/litwick_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_LitwickAZ gShinyOverworldPalette_LitwickAZ
-const u16 gShinyOverworldPalette_LitwickAZ[] = INCBIN_U16("graphics/pokemon/litwick_az/overworld_shiny.gbapal");
-#define gOverworldPalette_LumineonAZ gOverworldPalette_LumineonAZ
-const u16 gOverworldPalette_LumineonAZ[] = INCBIN_U16("graphics/pokemon/lumineon_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_LumineonAZ gShinyOverworldPalette_LumineonAZ
-const u16 gShinyOverworldPalette_LumineonAZ[] = INCBIN_U16("graphics/pokemon/lumineon_az/overworld_shiny.gbapal");
-#define gOverworldPalette_LunatoneAZ gOverworldPalette_LunatoneAZ
-const u16 gOverworldPalette_LunatoneAZ[] = INCBIN_U16("graphics/pokemon/lunatone_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_LunatoneAZ gShinyOverworldPalette_LunatoneAZ
-const u16 gShinyOverworldPalette_LunatoneAZ[] = INCBIN_U16("graphics/pokemon/lunatone_az/overworld_shiny.gbapal");
-#define gOverworldPalette_MagcargoAZ gOverworldPalette_MagcargoAZ
-const u16 gOverworldPalette_MagcargoAZ[] = INCBIN_U16("graphics/pokemon/magcargo_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_MagcargoAZ gShinyOverworldPalette_MagcargoAZ
-const u16 gShinyOverworldPalette_MagcargoAZ[] = INCBIN_U16("graphics/pokemon/magcargo_az/overworld_shiny.gbapal");
-#define gOverworldPalette_MagikarpAZ gOverworldPalette_MagikarpAZ
-const u16 gOverworldPalette_MagikarpAZ[] = INCBIN_U16("graphics/pokemon/magikarp_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_MagikarpAZ gShinyOverworldPalette_MagikarpAZ
-const u16 gShinyOverworldPalette_MagikarpAZ[] = INCBIN_U16("graphics/pokemon/magikarp_az/overworld_shiny.gbapal");
-#define gOverworldPalette_MinccinoAZ gOverworldPalette_MinccinoAZ
-const u16 gOverworldPalette_MinccinoAZ[] = INCBIN_U16("graphics/pokemon/minccino_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_MinccinoAZ gShinyOverworldPalette_MinccinoAZ
-const u16 gShinyOverworldPalette_MinccinoAZ[] = INCBIN_U16("graphics/pokemon/minccino_az/overworld_shiny.gbapal");
-#define gOverworldPalette_MorelullAZ gOverworldPalette_MorelullAZ
-const u16 gOverworldPalette_MorelullAZ[] = INCBIN_U16("graphics/pokemon/morelull_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_MorelullAZ gShinyOverworldPalette_MorelullAZ
-const u16 gShinyOverworldPalette_MorelullAZ[] = INCBIN_U16("graphics/pokemon/morelull_az/overworld_shiny.gbapal");
-#define gOverworldPalette_NatuAZ gOverworldPalette_NatuAZ
-const u16 gOverworldPalette_NatuAZ[] = INCBIN_U16("graphics/pokemon/natu_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_NatuAZ gShinyOverworldPalette_NatuAZ
-const u16 gShinyOverworldPalette_NatuAZ[] = INCBIN_U16("graphics/pokemon/natu_az/overworld_shiny.gbapal");
-#define gOverworldPalette_NoctowlAZ gOverworldPalette_NoctowlAZ
-const u16 gOverworldPalette_NoctowlAZ[] = INCBIN_U16("graphics/pokemon/noctowl_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_NoctowlAZ gShinyOverworldPalette_NoctowlAZ
-const u16 gShinyOverworldPalette_NoctowlAZ[] = INCBIN_U16("graphics/pokemon/noctowl_az/overworld_shiny.gbapal");
-#define gOverworldPalette_NosepassAZ gOverworldPalette_NosepassAZ
-const u16 gOverworldPalette_NosepassAZ[] = INCBIN_U16("graphics/pokemon/nosepass_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_NosepassAZ gShinyOverworldPalette_NosepassAZ
-const u16 gShinyOverworldPalette_NosepassAZ[] = INCBIN_U16("graphics/pokemon/nosepass_az/overworld_shiny.gbapal");
-#define gOverworldPalette_OnixAZ gOverworldPalette_OnixAZ
-const u16 gOverworldPalette_OnixAZ[] = INCBIN_U16("graphics/pokemon/onix_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_OnixAZ gShinyOverworldPalette_OnixAZ
-const u16 gShinyOverworldPalette_OnixAZ[] = INCBIN_U16("graphics/pokemon/onix_az/overworld_shiny.gbapal");
-#define gOverworldPalette_PalossandAZ gOverworldPalette_PalossandAZ
-const u16 gOverworldPalette_PalossandAZ[] = INCBIN_U16("graphics/pokemon/palossand_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_PalossandAZ gShinyOverworldPalette_PalossandAZ
-const u16 gShinyOverworldPalette_PalossandAZ[] = INCBIN_U16("graphics/pokemon/palossand_az/overworld_shiny.gbapal");
-#define gOverworldPalette_PonytaAZ gOverworldPalette_PonytaAZ
-const u16 gOverworldPalette_PonytaAZ[] = INCBIN_U16("graphics/pokemon/ponyta_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_PonytaAZ gShinyOverworldPalette_PonytaAZ
-const u16 gShinyOverworldPalette_PonytaAZ[] = INCBIN_U16("graphics/pokemon/ponyta_az/overworld_shiny.gbapal");
-#define gOverworldPalette_ProbopassAZ gOverworldPalette_ProbopassAZ
-const u16 gOverworldPalette_ProbopassAZ[] = INCBIN_U16("graphics/pokemon/probopass_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_ProbopassAZ gShinyOverworldPalette_ProbopassAZ
-const u16 gShinyOverworldPalette_ProbopassAZ[] = INCBIN_U16("graphics/pokemon/probopass_az/overworld_shiny.gbapal");
-#define gOverworldPalette_RapidashAZ gOverworldPalette_RapidashAZ
-const u16 gOverworldPalette_RapidashAZ[] = INCBIN_U16("graphics/pokemon/rapidash_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_RapidashAZ gShinyOverworldPalette_RapidashAZ
-const u16 gShinyOverworldPalette_RapidashAZ[] = INCBIN_U16("graphics/pokemon/rapidash_az/overworld_shiny.gbapal");
-#define gOverworldPalette_RoggenrolaAZ gOverworldPalette_RoggenrolaAZ
-const u16 gOverworldPalette_RoggenrolaAZ[] = INCBIN_U16("graphics/pokemon/roggenrola_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_RoggenrolaAZ gShinyOverworldPalette_RoggenrolaAZ
-const u16 gShinyOverworldPalette_RoggenrolaAZ[] = INCBIN_U16("graphics/pokemon/roggenrola_az/overworld_shiny.gbapal");
-#define gOverworldPalette_SableyeAZ gOverworldPalette_SableyeAZ
-const u16 gOverworldPalette_SableyeAZ[] = INCBIN_U16("graphics/pokemon/sableye_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_SableyeAZ gShinyOverworldPalette_SableyeAZ
-const u16 gShinyOverworldPalette_SableyeAZ[] = INCBIN_U16("graphics/pokemon/sableye_az/overworld_shiny.gbapal");
-#define gOverworldPalette_SandygastAZ gOverworldPalette_SandygastAZ
-const u16 gOverworldPalette_SandygastAZ[] = INCBIN_U16("graphics/pokemon/sandygast_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_SandygastAZ gShinyOverworldPalette_SandygastAZ
-const u16 gShinyOverworldPalette_SandygastAZ[] = INCBIN_U16("graphics/pokemon/sandygast_az/overworld_shiny.gbapal");
-#define gOverworldPalette_SeelAZ gOverworldPalette_SeelAZ
-const u16 gOverworldPalette_SeelAZ[] = INCBIN_U16("graphics/pokemon/seel_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_SeelAZ gShinyOverworldPalette_SeelAZ
-const u16 gShinyOverworldPalette_SeelAZ[] = INCBIN_U16("graphics/pokemon/seel_az/overworld_shiny.gbapal");
-#define gOverworldPalette_SharpedoAZ gOverworldPalette_SharpedoAZ
-const u16 gOverworldPalette_SharpedoAZ[] = INCBIN_U16("graphics/pokemon/sharpedo_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_SharpedoAZ gShinyOverworldPalette_SharpedoAZ
-const u16 gShinyOverworldPalette_SharpedoAZ[] = INCBIN_U16("graphics/pokemon/sharpedo_az/overworld_shiny.gbapal");
-#define gOverworldPalette_ShiinoticAZ gOverworldPalette_ShiinoticAZ
-const u16 gOverworldPalette_ShiinoticAZ[] = INCBIN_U16("graphics/pokemon/shiinotic_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_ShiinoticAZ gShinyOverworldPalette_ShiinoticAZ
-const u16 gShinyOverworldPalette_ShiinoticAZ[] = INCBIN_U16("graphics/pokemon/shiinotic_az/overworld_shiny.gbapal");
-#define gOverworldPalette_ShroomishAZ gOverworldPalette_ShroomishAZ
-const u16 gOverworldPalette_ShroomishAZ[] = INCBIN_U16("graphics/pokemon/shroomish_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_ShroomishAZ gShinyOverworldPalette_ShroomishAZ
-const u16 gShinyOverworldPalette_ShroomishAZ[] = INCBIN_U16("graphics/pokemon/shroomish_az/overworld_shiny.gbapal");
-#define gOverworldPalette_SkrelpAZ gOverworldPalette_SkrelpAZ
-const u16 gOverworldPalette_SkrelpAZ[] = INCBIN_U16("graphics/pokemon/skrelp_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_SkrelpAZ gShinyOverworldPalette_SkrelpAZ
-const u16 gShinyOverworldPalette_SkrelpAZ[] = INCBIN_U16("graphics/pokemon/skrelp_az/overworld_shiny.gbapal");
-#define gOverworldPalette_SlugmaAZ gOverworldPalette_SlugmaAZ
-const u16 gOverworldPalette_SlugmaAZ[] = INCBIN_U16("graphics/pokemon/slugma_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_SlugmaAZ gShinyOverworldPalette_SlugmaAZ
-const u16 gShinyOverworldPalette_SlugmaAZ[] = INCBIN_U16("graphics/pokemon/slugma_az/overworld_shiny.gbapal");
-#define gOverworldPalette_SnoruntAZ gOverworldPalette_SnoruntAZ
-const u16 gOverworldPalette_SnoruntAZ[] = INCBIN_U16("graphics/pokemon/snorunt_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_SnoruntAZ gShinyOverworldPalette_SnoruntAZ
-const u16 gShinyOverworldPalette_SnoruntAZ[] = INCBIN_U16("graphics/pokemon/snorunt_az/overworld_shiny.gbapal");
-#define gOverworldPalette_SolrockAZ gOverworldPalette_SolrockAZ
-const u16 gOverworldPalette_SolrockAZ[] = INCBIN_U16("graphics/pokemon/solrock_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_SolrockAZ gShinyOverworldPalette_SolrockAZ
-const u16 gShinyOverworldPalette_SolrockAZ[] = INCBIN_U16("graphics/pokemon/solrock_az/overworld_shiny.gbapal");
-#define gOverworldPalette_SpinarakAZ gOverworldPalette_SpinarakAZ
-const u16 gOverworldPalette_SpinarakAZ[] = INCBIN_U16("graphics/pokemon/spinarak_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_SpinarakAZ gShinyOverworldPalette_SpinarakAZ
-const u16 gShinyOverworldPalette_SpinarakAZ[] = INCBIN_U16("graphics/pokemon/spinarak_az/overworld_shiny.gbapal");
-#define gOverworldPalette_StantlerAZ gOverworldPalette_StantlerAZ
-const u16 gOverworldPalette_StantlerAZ[] = INCBIN_U16("graphics/pokemon/stantler_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_StantlerAZ gShinyOverworldPalette_StantlerAZ
-const u16 gShinyOverworldPalette_StantlerAZ[] = INCBIN_U16("graphics/pokemon/stantler_az/overworld_shiny.gbapal");
-#define gOverworldPalette_StarmieAZ gOverworldPalette_StarmieAZ
-const u16 gOverworldPalette_StarmieAZ[] = INCBIN_U16("graphics/pokemon/starmie_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_StarmieAZ gShinyOverworldPalette_StarmieAZ
-const u16 gShinyOverworldPalette_StarmieAZ[] = INCBIN_U16("graphics/pokemon/starmie_az/overworld_shiny.gbapal");
-#define gOverworldPalette_StaryuAZ gOverworldPalette_StaryuAZ
-const u16 gOverworldPalette_StaryuAZ[] = INCBIN_U16("graphics/pokemon/staryu_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_StaryuAZ gShinyOverworldPalette_StaryuAZ
-const u16 gShinyOverworldPalette_StaryuAZ[] = INCBIN_U16("graphics/pokemon/staryu_az/overworld_shiny.gbapal");
-#define gOverworldPalette_SteelixAZ gOverworldPalette_SteelixAZ
-const u16 gOverworldPalette_SteelixAZ[] = INCBIN_U16("graphics/pokemon/steelix_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_SteelixAZ gShinyOverworldPalette_SteelixAZ
-const u16 gShinyOverworldPalette_SteelixAZ[] = INCBIN_U16("graphics/pokemon/steelix_az/overworld_shiny.gbapal");
-#define gOverworldPalette_StoutlandAZ gOverworldPalette_StoutlandAZ
-const u16 gOverworldPalette_StoutlandAZ[] = INCBIN_U16("graphics/pokemon/stoutland_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_StoutlandAZ gShinyOverworldPalette_StoutlandAZ
-const u16 gShinyOverworldPalette_StoutlandAZ[] = INCBIN_U16("graphics/pokemon/stoutland_az/overworld_shiny.gbapal");
-#define gOverworldPalette_SudowoodoAZ gOverworldPalette_SudowoodoAZ
-const u16 gOverworldPalette_SudowoodoAZ[] = INCBIN_U16("graphics/pokemon/sudowoodo_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_SudowoodoAZ gShinyOverworldPalette_SudowoodoAZ
-const u16 gShinyOverworldPalette_SudowoodoAZ[] = INCBIN_U16("graphics/pokemon/sudowoodo_az/overworld_shiny.gbapal");
-#define gOverworldPalette_SwalotAZ gOverworldPalette_SwalotAZ
-const u16 gOverworldPalette_SwalotAZ[] = INCBIN_U16("graphics/pokemon/swalot_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_SwalotAZ gShinyOverworldPalette_SwalotAZ
-const u16 gShinyOverworldPalette_SwalotAZ[] = INCBIN_U16("graphics/pokemon/swalot_az/overworld_shiny.gbapal");
-#define gOverworldPalette_SwannaAZ gOverworldPalette_SwannaAZ
-const u16 gOverworldPalette_SwannaAZ[] = INCBIN_U16("graphics/pokemon/swanna_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_SwannaAZ gShinyOverworldPalette_SwannaAZ
-const u16 gShinyOverworldPalette_SwannaAZ[] = INCBIN_U16("graphics/pokemon/swanna_az/overworld_shiny.gbapal");
-#define gOverworldPalette_SwoobatAZ gOverworldPalette_SwoobatAZ
-const u16 gOverworldPalette_SwoobatAZ[] = INCBIN_U16("graphics/pokemon/swoobat_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_SwoobatAZ gShinyOverworldPalette_SwoobatAZ
-const u16 gShinyOverworldPalette_SwoobatAZ[] = INCBIN_U16("graphics/pokemon/swoobat_az/overworld_shiny.gbapal");
-#define gOverworldPalette_TalonflameAZ gOverworldPalette_TalonflameAZ
-const u16 gOverworldPalette_TalonflameAZ[] = INCBIN_U16("graphics/pokemon/talonflame_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_TalonflameAZ gShinyOverworldPalette_TalonflameAZ
-const u16 gShinyOverworldPalette_TalonflameAZ[] = INCBIN_U16("graphics/pokemon/talonflame_az/overworld_shiny.gbapal");
-#define gOverworldPalette_TangelaAZ gOverworldPalette_TangelaAZ
-const u16 gOverworldPalette_TangelaAZ[] = INCBIN_U16("graphics/pokemon/tangela_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_TangelaAZ gShinyOverworldPalette_TangelaAZ
-const u16 gShinyOverworldPalette_TangelaAZ[] = INCBIN_U16("graphics/pokemon/tangela_az/overworld_shiny.gbapal");
-#define gOverworldPalette_TangrowthAZ gOverworldPalette_TangrowthAZ
-extern const u16 gOverworldPalette_TangrowthAZ[16] __attribute__((alias("gOverworldPalette_TangelaAZ")));
-#define gShinyOverworldPalette_TangrowthAZ gShinyOverworldPalette_TangrowthAZ
-extern const u16 gShinyOverworldPalette_TangrowthAZ[16] __attribute__((alias("gShinyOverworldPalette_TangelaAZ")));
-#define gOverworldPalette_TeddiursaAZ gOverworldPalette_TeddiursaAZ
-const u16 gOverworldPalette_TeddiursaAZ[] = INCBIN_U16("graphics/pokemon/teddiursa_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_TeddiursaAZ gShinyOverworldPalette_TeddiursaAZ
-extern const u16 gShinyOverworldPalette_TeddiursaAZ[16] __attribute__((alias("gOverworldPalette_TeddiursaAZ")));
-#define gOverworldPalette_TimburrAZ gOverworldPalette_TimburrAZ
-const u16 gOverworldPalette_TimburrAZ[] = INCBIN_U16("graphics/pokemon/timburr_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_TimburrAZ gShinyOverworldPalette_TimburrAZ
-const u16 gShinyOverworldPalette_TimburrAZ[] = INCBIN_U16("graphics/pokemon/timburr_az/overworld_shiny.gbapal");
-#define gOverworldPalette_UrsalunaAZ gOverworldPalette_UrsalunaAZ
-const u16 gOverworldPalette_UrsalunaAZ[] = INCBIN_U16("graphics/pokemon/ursaluna_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_UrsalunaAZ gShinyOverworldPalette_UrsalunaAZ
-extern const u16 gShinyOverworldPalette_UrsalunaAZ[16] __attribute__((alias("gOverworldPalette_UrsalunaAZ")));
-#define gOverworldPalette_UrsaringAZ gOverworldPalette_UrsaringAZ
-const u16 gOverworldPalette_UrsaringAZ[] = INCBIN_U16("graphics/pokemon/ursaring_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_UrsaringAZ gShinyOverworldPalette_UrsaringAZ
-extern const u16 gShinyOverworldPalette_UrsaringAZ[16] __attribute__((alias("gOverworldPalette_UrsaringAZ")));
-#define gOverworldPalette_VanillishAZ gOverworldPalette_VanillishAZ
-const u16 gOverworldPalette_VanillishAZ[] = INCBIN_U16("graphics/pokemon/vanillish_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_VanillishAZ gShinyOverworldPalette_VanillishAZ
-const u16 gShinyOverworldPalette_VanillishAZ[] = INCBIN_U16("graphics/pokemon/vanillish_az/overworld_shiny.gbapal");
-#define gOverworldPalette_VanilliteAZ gOverworldPalette_VanilliteAZ
-const u16 gOverworldPalette_VanilliteAZ[] = INCBIN_U16("graphics/pokemon/vanillite_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_VanilliteAZ gShinyOverworldPalette_VanilliteAZ
-const u16 gShinyOverworldPalette_VanilliteAZ[] = INCBIN_U16("graphics/pokemon/vanillite_az/overworld_shiny.gbapal");
-#define gOverworldPalette_VanilluxeAZ gOverworldPalette_VanilluxeAZ
-const u16 gOverworldPalette_VanilluxeAZ[] = INCBIN_U16("graphics/pokemon/vanilluxe_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_VanilluxeAZ gShinyOverworldPalette_VanilluxeAZ
-const u16 gShinyOverworldPalette_VanilluxeAZ[] = INCBIN_U16("graphics/pokemon/vanilluxe_az/overworld_shiny.gbapal");
-#define gOverworldPalette_VolcaronaAZ gOverworldPalette_VolcaronaAZ
-const u16 gOverworldPalette_VolcaronaAZ[] = INCBIN_U16("graphics/pokemon/volcarona_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_VolcaronaAZ gShinyOverworldPalette_VolcaronaAZ
-const u16 gShinyOverworldPalette_VolcaronaAZ[] = INCBIN_U16("graphics/pokemon/volcarona_az/overworld_shiny.gbapal");
-#define gOverworldPalette_VoltorbAZ gOverworldPalette_VoltorbAZ
-const u16 gOverworldPalette_VoltorbAZ[] = INCBIN_U16("graphics/pokemon/voltorb_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_VoltorbAZ gShinyOverworldPalette_VoltorbAZ
-const u16 gShinyOverworldPalette_VoltorbAZ[] = INCBIN_U16("graphics/pokemon/voltorb_az/overworld_shiny.gbapal");
-#define gOverworldPalette_DittoAZ gOverworldPalette_DittoAZ
-const u16 gOverworldPalette_DittoAZ[] = INCBIN_U16("graphics/pokemon/ditto_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_DittoAZ gShinyOverworldPalette_DittoAZ
-extern const u16 gShinyOverworldPalette_DittoAZ[16] __attribute__((alias("gOverworldPalette_DittoAZ")));
-#define gOverworldPalette_WailmerAZ gOverworldPalette_WailmerAZ
-const u16 gOverworldPalette_WailmerAZ[] = INCBIN_U16("graphics/pokemon/wailmer_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_WailmerAZ gShinyOverworldPalette_WailmerAZ
-const u16 gShinyOverworldPalette_WailmerAZ[] = INCBIN_U16("graphics/pokemon/wailmer_az/overworld_shiny.gbapal");
-#define gOverworldPalette_WailordAZ gOverworldPalette_WailordAZ
-const u16 gOverworldPalette_WailordAZ[] = INCBIN_U16("graphics/pokemon/wailord_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_WailordAZ gShinyOverworldPalette_WailordAZ
-const u16 gShinyOverworldPalette_WailordAZ[] = INCBIN_U16("graphics/pokemon/wailord_az/overworld_shiny.gbapal");
-#define gOverworldPalette_WeedleAZ gOverworldPalette_WeedleAZ
-const u16 gOverworldPalette_WeedleAZ[] = INCBIN_U16("graphics/pokemon/weedle_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_WeedleAZ gShinyOverworldPalette_WeedleAZ
-const u16 gShinyOverworldPalette_WeedleAZ[] = INCBIN_U16("graphics/pokemon/weedle_az/overworld_shiny.gbapal");
-#define gOverworldPalette_WoobatAZ gOverworldPalette_WoobatAZ
-const u16 gOverworldPalette_WoobatAZ[] = INCBIN_U16("graphics/pokemon/woobat_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_WoobatAZ gShinyOverworldPalette_WoobatAZ
-const u16 gShinyOverworldPalette_WoobatAZ[] = INCBIN_U16("graphics/pokemon/woobat_az/overworld_shiny.gbapal");
-#define gOverworldPalette_XatuAZ gOverworldPalette_XatuAZ
-const u16 gOverworldPalette_XatuAZ[] = INCBIN_U16("graphics/pokemon/xatu_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_XatuAZ gShinyOverworldPalette_XatuAZ
-const u16 gShinyOverworldPalette_XatuAZ[] = INCBIN_U16("graphics/pokemon/xatu_az/overworld_shiny.gbapal");
-#define gOverworldPalette_ZoroarkAZ gOverworldPalette_ZoroarkAZ
-const u16 gOverworldPalette_ZoroarkAZ[] = INCBIN_U16("graphics/pokemon/zoroark_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_ZoroarkAZ gShinyOverworldPalette_ZoroarkAZ
-const u16 gShinyOverworldPalette_ZoroarkAZ[] = INCBIN_U16("graphics/pokemon/zoroark_az/overworld_shiny.gbapal");
-#define gOverworldPalette_ZoruaAZ gOverworldPalette_ZoruaAZ
-const u16 gOverworldPalette_ZoruaAZ[] = INCBIN_U16("graphics/pokemon/zorua_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_ZoruaAZ gShinyOverworldPalette_ZoruaAZ
-const u16 gShinyOverworldPalette_ZoruaAZ[] = INCBIN_U16("graphics/pokemon/zorua_az/overworld_shiny.gbapal");
-#define gOverworldPalette_ZubatAZ gOverworldPalette_ZubatAZ
-const u16 gOverworldPalette_ZubatAZ[] = INCBIN_U16("graphics/pokemon/zubat_az/overworld_normal.gbapal");
-#define gShinyOverworldPalette_ZubatAZ gShinyOverworldPalette_ZubatAZ
-const u16 gShinyOverworldPalette_ZubatAZ[] = INCBIN_U16("graphics/pokemon/zubat_az/overworld_shiny.gbapal");
-#define gOverworldPalette_AbomasnowMega gOverworldPalette_AbomasnowMega
-const u16 gOverworldPalette_AbomasnowMega[] = INCBIN_U16("graphics/pokemon/abomasnow/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_AbomasnowMega gShinyOverworldPalette_AbomasnowMega
-const u16 gShinyOverworldPalette_AbomasnowMega[] = INCBIN_U16("graphics/pokemon/abomasnow/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_AbsolMega gOverworldPalette_AbsolMega
-const u16 gOverworldPalette_AbsolMega[] = INCBIN_U16("graphics/pokemon/absol/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_AbsolMega gShinyOverworldPalette_AbsolMega
-const u16 gShinyOverworldPalette_AbsolMega[] = INCBIN_U16("graphics/pokemon/absol/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_AerodactylMega gOverworldPalette_AerodactylMega
-const u16 gOverworldPalette_AerodactylMega[] = INCBIN_U16("graphics/pokemon/aerodactyl/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_AerodactylMega gShinyOverworldPalette_AerodactylMega
-const u16 gShinyOverworldPalette_AerodactylMega[] = INCBIN_U16("graphics/pokemon/aerodactyl/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_Aerodactyl_azMega gOverworldPalette_Aerodactyl_azMega
-const u16 gOverworldPalette_Aerodactyl_azMega[] = INCBIN_U16("graphics/pokemon/aerodactyl_az/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Aerodactyl_azMega gShinyOverworldPalette_Aerodactyl_azMega
-const u16 gShinyOverworldPalette_Aerodactyl_azMega[] = INCBIN_U16("graphics/pokemon/aerodactyl_az/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_AggronMega gOverworldPalette_AggronMega
-const u16 gOverworldPalette_AggronMega[] = INCBIN_U16("graphics/pokemon/aggron/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_AggronMega gShinyOverworldPalette_AggronMega
-const u16 gShinyOverworldPalette_AggronMega[] = INCBIN_U16("graphics/pokemon/aggron/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_AlakazamMega gOverworldPalette_AlakazamMega
-const u16 gOverworldPalette_AlakazamMega[] = INCBIN_U16("graphics/pokemon/alakazam/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_AlakazamMega gShinyOverworldPalette_AlakazamMega
-const u16 gShinyOverworldPalette_AlakazamMega[] = INCBIN_U16("graphics/pokemon/alakazam/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_AltariaMega gOverworldPalette_AltariaMega
-const u16 gOverworldPalette_AltariaMega[] = INCBIN_U16("graphics/pokemon/altaria/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_AltariaMega gShinyOverworldPalette_AltariaMega
-const u16 gShinyOverworldPalette_AltariaMega[] = INCBIN_U16("graphics/pokemon/altaria/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_AmpharosMega gOverworldPalette_AmpharosMega
-const u16 gOverworldPalette_AmpharosMega[] = INCBIN_U16("graphics/pokemon/ampharos/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_AmpharosMega gShinyOverworldPalette_AmpharosMega
-const u16 gShinyOverworldPalette_AmpharosMega[] = INCBIN_U16("graphics/pokemon/ampharos/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_AudinoMega gOverworldPalette_AudinoMega
-const u16 gOverworldPalette_AudinoMega[] = INCBIN_U16("graphics/pokemon/audino/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_AudinoMega gShinyOverworldPalette_AudinoMega
-const u16 gShinyOverworldPalette_AudinoMega[] = INCBIN_U16("graphics/pokemon/audino/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_BanetteMega gOverworldPalette_BanetteMega
-const u16 gOverworldPalette_BanetteMega[] = INCBIN_U16("graphics/pokemon/banette/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_BanetteMega gShinyOverworldPalette_BanetteMega
-const u16 gShinyOverworldPalette_BanetteMega[] = INCBIN_U16("graphics/pokemon/banette/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_Beartic_azMega gOverworldPalette_Beartic_azMega
-const u16 gOverworldPalette_Beartic_azMega[] = INCBIN_U16("graphics/pokemon/beartic_az/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Beartic_azMega gShinyOverworldPalette_Beartic_azMega
-const u16 gShinyOverworldPalette_Beartic_azMega[] = INCBIN_U16("graphics/pokemon/beartic_az/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_BeedrillMega gOverworldPalette_BeedrillMega
-const u16 gOverworldPalette_BeedrillMega[] = INCBIN_U16("graphics/pokemon/beedrill/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_BeedrillMega gShinyOverworldPalette_BeedrillMega
-const u16 gShinyOverworldPalette_BeedrillMega[] = INCBIN_U16("graphics/pokemon/beedrill/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_Beedrill_azMega gOverworldPalette_Beedrill_azMega
-const u16 gOverworldPalette_Beedrill_azMega[] = INCBIN_U16("graphics/pokemon/beedrill_az/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Beedrill_azMega gShinyOverworldPalette_Beedrill_azMega
-const u16 gShinyOverworldPalette_Beedrill_azMega[] = INCBIN_U16("graphics/pokemon/beedrill_az/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_BlastoiseMega gOverworldPalette_BlastoiseMega
-const u16 gOverworldPalette_BlastoiseMega[] = INCBIN_U16("graphics/pokemon/blastoise/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_BlastoiseMega gShinyOverworldPalette_BlastoiseMega
-const u16 gShinyOverworldPalette_BlastoiseMega[] = INCBIN_U16("graphics/pokemon/blastoise/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_BlazikenMega gOverworldPalette_BlazikenMega
-const u16 gOverworldPalette_BlazikenMega[] = INCBIN_U16("graphics/pokemon/blaziken/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_BlazikenMega gShinyOverworldPalette_BlazikenMega
-const u16 gShinyOverworldPalette_BlazikenMega[] = INCBIN_U16("graphics/pokemon/blaziken/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_ButterfreeMega gOverworldPalette_ButterfreeMega
-extern const u16 gOverworldPalette_ButterfreeMega[16] __attribute__((alias("gOverworldPalette_Butterfree")));
-#define gShinyOverworldPalette_ButterfreeMega gShinyOverworldPalette_ButterfreeMega
-extern const u16 gShinyOverworldPalette_ButterfreeMega[16] __attribute__((alias("gShinyOverworldPalette_Butterfree")));
-#define gOverworldPalette_CameruptMega gOverworldPalette_CameruptMega
-const u16 gOverworldPalette_CameruptMega[] = INCBIN_U16("graphics/pokemon/camerupt/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_CameruptMega gShinyOverworldPalette_CameruptMega
-const u16 gShinyOverworldPalette_CameruptMega[] = INCBIN_U16("graphics/pokemon/camerupt/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_Chandelure_azMega gOverworldPalette_Chandelure_azMega
-const u16 gOverworldPalette_Chandelure_azMega[] = INCBIN_U16("graphics/pokemon/chandelure_az/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Chandelure_azMega gShinyOverworldPalette_Chandelure_azMega
-const u16 gShinyOverworldPalette_Chandelure_azMega[] = INCBIN_U16("graphics/pokemon/chandelure_az/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_ChesnaughtMega gOverworldPalette_ChesnaughtMega
-const u16 gOverworldPalette_ChesnaughtMega[] = INCBIN_U16("graphics/pokemon/chesnaught/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_ChesnaughtMega gShinyOverworldPalette_ChesnaughtMega
-extern const __typeof__(gOverworldPalette_ChesnaughtMega) gShinyOverworldPalette_ChesnaughtMega __attribute__((alias("gOverworldPalette_ChesnaughtMega")));
-#define gOverworldPalette_ChimechoMega gOverworldPalette_ChimechoMega
-extern const u16 gOverworldPalette_ChimechoMega[16] __attribute__((alias("gOverworldPalette_Chimecho")));
-#define gShinyOverworldPalette_ChimechoMega gShinyOverworldPalette_ChimechoMega
-extern const u16 gShinyOverworldPalette_ChimechoMega[16] __attribute__((alias("gShinyOverworldPalette_Chimecho")));
-#define gOverworldPalette_CofagrigusMega gOverworldPalette_CofagrigusMega
-const u16 gOverworldPalette_CofagrigusMega[] = INCBIN_U16("graphics/pokemon/cofagrigus/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_CofagrigusMega gShinyOverworldPalette_CofagrigusMega
-extern const __typeof__(gOverworldPalette_CofagrigusMega) gShinyOverworldPalette_CofagrigusMega __attribute__((alias("gOverworldPalette_CofagrigusMega")));
-#define gOverworldPalette_DecidueyeMega gOverworldPalette_DecidueyeMega
-const u16 gOverworldPalette_DecidueyeMega[] = INCBIN_U16("graphics/pokemon/decidueye/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_DecidueyeMega gShinyOverworldPalette_DecidueyeMega
-const u16 gShinyOverworldPalette_DecidueyeMega[] = INCBIN_U16("graphics/pokemon/decidueye/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_DelphoxMega gOverworldPalette_DelphoxMega
-const u16 gOverworldPalette_DelphoxMega[] = INCBIN_U16("graphics/pokemon/delphox/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_DelphoxMega gShinyOverworldPalette_DelphoxMega
-const u16 gShinyOverworldPalette_DelphoxMega[] = INCBIN_U16("graphics/pokemon/delphox/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_DiancieMega gOverworldPalette_DiancieMega
-const u16 gOverworldPalette_DiancieMega[] = INCBIN_U16("graphics/pokemon/diancie/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_DiancieMega gShinyOverworldPalette_DiancieMega
-const u16 gShinyOverworldPalette_DiancieMega[] = INCBIN_U16("graphics/pokemon/diancie/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_EmboarMega gOverworldPalette_EmboarMega
-const u16 gOverworldPalette_EmboarMega[] = INCBIN_U16("graphics/pokemon/emboar/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_EmboarMega gShinyOverworldPalette_EmboarMega
-const u16 gShinyOverworldPalette_EmboarMega[] = INCBIN_U16("graphics/pokemon/emboar/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_FeraligatrMega gOverworldPalette_FeraligatrMega
-const u16 gOverworldPalette_FeraligatrMega[] = INCBIN_U16("graphics/pokemon/feraligatr/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_FeraligatrMega gShinyOverworldPalette_FeraligatrMega
-extern const u16 gShinyOverworldPalette_FeraligatrMega[16] __attribute__((alias("gShinyOverworldPalette_Feraligatr")));
-#define gOverworldPalette_Froslass_azMega gOverworldPalette_Froslass_azMega
-const u16 gOverworldPalette_Froslass_azMega[] = INCBIN_U16("graphics/pokemon/froslass_az/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Froslass_azMega gShinyOverworldPalette_Froslass_azMega
-const u16 gShinyOverworldPalette_Froslass_azMega[] = INCBIN_U16("graphics/pokemon/froslass_az/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_GalladeMega gOverworldPalette_GalladeMega
-const u16 gOverworldPalette_GalladeMega[] = INCBIN_U16("graphics/pokemon/gallade/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_GalladeMega gShinyOverworldPalette_GalladeMega
-const u16 gShinyOverworldPalette_GalladeMega[] = INCBIN_U16("graphics/pokemon/gallade/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_GarbodorMega gOverworldPalette_GarbodorMega
-const u16 gOverworldPalette_GarbodorMega[] = INCBIN_U16("graphics/pokemon/garbodor/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_GarbodorMega gShinyOverworldPalette_GarbodorMega
-const u16 gShinyOverworldPalette_GarbodorMega[] = INCBIN_U16("graphics/pokemon/garbodor/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_GarchompMega gOverworldPalette_GarchompMega
-const u16 gOverworldPalette_GarchompMega[] = INCBIN_U16("graphics/pokemon/garchomp/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_GarchompMega gShinyOverworldPalette_GarchompMega
-const u16 gShinyOverworldPalette_GarchompMega[] = INCBIN_U16("graphics/pokemon/garchomp/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_GardevoirMega gOverworldPalette_GardevoirMega
-const u16 gOverworldPalette_GardevoirMega[] = INCBIN_U16("graphics/pokemon/gardevoir/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_GardevoirMega gShinyOverworldPalette_GardevoirMega
-const u16 gShinyOverworldPalette_GardevoirMega[] = INCBIN_U16("graphics/pokemon/gardevoir/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_GengarMega gOverworldPalette_GengarMega
-const u16 gOverworldPalette_GengarMega[] = INCBIN_U16("graphics/pokemon/gengar/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_GengarMega gShinyOverworldPalette_GengarMega
-const u16 gShinyOverworldPalette_GengarMega[] = INCBIN_U16("graphics/pokemon/gengar/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_GlalieMega gOverworldPalette_GlalieMega
-const u16 gOverworldPalette_GlalieMega[] = INCBIN_U16("graphics/pokemon/glalie/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_GlalieMega gShinyOverworldPalette_GlalieMega
-const u16 gShinyOverworldPalette_GlalieMega[] = INCBIN_U16("graphics/pokemon/glalie/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_Glalie_azMega gOverworldPalette_Glalie_azMega
-const u16 gOverworldPalette_Glalie_azMega[] = INCBIN_U16("graphics/pokemon/glalie_az/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Glalie_azMega gShinyOverworldPalette_Glalie_azMega
-const u16 gShinyOverworldPalette_Glalie_azMega[] = INCBIN_U16("graphics/pokemon/glalie_az/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_Golurk_azMega gOverworldPalette_Golurk_azMega
-const u16 gOverworldPalette_Golurk_azMega[] = INCBIN_U16("graphics/pokemon/golurk_az/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Golurk_azMega gShinyOverworldPalette_Golurk_azMega
-const u16 gShinyOverworldPalette_Golurk_azMega[] = INCBIN_U16("graphics/pokemon/golurk_az/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_GreninjaMega gOverworldPalette_GreninjaMega
-const u16 gOverworldPalette_GreninjaMega[] = INCBIN_U16("graphics/pokemon/greninja/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_GreninjaMega gShinyOverworldPalette_GreninjaMega
-const u16 gShinyOverworldPalette_GreninjaMega[] = INCBIN_U16("graphics/pokemon/greninja/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_GyaradosMega gOverworldPalette_GyaradosMega
-const u16 gOverworldPalette_GyaradosMega[] = INCBIN_U16("graphics/pokemon/gyarados/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_GyaradosMega gShinyOverworldPalette_GyaradosMega
-const u16 gShinyOverworldPalette_GyaradosMega[] = INCBIN_U16("graphics/pokemon/gyarados/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_Gyarados_azMega gOverworldPalette_Gyarados_azMega
-const u16 gOverworldPalette_Gyarados_azMega[] = INCBIN_U16("graphics/pokemon/gyarados_az/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Gyarados_azMega gShinyOverworldPalette_Gyarados_azMega
-const u16 gShinyOverworldPalette_Gyarados_azMega[] = INCBIN_U16("graphics/pokemon/gyarados_az/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_HeracrossMega gOverworldPalette_HeracrossMega
-const u16 gOverworldPalette_HeracrossMega[] = INCBIN_U16("graphics/pokemon/heracross/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_HeracrossMega gShinyOverworldPalette_HeracrossMega
-const u16 gShinyOverworldPalette_HeracrossMega[] = INCBIN_U16("graphics/pokemon/heracross/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_HoundoomMega gOverworldPalette_HoundoomMega
-const u16 gOverworldPalette_HoundoomMega[] = INCBIN_U16("graphics/pokemon/houndoom/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_HoundoomMega gShinyOverworldPalette_HoundoomMega
-const u16 gShinyOverworldPalette_HoundoomMega[] = INCBIN_U16("graphics/pokemon/houndoom/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_IncineroarMega gOverworldPalette_IncineroarMega
-const u16 gOverworldPalette_IncineroarMega[] = INCBIN_U16("graphics/pokemon/incineroar/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_IncineroarMega gShinyOverworldPalette_IncineroarMega
-const u16 gShinyOverworldPalette_IncineroarMega[] = INCBIN_U16("graphics/pokemon/incineroar/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_InfernapeMega gOverworldPalette_InfernapeMega
-const u16 gOverworldPalette_InfernapeMega[] = INCBIN_U16("graphics/pokemon/infernape/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_InfernapeMega gShinyOverworldPalette_InfernapeMega
-const u16 gShinyOverworldPalette_InfernapeMega[] = INCBIN_U16("graphics/pokemon/infernape/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_JumpluffMega gOverworldPalette_JumpluffMega
-extern const u16 gOverworldPalette_JumpluffMega[16] __attribute__((alias("gOverworldPalette_Jumpluff")));
-#define gShinyOverworldPalette_JumpluffMega gShinyOverworldPalette_JumpluffMega
-extern const u16 gShinyOverworldPalette_JumpluffMega[16] __attribute__((alias("gShinyOverworldPalette_Jumpluff")));
-#define gOverworldPalette_KangaskhanMega gOverworldPalette_KangaskhanMega
-const u16 gOverworldPalette_KangaskhanMega[] = INCBIN_U16("graphics/pokemon/kangaskhan/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_KangaskhanMega gShinyOverworldPalette_KangaskhanMega
-const u16 gShinyOverworldPalette_KangaskhanMega[] = INCBIN_U16("graphics/pokemon/kangaskhan/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_KlinklangMega gOverworldPalette_KlinklangMega
-const u16 gOverworldPalette_KlinklangMega[] = INCBIN_U16("graphics/pokemon/klinklang/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_KlinklangMega gShinyOverworldPalette_KlinklangMega
-const u16 gShinyOverworldPalette_KlinklangMega[] = INCBIN_U16("graphics/pokemon/klinklang/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_LatiasMega gOverworldPalette_LatiasMega
-const u16 gOverworldPalette_LatiasMega[] = INCBIN_U16("graphics/pokemon/latias/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_LatiasMega gShinyOverworldPalette_LatiasMega
-const u16 gShinyOverworldPalette_LatiasMega[] = INCBIN_U16("graphics/pokemon/latias/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_LatiosMega gOverworldPalette_LatiosMega
-const u16 gOverworldPalette_LatiosMega[] = INCBIN_U16("graphics/pokemon/latios/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_LatiosMega gShinyOverworldPalette_LatiosMega
-const u16 gShinyOverworldPalette_LatiosMega[] = INCBIN_U16("graphics/pokemon/latios/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_LopunnyMega gOverworldPalette_LopunnyMega
-const u16 gOverworldPalette_LopunnyMega[] = INCBIN_U16("graphics/pokemon/lopunny/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_LopunnyMega gShinyOverworldPalette_LopunnyMega
-const u16 gShinyOverworldPalette_LopunnyMega[] = INCBIN_U16("graphics/pokemon/lopunny/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_LucarioMega gOverworldPalette_LucarioMega
-const u16 gOverworldPalette_LucarioMega[] = INCBIN_U16("graphics/pokemon/lucario/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_LucarioMega gShinyOverworldPalette_LucarioMega
-const u16 gShinyOverworldPalette_LucarioMega[] = INCBIN_U16("graphics/pokemon/lucario/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_ManectricMega gOverworldPalette_ManectricMega
-const u16 gOverworldPalette_ManectricMega[] = INCBIN_U16("graphics/pokemon/manectric/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_ManectricMega gShinyOverworldPalette_ManectricMega
-const u16 gShinyOverworldPalette_ManectricMega[] = INCBIN_U16("graphics/pokemon/manectric/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_MawileMega gOverworldPalette_MawileMega
-const u16 gOverworldPalette_MawileMega[] = INCBIN_U16("graphics/pokemon/mawile/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_MawileMega gShinyOverworldPalette_MawileMega
-const u16 gShinyOverworldPalette_MawileMega[] = INCBIN_U16("graphics/pokemon/mawile/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_MedichamMega gOverworldPalette_MedichamMega
-const u16 gOverworldPalette_MedichamMega[] = INCBIN_U16("graphics/pokemon/medicham/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_MedichamMega gShinyOverworldPalette_MedichamMega
-const u16 gShinyOverworldPalette_MedichamMega[] = INCBIN_U16("graphics/pokemon/medicham/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_MeganiumMega gOverworldPalette_MeganiumMega
-extern const u16 gOverworldPalette_MeganiumMega[16] __attribute__((alias("gOverworldPalette_Meganium")));
-#define gShinyOverworldPalette_MeganiumMega gShinyOverworldPalette_MeganiumMega
-extern const u16 gShinyOverworldPalette_MeganiumMega[16] __attribute__((alias("gShinyOverworldPalette_Meganium")));
-#define gOverworldPalette_MetagrossMega gOverworldPalette_MetagrossMega
-const u16 gOverworldPalette_MetagrossMega[] = INCBIN_U16("graphics/pokemon/metagross/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_MetagrossMega gShinyOverworldPalette_MetagrossMega
-const u16 gShinyOverworldPalette_MetagrossMega[] = INCBIN_U16("graphics/pokemon/metagross/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_MiloticMega gOverworldPalette_MiloticMega
-extern const u16 gOverworldPalette_MiloticMega[16] __attribute__((alias("gOverworldPalette_Milotic")));
-#define gShinyOverworldPalette_MiloticMega gShinyOverworldPalette_MiloticMega
-extern const u16 gShinyOverworldPalette_MiloticMega[16] __attribute__((alias("gShinyOverworldPalette_Milotic")));
-#define gOverworldPalette_NinetalesMega gOverworldPalette_NinetalesMega
-extern const u16 gOverworldPalette_NinetalesMega[16] __attribute__((alias("gOverworldPalette_Ninetales")));
-#define gShinyOverworldPalette_NinetalesMega gShinyOverworldPalette_NinetalesMega
-extern const u16 gShinyOverworldPalette_NinetalesMega[16] __attribute__((alias("gShinyOverworldPalette_Ninetales")));
-#define gOverworldPalette_PidgeotMega gOverworldPalette_PidgeotMega
-const u16 gOverworldPalette_PidgeotMega[] = INCBIN_U16("graphics/pokemon/pidgeot/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_PidgeotMega gShinyOverworldPalette_PidgeotMega
-const u16 gShinyOverworldPalette_PidgeotMega[] = INCBIN_U16("graphics/pokemon/pidgeot/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_PinsirMega gOverworldPalette_PinsirMega
-const u16 gOverworldPalette_PinsirMega[] = INCBIN_U16("graphics/pokemon/pinsir/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_PinsirMega gShinyOverworldPalette_PinsirMega
-const u16 gShinyOverworldPalette_PinsirMega[] = INCBIN_U16("graphics/pokemon/pinsir/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_Porygon_zMega gOverworldPalette_Porygon_zMega
-const u16 gOverworldPalette_Porygon_zMega[] = INCBIN_U16("graphics/pokemon/porygon_z/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Porygon_zMega gShinyOverworldPalette_Porygon_zMega
-const u16 gShinyOverworldPalette_Porygon_zMega[] = INCBIN_U16("graphics/pokemon/porygon_z/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_PrimarinaMega gOverworldPalette_PrimarinaMega
-const u16 gOverworldPalette_PrimarinaMega[] = INCBIN_U16("graphics/pokemon/primarina/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_PrimarinaMega gShinyOverworldPalette_PrimarinaMega
-const u16 gShinyOverworldPalette_PrimarinaMega[] = INCBIN_U16("graphics/pokemon/primarina/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_RaichuMega gOverworldPalette_RaichuMega
-extern const u16 gOverworldPalette_RaichuMega[16] __attribute__((alias("gOverworldPalette_Raichu")));
-#define gShinyOverworldPalette_RaichuMega gShinyOverworldPalette_RaichuMega
-extern const u16 gShinyOverworldPalette_RaichuMega[16] __attribute__((alias("gShinyOverworldPalette_Raichu")));
-#define gOverworldPalette_Rapidash_azMega gOverworldPalette_Rapidash_azMega
-const u16 gOverworldPalette_Rapidash_azMega[] = INCBIN_U16("graphics/pokemon/rapidash_az/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Rapidash_azMega gShinyOverworldPalette_Rapidash_azMega
-const u16 gShinyOverworldPalette_Rapidash_azMega[] = INCBIN_U16("graphics/pokemon/rapidash_az/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_RayquazaMega gOverworldPalette_RayquazaMega
-const u16 gOverworldPalette_RayquazaMega[] = INCBIN_U16("graphics/pokemon/rayquaza/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_RayquazaMega gShinyOverworldPalette_RayquazaMega
-const u16 gShinyOverworldPalette_RayquazaMega[] = INCBIN_U16("graphics/pokemon/rayquaza/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_SableyeMega gOverworldPalette_SableyeMega
-const u16 gOverworldPalette_SableyeMega[] = INCBIN_U16("graphics/pokemon/sableye/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_SableyeMega gShinyOverworldPalette_SableyeMega
-const u16 gShinyOverworldPalette_SableyeMega[] = INCBIN_U16("graphics/pokemon/sableye/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_Sableye_azMega gOverworldPalette_Sableye_azMega
-const u16 gOverworldPalette_Sableye_azMega[] = INCBIN_U16("graphics/pokemon/sableye_az/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Sableye_azMega gShinyOverworldPalette_Sableye_azMega
-const u16 gShinyOverworldPalette_Sableye_azMega[] = INCBIN_U16("graphics/pokemon/sableye_az/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_SalamenceMega gOverworldPalette_SalamenceMega
-const u16 gOverworldPalette_SalamenceMega[] = INCBIN_U16("graphics/pokemon/salamence/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_SalamenceMega gShinyOverworldPalette_SalamenceMega
-const u16 gShinyOverworldPalette_SalamenceMega[] = INCBIN_U16("graphics/pokemon/salamence/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_SamurottMega gOverworldPalette_SamurottMega
-const u16 gOverworldPalette_SamurottMega[] = INCBIN_U16("graphics/pokemon/samurott/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_SamurottMega gShinyOverworldPalette_SamurottMega
-const u16 gShinyOverworldPalette_SamurottMega[] = INCBIN_U16("graphics/pokemon/samurott/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_SceptileMega gOverworldPalette_SceptileMega
-const u16 gOverworldPalette_SceptileMega[] = INCBIN_U16("graphics/pokemon/sceptile/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_SceptileMega gShinyOverworldPalette_SceptileMega
-const u16 gShinyOverworldPalette_SceptileMega[] = INCBIN_U16("graphics/pokemon/sceptile/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_ScizorMega gOverworldPalette_ScizorMega
-const u16 gOverworldPalette_ScizorMega[] = INCBIN_U16("graphics/pokemon/scizor/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_ScizorMega gShinyOverworldPalette_ScizorMega
-const u16 gShinyOverworldPalette_ScizorMega[] = INCBIN_U16("graphics/pokemon/scizor/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_SerperiorMega gOverworldPalette_SerperiorMega
-const u16 gOverworldPalette_SerperiorMega[] = INCBIN_U16("graphics/pokemon/serperior/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_SerperiorMega gShinyOverworldPalette_SerperiorMega
-const u16 gShinyOverworldPalette_SerperiorMega[] = INCBIN_U16("graphics/pokemon/serperior/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_SharpedoMega gOverworldPalette_SharpedoMega
-const u16 gOverworldPalette_SharpedoMega[] = INCBIN_U16("graphics/pokemon/sharpedo/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_SharpedoMega gShinyOverworldPalette_SharpedoMega
-const u16 gShinyOverworldPalette_SharpedoMega[] = INCBIN_U16("graphics/pokemon/sharpedo/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_SigilyphMega gOverworldPalette_SigilyphMega
-const u16 gOverworldPalette_SigilyphMega[] = INCBIN_U16("graphics/pokemon/sigilyph/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_SigilyphMega gShinyOverworldPalette_SigilyphMega
-const u16 gShinyOverworldPalette_SigilyphMega[] = INCBIN_U16("graphics/pokemon/sigilyph/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_SlowbroMega gOverworldPalette_SlowbroMega
-const u16 gOverworldPalette_SlowbroMega[] = INCBIN_U16("graphics/pokemon/slowbro/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_SlowbroMega gShinyOverworldPalette_SlowbroMega
-const u16 gShinyOverworldPalette_SlowbroMega[] = INCBIN_U16("graphics/pokemon/slowbro/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_SteelixMega gOverworldPalette_SteelixMega
-const u16 gOverworldPalette_SteelixMega[] = INCBIN_U16("graphics/pokemon/steelix/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_SteelixMega gShinyOverworldPalette_SteelixMega
-const u16 gShinyOverworldPalette_SteelixMega[] = INCBIN_U16("graphics/pokemon/steelix/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_Steelix_azMega gOverworldPalette_Steelix_azMega
-const u16 gOverworldPalette_Steelix_azMega[] = INCBIN_U16("graphics/pokemon/steelix_az/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Steelix_azMega gShinyOverworldPalette_Steelix_azMega
-const u16 gShinyOverworldPalette_Steelix_azMega[] = INCBIN_U16("graphics/pokemon/steelix_az/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_SwampertMega gOverworldPalette_SwampertMega
-const u16 gOverworldPalette_SwampertMega[] = INCBIN_U16("graphics/pokemon/swampert/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_SwampertMega gShinyOverworldPalette_SwampertMega
-const u16 gShinyOverworldPalette_SwampertMega[] = INCBIN_U16("graphics/pokemon/swampert/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_TentacruelMega gOverworldPalette_TentacruelMega
-extern const u16 gOverworldPalette_TentacruelMega[16] __attribute__((alias("gOverworldPalette_Tentacruel")));
-#define gShinyOverworldPalette_TentacruelMega gShinyOverworldPalette_TentacruelMega
-extern const u16 gShinyOverworldPalette_TentacruelMega[16] __attribute__((alias("gShinyOverworldPalette_Tentacruel")));
-#define gOverworldPalette_TorterraMega gOverworldPalette_TorterraMega
-const u16 gOverworldPalette_TorterraMega[] = INCBIN_U16("graphics/pokemon/torterra/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_TorterraMega gShinyOverworldPalette_TorterraMega
-const u16 gShinyOverworldPalette_TorterraMega[] = INCBIN_U16("graphics/pokemon/torterra/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_TsareenaMega gOverworldPalette_TsareenaMega
-const u16 gOverworldPalette_TsareenaMega[] = INCBIN_U16("graphics/pokemon/tsareena/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_TsareenaMega gShinyOverworldPalette_TsareenaMega
-const u16 gShinyOverworldPalette_TsareenaMega[] = INCBIN_U16("graphics/pokemon/tsareena/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_TyphlosionMega gOverworldPalette_TyphlosionMega
-extern const u16 gOverworldPalette_TyphlosionMega[16] __attribute__((alias("gOverworldPalette_Typhlosion")));
-#define gShinyOverworldPalette_TyphlosionMega gShinyOverworldPalette_TyphlosionMega
-extern const u16 gShinyOverworldPalette_TyphlosionMega[16] __attribute__((alias("gShinyOverworldPalette_Typhlosion")));
-#define gOverworldPalette_TyranitarMega gOverworldPalette_TyranitarMega
-const u16 gOverworldPalette_TyranitarMega[] = INCBIN_U16("graphics/pokemon/tyranitar/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_TyranitarMega gShinyOverworldPalette_TyranitarMega
-const u16 gShinyOverworldPalette_TyranitarMega[] = INCBIN_U16("graphics/pokemon/tyranitar/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_VenusaurMega gOverworldPalette_VenusaurMega
-const u16 gOverworldPalette_VenusaurMega[] = INCBIN_U16("graphics/pokemon/venusaur/mega/overworld_normal.gbapal");
-#define gShinyOverworldPalette_VenusaurMega gShinyOverworldPalette_VenusaurMega
-const u16 gShinyOverworldPalette_VenusaurMega[] = INCBIN_U16("graphics/pokemon/venusaur/mega/overworld_shiny.gbapal");
-#define gOverworldPalette_Ghosteon gOverworldPalette_Ghosteon
-const u16 gOverworldPalette_Ghosteon[] = INCBIN_U16("graphics/pokemon/ghosteon/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Ghosteon gShinyOverworldPalette_Ghosteon
-const u16 gShinyOverworldPalette_Ghosteon[] = INCBIN_U16("graphics/pokemon/ghosteon/overworld_shiny.gbapal");
-#define gOverworldPalette_Groundeon gOverworldPalette_Groundeon
-const u16 gOverworldPalette_Groundeon[] = INCBIN_U16("graphics/pokemon/groundeon/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Groundeon gShinyOverworldPalette_Groundeon
-const u16 gShinyOverworldPalette_Groundeon[] = INCBIN_U16("graphics/pokemon/groundeon/overworld_shiny.gbapal");
-#define gOverworldPalette_Stormeon gOverworldPalette_Stormeon
-const u16 gOverworldPalette_Stormeon[] = INCBIN_U16("graphics/pokemon/stormeon/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Stormeon gShinyOverworldPalette_Stormeon
-const u16 gShinyOverworldPalette_Stormeon[] = INCBIN_U16("graphics/pokemon/stormeon/overworld_shiny.gbapal");
-#define gOverworldPalette_Drilleon gOverworldPalette_Drilleon
-const u16 gOverworldPalette_Drilleon[] = INCBIN_U16("graphics/pokemon/drilleon/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Drilleon gShinyOverworldPalette_Drilleon
-const u16 gShinyOverworldPalette_Drilleon[] = INCBIN_U16("graphics/pokemon/drilleon/overworld_shiny.gbapal");
-#define gOverworldPalette_Eitreon gOverworldPalette_Eitreon
-const u16 gOverworldPalette_Eitreon[] = INCBIN_U16("graphics/pokemon/eitreon/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Eitreon gShinyOverworldPalette_Eitreon
-const u16 gShinyOverworldPalette_Eitreon[] = INCBIN_U16("graphics/pokemon/eitreon/overworld_shiny.gbapal");
-#define gOverworldPalette_Justeon gOverworldPalette_Justeon
-const u16 gOverworldPalette_Justeon[] = INCBIN_U16("graphics/pokemon/justeon/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Justeon gShinyOverworldPalette_Justeon
-const u16 gShinyOverworldPalette_Justeon[] = INCBIN_U16("graphics/pokemon/justeon/overworld_shiny.gbapal");
-#define gOverworldPalette_Motheon gOverworldPalette_Motheon
-const u16 gOverworldPalette_Motheon[] = INCBIN_U16("graphics/pokemon/motheon/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Motheon gShinyOverworldPalette_Motheon
-const u16 gShinyOverworldPalette_Motheon[] = INCBIN_U16("graphics/pokemon/motheon/overworld_shiny.gbapal");
-#define gOverworldPalette_Gemeon gOverworldPalette_Gemeon
-const u16 gOverworldPalette_Gemeon[] = INCBIN_U16("graphics/pokemon/gemeon/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Gemeon gShinyOverworldPalette_Gemeon
-const u16 gShinyOverworldPalette_Gemeon[] = INCBIN_U16("graphics/pokemon/gemeon/overworld_shiny.gbapal");
-#define gOverworldPalette_Drekeon gOverworldPalette_Drekeon
-const u16 gOverworldPalette_Drekeon[] = INCBIN_U16("graphics/pokemon/drekeon/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Drekeon gShinyOverworldPalette_Drekeon
-const u16 gShinyOverworldPalette_Drekeon[] = INCBIN_U16("graphics/pokemon/drekeon/overworld_shiny.gbapal");
-#define gOverworldPalette_Abomasnow gOverworldPalette_Abomasnow
-const u16 gOverworldPalette_Abomasnow[] = INCBIN_U16("graphics/pokemon/abomasnow/overworld_normal.gbapal");
-#define gOverworldPalette_Accelgor gOverworldPalette_Accelgor
-const u16 gOverworldPalette_Accelgor[] = INCBIN_U16("graphics/pokemon/accelgor/overworld_normal.gbapal");
-#define gOverworldPalette_AegislashShield gOverworldPalette_AegislashShield
-const u16 gOverworldPalette_AegislashShield[] = INCBIN_U16("graphics/pokemon/aegislash/overworld_normal.gbapal");
-#define gOverworldPalette_Alomomola gOverworldPalette_Alomomola
-const u16 gOverworldPalette_Alomomola[] = INCBIN_U16("graphics/pokemon/alomomola/overworld_normal.gbapal");
-#define gOverworldPalette_Amaura gOverworldPalette_Amaura
-const u16 gOverworldPalette_Amaura[] = INCBIN_U16("graphics/pokemon/amaura/overworld_normal.gbapal");
-#define gOverworldPalette_Ambipom gOverworldPalette_Ambipom
-const u16 gOverworldPalette_Ambipom[] = INCBIN_U16("graphics/pokemon/ambipom/overworld_normal.gbapal");
-#define gOverworldPalette_Amoonguss gOverworldPalette_Amoonguss
-const u16 gOverworldPalette_Amoonguss[] = INCBIN_U16("graphics/pokemon/amoonguss/overworld_normal.gbapal");
-#define gOverworldPalette_Annihilape gOverworldPalette_Annihilape
-const u16 gOverworldPalette_Annihilape[] = INCBIN_U16("graphics/pokemon/annihilape/overworld_normal.gbapal");
-#define gOverworldPalette_Appletun gOverworldPalette_Appletun
-const u16 gOverworldPalette_Appletun[] = INCBIN_U16("graphics/pokemon/appletun/overworld_normal.gbapal");
-#define gOverworldPalette_Applin gOverworldPalette_Applin
-const u16 gOverworldPalette_Applin[] = INCBIN_U16("graphics/pokemon/applin/overworld_normal.gbapal");
-#define gOverworldPalette_Araquanid gOverworldPalette_Araquanid
-const u16 gOverworldPalette_Araquanid[] = INCBIN_U16("graphics/pokemon/araquanid/overworld_normal.gbapal");
-#define gOverworldPalette_Arboliva gOverworldPalette_Arboliva
-const u16 gOverworldPalette_Arboliva[] = INCBIN_U16("graphics/pokemon/arboliva/overworld_normal.gbapal");
-#define gOverworldPalette_ArcanineHisui gOverworldPalette_ArcanineHisui
-const u16 gOverworldPalette_ArcanineHisui[] = INCBIN_U16("graphics/pokemon/arcanine/hisui/overworld_normal.gbapal");
-#define gOverworldPalette_Archaludon gOverworldPalette_Archaludon
-const u16 gOverworldPalette_Archaludon[] = INCBIN_U16("graphics/pokemon/archaludon/overworld_normal.gbapal");
-#define gOverworldPalette_Archen gOverworldPalette_Archen
-const u16 gOverworldPalette_Archen[] = INCBIN_U16("graphics/pokemon/archen/overworld_normal.gbapal");
-#define gOverworldPalette_Archeops gOverworldPalette_Archeops
-const u16 gOverworldPalette_Archeops[] = INCBIN_U16("graphics/pokemon/archeops/overworld_normal.gbapal");
-#define gOverworldPalette_Arctibax gOverworldPalette_Arctibax
-const u16 gOverworldPalette_Arctibax[] = INCBIN_U16("graphics/pokemon/arctibax/overworld_normal.gbapal");
-#define gOverworldPalette_Arctovish gOverworldPalette_Arctovish
-const u16 gOverworldPalette_Arctovish[] = INCBIN_U16("graphics/pokemon/arctovish/overworld_normal.gbapal");
-#define gOverworldPalette_Arctozolt gOverworldPalette_Arctozolt
-const u16 gOverworldPalette_Arctozolt[] = INCBIN_U16("graphics/pokemon/arctozolt/overworld_normal.gbapal");
-#define gOverworldPalette_Armarouge gOverworldPalette_Armarouge
-const u16 gOverworldPalette_Armarouge[] = INCBIN_U16("graphics/pokemon/armarouge/overworld_normal.gbapal");
-#define gOverworldPalette_Aromatisse gOverworldPalette_Aromatisse
-const u16 gOverworldPalette_Aromatisse[] = INCBIN_U16("graphics/pokemon/aromatisse/overworld_normal.gbapal");
-#define gOverworldPalette_Arrokuda gOverworldPalette_Arrokuda
-const u16 gOverworldPalette_Arrokuda[] = INCBIN_U16("graphics/pokemon/arrokuda/overworld_normal.gbapal");
-#define gOverworldPalette_ArticunoGalar gOverworldPalette_ArticunoGalar
-const u16 gOverworldPalette_ArticunoGalar[] = INCBIN_U16("graphics/pokemon/articuno/galar/overworld_normal.gbapal");
-#define gOverworldPalette_Audino gOverworldPalette_Audino
-const u16 gOverworldPalette_Audino[] = INCBIN_U16("graphics/pokemon/audino/overworld_normal.gbapal");
-#define gOverworldPalette_Aurorus gOverworldPalette_Aurorus
-const u16 gOverworldPalette_Aurorus[] = INCBIN_U16("graphics/pokemon/aurorus/overworld_normal.gbapal");
-#define gOverworldPalette_Avalugg gOverworldPalette_Avalugg
-const u16 gOverworldPalette_Avalugg[] = INCBIN_U16("graphics/pokemon/avalugg/overworld_normal.gbapal");
-#define gOverworldPalette_AvaluggHisui gOverworldPalette_AvaluggHisui
-const u16 gOverworldPalette_AvaluggHisui[] = INCBIN_U16("graphics/pokemon/avalugg/hisui/overworld_normal.gbapal");
-#define gOverworldPalette_Axew gOverworldPalette_Axew
-const u16 gOverworldPalette_Axew[] = INCBIN_U16("graphics/pokemon/axew/overworld_normal.gbapal");
-#define gOverworldPalette_Azelf gOverworldPalette_Azelf
-const u16 gOverworldPalette_Azelf[] = INCBIN_U16("graphics/pokemon/azelf/overworld_normal.gbapal");
-#define gOverworldPalette_Barbaracle gOverworldPalette_Barbaracle
-const u16 gOverworldPalette_Barbaracle[] = INCBIN_U16("graphics/pokemon/barbaracle/overworld_normal.gbapal");
-#define gOverworldPalette_Barraskewda gOverworldPalette_Barraskewda
-const u16 gOverworldPalette_Barraskewda[] = INCBIN_U16("graphics/pokemon/barraskewda/overworld_normal.gbapal");
-#define gOverworldPalette_BasculegionF gOverworldPalette_BasculegionF
-const u16 gOverworldPalette_BasculegionF[] = INCBIN_U16("graphics/pokemon/basculegion/f/overworld_normal.gbapal");
-#define gOverworldPalette_BasculegionM gOverworldPalette_BasculegionM
-const u16 gOverworldPalette_BasculegionM[] = INCBIN_U16("graphics/pokemon/basculegion/overworld_normal.gbapal");
-#define gOverworldPalette_BasculinBlueStriped gOverworldPalette_BasculinBlueStriped
-const u16 gOverworldPalette_BasculinBlueStriped[] = INCBIN_U16("graphics/pokemon/basculin/blue_striped/overworld_normal.gbapal");
-#define gOverworldPalette_BasculinRedStriped gOverworldPalette_BasculinRedStriped
-const u16 gOverworldPalette_BasculinRedStriped[] = INCBIN_U16("graphics/pokemon/basculin/overworld_normal.gbapal");
-#define gOverworldPalette_BasculinWhiteStriped gOverworldPalette_BasculinWhiteStriped
-const u16 gOverworldPalette_BasculinWhiteStriped[] = INCBIN_U16("graphics/pokemon/basculin/white_striped/overworld_normal.gbapal");
-#define gOverworldPalette_Bastiodon gOverworldPalette_Bastiodon
-const u16 gOverworldPalette_Bastiodon[] = INCBIN_U16("graphics/pokemon/bastiodon/overworld_normal.gbapal");
-#define gOverworldPalette_Baxcalibur gOverworldPalette_Baxcalibur
-const u16 gOverworldPalette_Baxcalibur[] = INCBIN_U16("graphics/pokemon/baxcalibur/overworld_normal.gbapal");
-#define gOverworldPalette_Beartic gOverworldPalette_Beartic
-const u16 gOverworldPalette_Beartic[] = INCBIN_U16("graphics/pokemon/beartic/overworld_normal.gbapal");
-#define gOverworldPalette_Beheeyem gOverworldPalette_Beheeyem
-const u16 gOverworldPalette_Beheeyem[] = INCBIN_U16("graphics/pokemon/beheeyem/overworld_normal.gbapal");
-#define gOverworldPalette_Bellibolt gOverworldPalette_Bellibolt
-const u16 gOverworldPalette_Bellibolt[] = INCBIN_U16("graphics/pokemon/bellibolt/overworld_normal.gbapal");
-#define gOverworldPalette_Bergmite gOverworldPalette_Bergmite
-const u16 gOverworldPalette_Bergmite[] = INCBIN_U16("graphics/pokemon/bergmite/overworld_normal.gbapal");
-#define gOverworldPalette_Bewear gOverworldPalette_Bewear
-const u16 gOverworldPalette_Bewear[] = INCBIN_U16("graphics/pokemon/bewear/overworld_normal.gbapal");
-#define gOverworldPalette_Bibarel gOverworldPalette_Bibarel
-const u16 gOverworldPalette_Bibarel[] = INCBIN_U16("graphics/pokemon/bibarel/overworld_normal.gbapal");
-#define gOverworldPalette_Bidoof gOverworldPalette_Bidoof
-const u16 gOverworldPalette_Bidoof[] = INCBIN_U16("graphics/pokemon/bidoof/overworld_normal.gbapal");
-#define gOverworldPalette_Binacle gOverworldPalette_Binacle
-const u16 gOverworldPalette_Binacle[] = INCBIN_U16("graphics/pokemon/binacle/overworld_normal.gbapal");
-#define gOverworldPalette_Bisharp gOverworldPalette_Bisharp
-const u16 gOverworldPalette_Bisharp[] = INCBIN_U16("graphics/pokemon/bisharp/overworld_normal.gbapal");
-#define gOverworldPalette_Blacephalon gOverworldPalette_Blacephalon
-const u16 gOverworldPalette_Blacephalon[] = INCBIN_U16("graphics/pokemon/blacephalon/overworld_normal.gbapal");
-#define gOverworldPalette_Blipbug gOverworldPalette_Blipbug
-const u16 gOverworldPalette_Blipbug[] = INCBIN_U16("graphics/pokemon/blipbug/overworld_normal.gbapal");
-#define gOverworldPalette_Blitzle gOverworldPalette_Blitzle
-const u16 gOverworldPalette_Blitzle[] = INCBIN_U16("graphics/pokemon/blitzle/overworld_normal.gbapal");
-#define gOverworldPalette_Boldore gOverworldPalette_Boldore
-const u16 gOverworldPalette_Boldore[] = INCBIN_U16("graphics/pokemon/boldore/overworld_normal.gbapal");
-#define gOverworldPalette_Boltund gOverworldPalette_Boltund
-const u16 gOverworldPalette_Boltund[] = INCBIN_U16("graphics/pokemon/boltund/overworld_normal.gbapal");
-#define gOverworldPalette_Bombirdier gOverworldPalette_Bombirdier
-const u16 gOverworldPalette_Bombirdier[] = INCBIN_U16("graphics/pokemon/bombirdier/overworld_normal.gbapal");
-#define gOverworldPalette_Bonsly gOverworldPalette_Bonsly
-const u16 gOverworldPalette_Bonsly[] = INCBIN_U16("graphics/pokemon/bonsly/overworld_normal.gbapal");
-#define gOverworldPalette_Bouffalant gOverworldPalette_Bouffalant
-const u16 gOverworldPalette_Bouffalant[] = INCBIN_U16("graphics/pokemon/bouffalant/overworld_normal.gbapal");
-#define gOverworldPalette_Bounsweet gOverworldPalette_Bounsweet
-const u16 gOverworldPalette_Bounsweet[] = INCBIN_U16("graphics/pokemon/bounsweet/overworld_normal.gbapal");
-#define gOverworldPalette_Braixen gOverworldPalette_Braixen
-const u16 gOverworldPalette_Braixen[] = INCBIN_U16("graphics/pokemon/braixen/overworld_normal.gbapal");
-#define gOverworldPalette_Brambleghast gOverworldPalette_Brambleghast
-const u16 gOverworldPalette_Brambleghast[] = INCBIN_U16("graphics/pokemon/brambleghast/overworld_normal.gbapal");
-#define gOverworldPalette_Bramblin gOverworldPalette_Bramblin
-const u16 gOverworldPalette_Bramblin[] = INCBIN_U16("graphics/pokemon/bramblin/overworld_normal.gbapal");
-#define gOverworldPalette_Braviary gOverworldPalette_Braviary
-const u16 gOverworldPalette_Braviary[] = INCBIN_U16("graphics/pokemon/braviary/overworld_normal.gbapal");
-#define gOverworldPalette_BraviaryHisui gOverworldPalette_BraviaryHisui
-const u16 gOverworldPalette_BraviaryHisui[] = INCBIN_U16("graphics/pokemon/braviary/hisui/overworld_normal.gbapal");
-#define gOverworldPalette_Brionne gOverworldPalette_Brionne
-const u16 gOverworldPalette_Brionne[] = INCBIN_U16("graphics/pokemon/brionne/overworld_normal.gbapal");
-#define gOverworldPalette_Bronzong gOverworldPalette_Bronzong
-const u16 gOverworldPalette_Bronzong[] = INCBIN_U16("graphics/pokemon/bronzong/overworld_normal.gbapal");
-#define gOverworldPalette_Bronzor gOverworldPalette_Bronzor
-const u16 gOverworldPalette_Bronzor[] = INCBIN_U16("graphics/pokemon/bronzor/overworld_normal.gbapal");
-#define gOverworldPalette_BruteBonnet gOverworldPalette_BruteBonnet
-const u16 gOverworldPalette_BruteBonnet[] = INCBIN_U16("graphics/pokemon/brute_bonnet/overworld_normal.gbapal");
-#define gOverworldPalette_Bruxish gOverworldPalette_Bruxish
-const u16 gOverworldPalette_Bruxish[] = INCBIN_U16("graphics/pokemon/bruxish/overworld_normal.gbapal");
-#define gOverworldPalette_Budew gOverworldPalette_Budew
-const u16 gOverworldPalette_Budew[] = INCBIN_U16("graphics/pokemon/budew/overworld_normal.gbapal");
-#define gOverworldPalette_Buizel gOverworldPalette_Buizel
-const u16 gOverworldPalette_Buizel[] = INCBIN_U16("graphics/pokemon/buizel/overworld_normal.gbapal");
-#define gOverworldPalette_Buneary gOverworldPalette_Buneary
-const u16 gOverworldPalette_Buneary[] = INCBIN_U16("graphics/pokemon/buneary/overworld_normal.gbapal");
-#define gOverworldPalette_BurmyPlant gOverworldPalette_BurmyPlant
-const u16 gOverworldPalette_BurmyPlant[] = INCBIN_U16("graphics/pokemon/burmy/overworld_normal.gbapal");
-#define gOverworldPalette_BurmySandy gOverworldPalette_BurmySandy
-const u16 gOverworldPalette_BurmySandy[] = INCBIN_U16("graphics/pokemon/burmy/sandy/overworld_normal.gbapal");
-#define gOverworldPalette_BurmyTrash gOverworldPalette_BurmyTrash
-const u16 gOverworldPalette_BurmyTrash[] = INCBIN_U16("graphics/pokemon/burmy/trash/overworld_normal.gbapal");
-#define gOverworldPalette_Buzzwole gOverworldPalette_Buzzwole
-const u16 gOverworldPalette_Buzzwole[] = INCBIN_U16("graphics/pokemon/buzzwole/overworld_normal.gbapal");
-#define gOverworldPalette_Calyrex gOverworldPalette_Calyrex
-const u16 gOverworldPalette_Calyrex[] = INCBIN_U16("graphics/pokemon/calyrex/overworld_normal.gbapal");
-#define gOverworldPalette_CalyrexIce gOverworldPalette_CalyrexIce
-const u16 gOverworldPalette_CalyrexIce[] = INCBIN_U16("graphics/pokemon/calyrex/ice/overworld_normal.gbapal");
-#define gOverworldPalette_CalyrexShadow gOverworldPalette_CalyrexShadow
-const u16 gOverworldPalette_CalyrexShadow[] = INCBIN_U16("graphics/pokemon/calyrex/shadow/overworld_normal.gbapal");
-#define gOverworldPalette_Capsakid gOverworldPalette_Capsakid
-const u16 gOverworldPalette_Capsakid[] = INCBIN_U16("graphics/pokemon/capsakid/overworld_normal.gbapal");
-#define gOverworldPalette_Carbink gOverworldPalette_Carbink
-const u16 gOverworldPalette_Carbink[] = INCBIN_U16("graphics/pokemon/carbink/overworld_normal.gbapal");
-#define gOverworldPalette_Carkol gOverworldPalette_Carkol
-const u16 gOverworldPalette_Carkol[] = INCBIN_U16("graphics/pokemon/carkol/overworld_normal.gbapal");
-#define gOverworldPalette_Carnivine gOverworldPalette_Carnivine
-const u16 gOverworldPalette_Carnivine[] = INCBIN_U16("graphics/pokemon/carnivine/overworld_normal.gbapal");
-#define gOverworldPalette_Carracosta gOverworldPalette_Carracosta
-const u16 gOverworldPalette_Carracosta[] = INCBIN_U16("graphics/pokemon/carracosta/overworld_normal.gbapal");
-#define gOverworldPalette_CastformNormal gOverworldPalette_CastformNormal
-extern const __typeof__(gOverworldPalette_Castform) gOverworldPalette_CastformNormal __attribute__((alias("gOverworldPalette_Castform")));
-#define gOverworldPalette_CastformRainy gOverworldPalette_CastformRainy
-const u16 gOverworldPalette_CastformRainy[] = INCBIN_U16("graphics/pokemon/castform/rainy/overworld_normal.gbapal");
-#define gOverworldPalette_CastformSnowy gOverworldPalette_CastformSnowy
-const u16 gOverworldPalette_CastformSnowy[] = INCBIN_U16("graphics/pokemon/castform/snowy/overworld_normal.gbapal");
-#define gOverworldPalette_CastformSunny gOverworldPalette_CastformSunny
-const u16 gOverworldPalette_CastformSunny[] = INCBIN_U16("graphics/pokemon/castform/sunny/overworld_normal.gbapal");
-#define gOverworldPalette_Celesteela gOverworldPalette_Celesteela
-const u16 gOverworldPalette_Celesteela[] = INCBIN_U16("graphics/pokemon/celesteela/overworld_normal.gbapal");
-#define gOverworldPalette_Centiskorch gOverworldPalette_Centiskorch
-const u16 gOverworldPalette_Centiskorch[] = INCBIN_U16("graphics/pokemon/centiskorch/overworld_normal.gbapal");
-#define gOverworldPalette_Ceruledge gOverworldPalette_Ceruledge
-const u16 gOverworldPalette_Ceruledge[] = INCBIN_U16("graphics/pokemon/ceruledge/overworld_normal.gbapal");
-#define gOverworldPalette_Cetitan gOverworldPalette_Cetitan
-const u16 gOverworldPalette_Cetitan[] = INCBIN_U16("graphics/pokemon/cetitan/overworld_normal.gbapal");
-#define gOverworldPalette_Cetoddle gOverworldPalette_Cetoddle
-const u16 gOverworldPalette_Cetoddle[] = INCBIN_U16("graphics/pokemon/cetoddle/overworld_normal.gbapal");
-#define gOverworldPalette_Chandelure gOverworldPalette_Chandelure
-const u16 gOverworldPalette_Chandelure[] = INCBIN_U16("graphics/pokemon/chandelure/overworld_normal.gbapal");
-#define gOverworldPalette_Charcadet gOverworldPalette_Charcadet
-const u16 gOverworldPalette_Charcadet[] = INCBIN_U16("graphics/pokemon/charcadet/overworld_normal.gbapal");
-#define gOverworldPalette_CharizardMegaX gOverworldPalette_CharizardMegaX
-const u16 gOverworldPalette_CharizardMegaX[] = INCBIN_U16("graphics/pokemon/charizard/mega_x/overworld_normal.gbapal");
-#define gOverworldPalette_CharizardMegaY gOverworldPalette_CharizardMegaY
-const u16 gOverworldPalette_CharizardMegaY[] = INCBIN_U16("graphics/pokemon/charizard/mega_y/overworld_normal.gbapal");
-#define gOverworldPalette_Charjabug gOverworldPalette_Charjabug
-const u16 gOverworldPalette_Charjabug[] = INCBIN_U16("graphics/pokemon/charjabug/overworld_normal.gbapal");
-#define gOverworldPalette_Chatot gOverworldPalette_Chatot
-const u16 gOverworldPalette_Chatot[] = INCBIN_U16("graphics/pokemon/chatot/overworld_normal.gbapal");
-#define gOverworldPalette_CherrimOvercast gOverworldPalette_CherrimOvercast
-const u16 gOverworldPalette_CherrimOvercast[] = INCBIN_U16("graphics/pokemon/cherrim/overworld_normal.gbapal");
-#define gOverworldPalette_Cherubi gOverworldPalette_Cherubi
-const u16 gOverworldPalette_Cherubi[] = INCBIN_U16("graphics/pokemon/cherubi/overworld_normal.gbapal");
-#define gOverworldPalette_Chesnaught gOverworldPalette_Chesnaught
-extern const __typeof__(gOverworldPalette_ChesnaughtMega) gOverworldPalette_Chesnaught __attribute__((alias("gOverworldPalette_ChesnaughtMega")));
-#define gOverworldPalette_Chespin gOverworldPalette_Chespin
-const u16 gOverworldPalette_Chespin[] = INCBIN_U16("graphics/pokemon/chespin/overworld_normal.gbapal");
-#define gOverworldPalette_Chewtle gOverworldPalette_Chewtle
-const u16 gOverworldPalette_Chewtle[] = INCBIN_U16("graphics/pokemon/chewtle/overworld_normal.gbapal");
-#define gOverworldPalette_ChiYu gOverworldPalette_ChiYu
-const u16 gOverworldPalette_ChiYu[] = INCBIN_U16("graphics/pokemon/chi_yu/overworld_normal.gbapal");
-#define gOverworldPalette_ChienPao gOverworldPalette_ChienPao
-const u16 gOverworldPalette_ChienPao[] = INCBIN_U16("graphics/pokemon/chien_pao/overworld_normal.gbapal");
-#define gOverworldPalette_Chimchar gOverworldPalette_Chimchar
-const u16 gOverworldPalette_Chimchar[] = INCBIN_U16("graphics/pokemon/chimchar/overworld_normal.gbapal");
-#define gOverworldPalette_Chingling gOverworldPalette_Chingling
-const u16 gOverworldPalette_Chingling[] = INCBIN_U16("graphics/pokemon/chingling/overworld_normal.gbapal");
-#define gOverworldPalette_Cinccino gOverworldPalette_Cinccino
-const u16 gOverworldPalette_Cinccino[] = INCBIN_U16("graphics/pokemon/cinccino/overworld_normal.gbapal");
-#define gOverworldPalette_Cinderace gOverworldPalette_Cinderace
-const u16 gOverworldPalette_Cinderace[] = INCBIN_U16("graphics/pokemon/cinderace/overworld_normal.gbapal");
-#define gOverworldPalette_Clauncher gOverworldPalette_Clauncher
-const u16 gOverworldPalette_Clauncher[] = INCBIN_U16("graphics/pokemon/clauncher/overworld_normal.gbapal");
-#define gOverworldPalette_Clawitzer gOverworldPalette_Clawitzer
-const u16 gOverworldPalette_Clawitzer[] = INCBIN_U16("graphics/pokemon/clawitzer/overworld_normal.gbapal");
-#define gOverworldPalette_Clobbopus gOverworldPalette_Clobbopus
-const u16 gOverworldPalette_Clobbopus[] = INCBIN_U16("graphics/pokemon/clobbopus/overworld_normal.gbapal");
-#define gOverworldPalette_Clodsire gOverworldPalette_Clodsire
-const u16 gOverworldPalette_Clodsire[] = INCBIN_U16("graphics/pokemon/clodsire/overworld_normal.gbapal");
-#define gOverworldPalette_Coalossal gOverworldPalette_Coalossal
-const u16 gOverworldPalette_Coalossal[] = INCBIN_U16("graphics/pokemon/coalossal/overworld_normal.gbapal");
-#define gOverworldPalette_Cobalion gOverworldPalette_Cobalion
-const u16 gOverworldPalette_Cobalion[] = INCBIN_U16("graphics/pokemon/cobalion/overworld_normal.gbapal");
-#define gOverworldPalette_Cofagrigus gOverworldPalette_Cofagrigus
-extern const __typeof__(gOverworldPalette_CofagrigusMega) gOverworldPalette_Cofagrigus __attribute__((alias("gOverworldPalette_CofagrigusMega")));
-#define gOverworldPalette_Combee gOverworldPalette_Combee
-const u16 gOverworldPalette_Combee[] = INCBIN_U16("graphics/pokemon/combee/overworld_normal.gbapal");
-#define gOverworldPalette_Comfey gOverworldPalette_Comfey
-const u16 gOverworldPalette_Comfey[] = INCBIN_U16("graphics/pokemon/comfey/overworld_normal.gbapal");
-#define gOverworldPalette_Conkeldurr gOverworldPalette_Conkeldurr
-const u16 gOverworldPalette_Conkeldurr[] = INCBIN_U16("graphics/pokemon/conkeldurr/overworld_normal.gbapal");
-#define gOverworldPalette_Copperajah gOverworldPalette_Copperajah
-const u16 gOverworldPalette_Copperajah[] = INCBIN_U16("graphics/pokemon/copperajah/overworld_normal.gbapal");
-#define gOverworldPalette_CorsolaGalar gOverworldPalette_CorsolaGalar
-const u16 gOverworldPalette_CorsolaGalar[] = INCBIN_U16("graphics/pokemon/corsola/galar/overworld_normal.gbapal");
-#define gOverworldPalette_Corviknight gOverworldPalette_Corviknight
-const u16 gOverworldPalette_Corviknight[] = INCBIN_U16("graphics/pokemon/corviknight/overworld_normal.gbapal");
-#define gOverworldPalette_Corvisquire gOverworldPalette_Corvisquire
-const u16 gOverworldPalette_Corvisquire[] = INCBIN_U16("graphics/pokemon/corvisquire/overworld_normal.gbapal");
-#define gOverworldPalette_Cosmoem gOverworldPalette_Cosmoem
-const u16 gOverworldPalette_Cosmoem[] = INCBIN_U16("graphics/pokemon/cosmoem/overworld_normal.gbapal");
-#define gOverworldPalette_Cosmog gOverworldPalette_Cosmog
-const u16 gOverworldPalette_Cosmog[] = INCBIN_U16("graphics/pokemon/cosmog/overworld_normal.gbapal");
-#define gOverworldPalette_Cottonee gOverworldPalette_Cottonee
-const u16 gOverworldPalette_Cottonee[] = INCBIN_U16("graphics/pokemon/cottonee/overworld_normal.gbapal");
-#define gOverworldPalette_Crabominable gOverworldPalette_Crabominable
-const u16 gOverworldPalette_Crabominable[] = INCBIN_U16("graphics/pokemon/crabominable/overworld_normal.gbapal");
-#define gOverworldPalette_Crabrawler gOverworldPalette_Crabrawler
-const u16 gOverworldPalette_Crabrawler[] = INCBIN_U16("graphics/pokemon/crabrawler/overworld_normal.gbapal");
-#define gOverworldPalette_Cramorant gOverworldPalette_Cramorant
-const u16 gOverworldPalette_Cramorant[] = INCBIN_U16("graphics/pokemon/cramorant/overworld_normal.gbapal");
-#define gOverworldPalette_Cranidos gOverworldPalette_Cranidos
-const u16 gOverworldPalette_Cranidos[] = INCBIN_U16("graphics/pokemon/cranidos/overworld_normal.gbapal");
-#define gOverworldPalette_Cresselia gOverworldPalette_Cresselia
-const u16 gOverworldPalette_Cresselia[] = INCBIN_U16("graphics/pokemon/cresselia/overworld_normal.gbapal");
-#define gOverworldPalette_Croagunk gOverworldPalette_Croagunk
-const u16 gOverworldPalette_Croagunk[] = INCBIN_U16("graphics/pokemon/croagunk/overworld_normal.gbapal");
-#define gOverworldPalette_Crocalor gOverworldPalette_Crocalor
-const u16 gOverworldPalette_Crocalor[] = INCBIN_U16("graphics/pokemon/crocalor/overworld_normal.gbapal");
-#define gOverworldPalette_Crustle gOverworldPalette_Crustle
-const u16 gOverworldPalette_Crustle[] = INCBIN_U16("graphics/pokemon/crustle/overworld_normal.gbapal");
-#define gOverworldPalette_Cryogonal gOverworldPalette_Cryogonal
-const u16 gOverworldPalette_Cryogonal[] = INCBIN_U16("graphics/pokemon/cryogonal/overworld_normal.gbapal");
-#define gOverworldPalette_Cubchoo gOverworldPalette_Cubchoo
-const u16 gOverworldPalette_Cubchoo[] = INCBIN_U16("graphics/pokemon/cubchoo/overworld_normal.gbapal");
-#define gOverworldPalette_Cufant gOverworldPalette_Cufant
-const u16 gOverworldPalette_Cufant[] = INCBIN_U16("graphics/pokemon/cufant/overworld_normal.gbapal");
-#define gOverworldPalette_Cursola gOverworldPalette_Cursola
-const u16 gOverworldPalette_Cursola[] = INCBIN_U16("graphics/pokemon/cursola/overworld_normal.gbapal");
-#define gOverworldPalette_Cutiefly gOverworldPalette_Cutiefly
-const u16 gOverworldPalette_Cutiefly[] = INCBIN_U16("graphics/pokemon/cutiefly/overworld_normal.gbapal");
-#define gOverworldPalette_Cyclizar gOverworldPalette_Cyclizar
-const u16 gOverworldPalette_Cyclizar[] = INCBIN_U16("graphics/pokemon/cyclizar/overworld_normal.gbapal");
-#define gOverworldPalette_Dachsbun gOverworldPalette_Dachsbun
-const u16 gOverworldPalette_Dachsbun[] = INCBIN_U16("graphics/pokemon/dachsbun/overworld_normal.gbapal");
-#define gOverworldPalette_Darkrai gOverworldPalette_Darkrai
-const u16 gOverworldPalette_Darkrai[] = INCBIN_U16("graphics/pokemon/darkrai/overworld_normal.gbapal");
-#define gOverworldPalette_DarmanitanGalarStandard gOverworldPalette_DarmanitanGalarStandard
-const u16 gOverworldPalette_DarmanitanGalarStandard[] = INCBIN_U16("graphics/pokemon/darmanitan/galar_standard/overworld_normal.gbapal");
-#define gOverworldPalette_DarmanitanStandard gOverworldPalette_DarmanitanStandard
-const u16 gOverworldPalette_DarmanitanStandard[] = INCBIN_U16("graphics/pokemon/darmanitan/overworld_normal.gbapal");
-#define gOverworldPalette_Dartrix gOverworldPalette_Dartrix
-const u16 gOverworldPalette_Dartrix[] = INCBIN_U16("graphics/pokemon/dartrix/overworld_normal.gbapal");
-#define gOverworldPalette_Darumaka gOverworldPalette_Darumaka
-const u16 gOverworldPalette_Darumaka[] = INCBIN_U16("graphics/pokemon/darumaka/overworld_normal.gbapal");
-#define gOverworldPalette_DarumakaGalar gOverworldPalette_DarumakaGalar
-const u16 gOverworldPalette_DarumakaGalar[] = INCBIN_U16("graphics/pokemon/darumaka/galar/overworld_normal.gbapal");
-#define gOverworldPalette_Decidueye gOverworldPalette_Decidueye
-extern const u16 gOverworldPalette_Decidueye[16] __attribute__((alias("gOverworldPalette_DecidueyeMega")));
-#define gOverworldPalette_DecidueyeHisui gOverworldPalette_DecidueyeHisui
-const u16 gOverworldPalette_DecidueyeHisui[] = INCBIN_U16("graphics/pokemon/decidueye/hisui/overworld_normal.gbapal");
-#define gOverworldPalette_Dedenne gOverworldPalette_Dedenne
-const u16 gOverworldPalette_Dedenne[] = INCBIN_U16("graphics/pokemon/dedenne/overworld_normal.gbapal");
-#define gOverworldPalette_DeerlingAutumn gOverworldPalette_DeerlingAutumn
-const u16 gOverworldPalette_DeerlingAutumn[] = INCBIN_U16("graphics/pokemon/deerling/autumn/overworld_normal.gbapal");
-#define gOverworldPalette_DeerlingSpring gOverworldPalette_DeerlingSpring
-const u16 gOverworldPalette_DeerlingSpring[] = INCBIN_U16("graphics/pokemon/deerling/overworld_normal.gbapal");
-#define gOverworldPalette_DeerlingSummer gOverworldPalette_DeerlingSummer
-const u16 gOverworldPalette_DeerlingSummer[] = INCBIN_U16("graphics/pokemon/deerling/summer/overworld_normal.gbapal");
-#define gOverworldPalette_DeerlingWinter gOverworldPalette_DeerlingWinter
-const u16 gOverworldPalette_DeerlingWinter[] = INCBIN_U16("graphics/pokemon/deerling/winter/overworld_normal.gbapal");
-#define gOverworldPalette_Deino gOverworldPalette_Deino
-const u16 gOverworldPalette_Deino[] = INCBIN_U16("graphics/pokemon/deino/overworld_normal.gbapal");
-#define gOverworldPalette_Delphox gOverworldPalette_Delphox
-extern const u16 gOverworldPalette_Delphox[16] __attribute__((alias("gOverworldPalette_DelphoxMega")));
-#define gOverworldPalette_DeoxysAttack gOverworldPalette_DeoxysAttack
-const u16 gOverworldPalette_DeoxysAttack[] = INCBIN_U16("graphics/pokemon/deoxys/attack/overworld_normal.gbapal");
-#define gOverworldPalette_DeoxysDefense gOverworldPalette_DeoxysDefense
-const u16 gOverworldPalette_DeoxysDefense[] = INCBIN_U16("graphics/pokemon/deoxys/defense/overworld_normal.gbapal");
-#define gOverworldPalette_DeoxysNormal gOverworldPalette_DeoxysNormal
-extern const u16 gOverworldPalette_DeoxysNormal[16] __attribute__((alias("gOverworldPalette_Deoxys")));
-#define gOverworldPalette_DeoxysSpeed gOverworldPalette_DeoxysSpeed
-const u16 gOverworldPalette_DeoxysSpeed[] = INCBIN_U16("graphics/pokemon/deoxys/speed/overworld_normal.gbapal");
-#define gOverworldPalette_Dewott gOverworldPalette_Dewott
-const u16 gOverworldPalette_Dewott[] = INCBIN_U16("graphics/pokemon/dewott/overworld_normal.gbapal");
-#define gOverworldPalette_Dewpider gOverworldPalette_Dewpider
-const u16 gOverworldPalette_Dewpider[] = INCBIN_U16("graphics/pokemon/dewpider/overworld_normal.gbapal");
-#define gOverworldPalette_Dhelmise gOverworldPalette_Dhelmise
-const u16 gOverworldPalette_Dhelmise[] = INCBIN_U16("graphics/pokemon/dhelmise/overworld_normal.gbapal");
-#define gOverworldPalette_Dialga gOverworldPalette_Dialga
-const u16 gOverworldPalette_Dialga[] = INCBIN_U16("graphics/pokemon/dialga/overworld_normal.gbapal");
-#define gOverworldPalette_DialgaOrigin gOverworldPalette_DialgaOrigin
-const u16 gOverworldPalette_DialgaOrigin[] = INCBIN_U16("graphics/pokemon/dialga/origin/overworld_normal.gbapal");
-#define gOverworldPalette_Diancie gOverworldPalette_Diancie
-const u16 gOverworldPalette_Diancie[] = INCBIN_U16("graphics/pokemon/diancie/overworld_normal.gbapal");
-#define gOverworldPalette_DiglettAlola gOverworldPalette_DiglettAlola
-const u16 gOverworldPalette_DiglettAlola[] = INCBIN_U16("graphics/pokemon/diglett/alola/overworld_normal.gbapal");
-#define gOverworldPalette_Dipplin gOverworldPalette_Dipplin
-const u16 gOverworldPalette_Dipplin[] = INCBIN_U16("graphics/pokemon/dipplin/overworld_normal.gbapal");
-#define gOverworldPalette_Dolliv gOverworldPalette_Dolliv
-const u16 gOverworldPalette_Dolliv[] = INCBIN_U16("graphics/pokemon/dolliv/overworld_normal.gbapal");
-#define gOverworldPalette_Dondozo gOverworldPalette_Dondozo
-const u16 gOverworldPalette_Dondozo[] = INCBIN_U16("graphics/pokemon/dondozo/overworld_normal.gbapal");
-#define gOverworldPalette_Dottler gOverworldPalette_Dottler
-const u16 gOverworldPalette_Dottler[] = INCBIN_U16("graphics/pokemon/dottler/overworld_normal.gbapal");
-#define gOverworldPalette_Doublade gOverworldPalette_Doublade
-const u16 gOverworldPalette_Doublade[] = INCBIN_U16("graphics/pokemon/doublade/overworld_normal.gbapal");
-#define gOverworldPalette_Dracovish gOverworldPalette_Dracovish
-const u16 gOverworldPalette_Dracovish[] = INCBIN_U16("graphics/pokemon/dracovish/overworld_normal.gbapal");
-#define gOverworldPalette_Dracozolt gOverworldPalette_Dracozolt
-const u16 gOverworldPalette_Dracozolt[] = INCBIN_U16("graphics/pokemon/dracozolt/overworld_normal.gbapal");
-#define gOverworldPalette_Dragalge gOverworldPalette_Dragalge
-const u16 gOverworldPalette_Dragalge[] = INCBIN_U16("graphics/pokemon/dragalge/overworld_normal.gbapal");
-#define gOverworldPalette_Dragapult gOverworldPalette_Dragapult
-const u16 gOverworldPalette_Dragapult[] = INCBIN_U16("graphics/pokemon/dragapult/overworld_normal.gbapal");
-#define gOverworldPalette_Drakloak gOverworldPalette_Drakloak
-const u16 gOverworldPalette_Drakloak[] = INCBIN_U16("graphics/pokemon/drakloak/overworld_normal.gbapal");
-#define gOverworldPalette_Drampa gOverworldPalette_Drampa
-const u16 gOverworldPalette_Drampa[] = INCBIN_U16("graphics/pokemon/drampa/overworld_normal.gbapal");
-#define gOverworldPalette_Drapion gOverworldPalette_Drapion
-const u16 gOverworldPalette_Drapion[] = INCBIN_U16("graphics/pokemon/drapion/overworld_normal.gbapal");
-#define gOverworldPalette_Drednaw gOverworldPalette_Drednaw
-const u16 gOverworldPalette_Drednaw[] = INCBIN_U16("graphics/pokemon/drednaw/overworld_normal.gbapal");
-#define gOverworldPalette_Dreepy gOverworldPalette_Dreepy
-const u16 gOverworldPalette_Dreepy[] = INCBIN_U16("graphics/pokemon/dreepy/overworld_normal.gbapal");
-#define gOverworldPalette_Drifblim gOverworldPalette_Drifblim
-const u16 gOverworldPalette_Drifblim[] = INCBIN_U16("graphics/pokemon/drifblim/overworld_normal.gbapal");
-#define gOverworldPalette_Drifloon gOverworldPalette_Drifloon
-const u16 gOverworldPalette_Drifloon[] = INCBIN_U16("graphics/pokemon/drifloon/overworld_normal.gbapal");
-#define gOverworldPalette_Drilbur gOverworldPalette_Drilbur
-const u16 gOverworldPalette_Drilbur[] = INCBIN_U16("graphics/pokemon/drilbur/overworld_normal.gbapal");
-#define gOverworldPalette_Drizzile gOverworldPalette_Drizzile
-const u16 gOverworldPalette_Drizzile[] = INCBIN_U16("graphics/pokemon/drizzile/overworld_normal.gbapal");
-#define gOverworldPalette_Druddigon gOverworldPalette_Druddigon
-const u16 gOverworldPalette_Druddigon[] = INCBIN_U16("graphics/pokemon/druddigon/overworld_normal.gbapal");
-#define gOverworldPalette_Dubwool gOverworldPalette_Dubwool
-const u16 gOverworldPalette_Dubwool[] = INCBIN_U16("graphics/pokemon/dubwool/overworld_normal.gbapal");
-#define gOverworldPalette_Ducklett gOverworldPalette_Ducklett
-const u16 gOverworldPalette_Ducklett[] = INCBIN_U16("graphics/pokemon/ducklett/overworld_normal.gbapal");
-#define gOverworldPalette_Dudunsparce gOverworldPalette_Dudunsparce
-const u16 gOverworldPalette_Dudunsparce[] = INCBIN_U16("graphics/pokemon/dudunsparce/overworld_normal.gbapal");
-#define gOverworldPalette_DudunsparceThreeSegment gOverworldPalette_DudunsparceThreeSegment
-const u16 gOverworldPalette_DudunsparceThreeSegment[] = INCBIN_U16("graphics/pokemon/dudunsparce/three_segment/overworld_normal.gbapal");
-#define gOverworldPalette_DugtrioAlola gOverworldPalette_DugtrioAlola
-const u16 gOverworldPalette_DugtrioAlola[] = INCBIN_U16("graphics/pokemon/dugtrio/alola/overworld_normal.gbapal");
-#define gOverworldPalette_Duosion gOverworldPalette_Duosion
-const u16 gOverworldPalette_Duosion[] = INCBIN_U16("graphics/pokemon/duosion/overworld_normal.gbapal");
-#define gOverworldPalette_Duraludon gOverworldPalette_Duraludon
-const u16 gOverworldPalette_Duraludon[] = INCBIN_U16("graphics/pokemon/duraludon/overworld_normal.gbapal");
-#define gOverworldPalette_Durant gOverworldPalette_Durant
-const u16 gOverworldPalette_Durant[] = INCBIN_U16("graphics/pokemon/durant/overworld_normal.gbapal");
-#define gOverworldPalette_Dusknoir gOverworldPalette_Dusknoir
-const u16 gOverworldPalette_Dusknoir[] = INCBIN_U16("graphics/pokemon/dusknoir/overworld_normal.gbapal");
-#define gOverworldPalette_Dwebble gOverworldPalette_Dwebble
-const u16 gOverworldPalette_Dwebble[] = INCBIN_U16("graphics/pokemon/dwebble/overworld_normal.gbapal");
-#define gOverworldPalette_Eelektrik gOverworldPalette_Eelektrik
-const u16 gOverworldPalette_Eelektrik[] = INCBIN_U16("graphics/pokemon/eelektrik/overworld_normal.gbapal");
-#define gOverworldPalette_Eelektross gOverworldPalette_Eelektross
-const u16 gOverworldPalette_Eelektross[] = INCBIN_U16("graphics/pokemon/eelektross/overworld_normal.gbapal");
-#define gOverworldPalette_EiscueIce gOverworldPalette_EiscueIce
-const u16 gOverworldPalette_EiscueIce[] = INCBIN_U16("graphics/pokemon/eiscue/overworld_normal.gbapal");
-#define gOverworldPalette_Eldegoss gOverworldPalette_Eldegoss
-const u16 gOverworldPalette_Eldegoss[] = INCBIN_U16("graphics/pokemon/eldegoss/overworld_normal.gbapal");
-#define gOverworldPalette_Electivire gOverworldPalette_Electivire
-const u16 gOverworldPalette_Electivire[] = INCBIN_U16("graphics/pokemon/electivire/overworld_normal.gbapal");
-#define gOverworldPalette_ElectrodeHisui gOverworldPalette_ElectrodeHisui
-const u16 gOverworldPalette_ElectrodeHisui[] = INCBIN_U16("graphics/pokemon/electrode/hisui/overworld_normal.gbapal");
-#define gOverworldPalette_Elgyem gOverworldPalette_Elgyem
-const u16 gOverworldPalette_Elgyem[] = INCBIN_U16("graphics/pokemon/elgyem/overworld_normal.gbapal");
-#define gOverworldPalette_Emboar gOverworldPalette_Emboar
-extern const u16 gOverworldPalette_Emboar[16] __attribute__((alias("gOverworldPalette_EmboarMega")));
-#define gOverworldPalette_Emolga gOverworldPalette_Emolga
-const u16 gOverworldPalette_Emolga[] = INCBIN_U16("graphics/pokemon/emolga/overworld_normal.gbapal");
-#define gOverworldPalette_Empoleon gOverworldPalette_Empoleon
-const u16 gOverworldPalette_Empoleon[] = INCBIN_U16("graphics/pokemon/empoleon/overworld_normal.gbapal");
-#define gOverworldPalette_EnamorusIncarnate gOverworldPalette_EnamorusIncarnate
-const u16 gOverworldPalette_EnamorusIncarnate[] = INCBIN_U16("graphics/pokemon/enamorus/overworld_normal.gbapal");
-#define gOverworldPalette_EnamorusTherian gOverworldPalette_EnamorusTherian
-const u16 gOverworldPalette_EnamorusTherian[] = INCBIN_U16("graphics/pokemon/enamorus/therian/overworld_normal.gbapal");
-#define gOverworldPalette_Escavalier gOverworldPalette_Escavalier
-const u16 gOverworldPalette_Escavalier[] = INCBIN_U16("graphics/pokemon/escavalier/overworld_normal.gbapal");
-#define gOverworldPalette_Espathra gOverworldPalette_Espathra
-const u16 gOverworldPalette_Espathra[] = INCBIN_U16("graphics/pokemon/espathra/overworld_normal.gbapal");
-#define gOverworldPalette_Espurr gOverworldPalette_Espurr
-const u16 gOverworldPalette_Espurr[] = INCBIN_U16("graphics/pokemon/espurr/overworld_normal.gbapal");
-#define gOverworldPalette_Eternatus gOverworldPalette_Eternatus
-const u16 gOverworldPalette_Eternatus[] = INCBIN_U16("graphics/pokemon/eternatus/overworld_normal.gbapal");
-#define gOverworldPalette_Excadrill gOverworldPalette_Excadrill
-const u16 gOverworldPalette_Excadrill[] = INCBIN_U16("graphics/pokemon/excadrill/overworld_normal.gbapal");
-#define gOverworldPalette_ExeggutorAlola gOverworldPalette_ExeggutorAlola
-const u16 gOverworldPalette_ExeggutorAlola[] = INCBIN_U16("graphics/pokemon/exeggutor/alola/overworld_normal.gbapal");
-#define gOverworldPalette_Falinks gOverworldPalette_Falinks
-const u16 gOverworldPalette_Falinks[] = INCBIN_U16("graphics/pokemon/falinks/overworld_normal.gbapal");
-#define gOverworldPalette_FarfetchdGalar gOverworldPalette_FarfetchdGalar
-const u16 gOverworldPalette_FarfetchdGalar[] = INCBIN_U16("graphics/pokemon/farfetchd/galar/overworld_normal.gbapal");
-#define gOverworldPalette_Farigiraf gOverworldPalette_Farigiraf
-const u16 gOverworldPalette_Farigiraf[] = INCBIN_U16("graphics/pokemon/farigiraf/overworld_normal.gbapal");
-#define gOverworldPalette_Fennekin gOverworldPalette_Fennekin
-const u16 gOverworldPalette_Fennekin[] = INCBIN_U16("graphics/pokemon/fennekin/overworld_normal.gbapal");
-#define gOverworldPalette_Ferroseed gOverworldPalette_Ferroseed
-const u16 gOverworldPalette_Ferroseed[] = INCBIN_U16("graphics/pokemon/ferroseed/overworld_normal.gbapal");
-#define gOverworldPalette_Ferrothorn gOverworldPalette_Ferrothorn
-const u16 gOverworldPalette_Ferrothorn[] = INCBIN_U16("graphics/pokemon/ferrothorn/overworld_normal.gbapal");
-#define gOverworldPalette_Fezandipiti gOverworldPalette_Fezandipiti
-const u16 gOverworldPalette_Fezandipiti[] = INCBIN_U16("graphics/pokemon/fezandipiti/overworld_normal.gbapal");
-#define gOverworldPalette_Fidough gOverworldPalette_Fidough
-const u16 gOverworldPalette_Fidough[] = INCBIN_U16("graphics/pokemon/fidough/overworld_normal.gbapal");
-#define gOverworldPalette_Finizen gOverworldPalette_Finizen
-const u16 gOverworldPalette_Finizen[] = INCBIN_U16("graphics/pokemon/finizen/overworld_normal.gbapal");
-#define gOverworldPalette_Finneon gOverworldPalette_Finneon
-const u16 gOverworldPalette_Finneon[] = INCBIN_U16("graphics/pokemon/finneon/overworld_normal.gbapal");
-#define gOverworldPalette_Flamigo gOverworldPalette_Flamigo
-const u16 gOverworldPalette_Flamigo[] = INCBIN_U16("graphics/pokemon/flamigo/overworld_normal.gbapal");
-#define gOverworldPalette_Flapple gOverworldPalette_Flapple
-const u16 gOverworldPalette_Flapple[] = INCBIN_U16("graphics/pokemon/flapple/overworld_normal.gbapal");
-#define gOverworldPalette_Flittle gOverworldPalette_Flittle
-const u16 gOverworldPalette_Flittle[] = INCBIN_U16("graphics/pokemon/flittle/overworld_normal.gbapal");
-#define gOverworldPalette_Floatzel gOverworldPalette_Floatzel
-const u16 gOverworldPalette_Floatzel[] = INCBIN_U16("graphics/pokemon/floatzel/overworld_normal.gbapal");
-#define gOverworldPalette_Floragato gOverworldPalette_Floragato
-const u16 gOverworldPalette_Floragato[] = INCBIN_U16("graphics/pokemon/floragato/overworld_normal.gbapal");
-#define gOverworldPalette_FlutterMane gOverworldPalette_FlutterMane
-const u16 gOverworldPalette_FlutterMane[] = INCBIN_U16("graphics/pokemon/flutter_mane/overworld_normal.gbapal");
-#define gOverworldPalette_Fomantis gOverworldPalette_Fomantis
-const u16 gOverworldPalette_Fomantis[] = INCBIN_U16("graphics/pokemon/fomantis/overworld_normal.gbapal");
-#define gOverworldPalette_Foongus gOverworldPalette_Foongus
-const u16 gOverworldPalette_Foongus[] = INCBIN_U16("graphics/pokemon/foongus/overworld_normal.gbapal");
-#define gOverworldPalette_Fraxure gOverworldPalette_Fraxure
-const u16 gOverworldPalette_Fraxure[] = INCBIN_U16("graphics/pokemon/fraxure/overworld_normal.gbapal");
-#define gOverworldPalette_Frigibax gOverworldPalette_Frigibax
-const u16 gOverworldPalette_Frigibax[] = INCBIN_U16("graphics/pokemon/frigibax/overworld_normal.gbapal");
-#define gOverworldPalette_Frillish gOverworldPalette_Frillish
-const u16 gOverworldPalette_Frillish[] = INCBIN_U16("graphics/pokemon/frillish/overworld_normal.gbapal");
-#define gOverworldPalette_FrillishF gOverworldPalette_FrillishF
-const u16 gOverworldPalette_FrillishF[] = INCBIN_U16("graphics/pokemon/frillish/overworld_normalf.gbapal");
-#define gOverworldPalette_Froakie gOverworldPalette_Froakie
-const u16 gOverworldPalette_Froakie[] = INCBIN_U16("graphics/pokemon/froakie/overworld_normal.gbapal");
-#define gOverworldPalette_Frogadier gOverworldPalette_Frogadier
-const u16 gOverworldPalette_Frogadier[] = INCBIN_U16("graphics/pokemon/frogadier/overworld_normal.gbapal");
-#define gOverworldPalette_Froslass gOverworldPalette_Froslass
-const u16 gOverworldPalette_Froslass[] = INCBIN_U16("graphics/pokemon/froslass/overworld_normal.gbapal");
-#define gOverworldPalette_Frosmoth gOverworldPalette_Frosmoth
-const u16 gOverworldPalette_Frosmoth[] = INCBIN_U16("graphics/pokemon/frosmoth/overworld_normal.gbapal");
-#define gOverworldPalette_Fuecoco gOverworldPalette_Fuecoco
-const u16 gOverworldPalette_Fuecoco[] = INCBIN_U16("graphics/pokemon/fuecoco/overworld_normal.gbapal");
-#define gOverworldPalette_Gabite gOverworldPalette_Gabite
-const u16 gOverworldPalette_Gabite[] = INCBIN_U16("graphics/pokemon/gabite/overworld_normal.gbapal");
-#define gOverworldPalette_Gallade gOverworldPalette_Gallade
-const u16 gOverworldPalette_Gallade[] = INCBIN_U16("graphics/pokemon/gallade/overworld_normal.gbapal");
-#define gOverworldPalette_Galvantula gOverworldPalette_Galvantula
-const u16 gOverworldPalette_Galvantula[] = INCBIN_U16("graphics/pokemon/galvantula/overworld_normal.gbapal");
-#define gOverworldPalette_Garbodor gOverworldPalette_Garbodor
-extern const u16 gOverworldPalette_Garbodor[16] __attribute__((alias("gOverworldPalette_GarbodorMega")));
-#define gOverworldPalette_Garchomp gOverworldPalette_Garchomp
-const u16 gOverworldPalette_Garchomp[] = INCBIN_U16("graphics/pokemon/garchomp/overworld_normal.gbapal");
-#define gOverworldPalette_Garganacl gOverworldPalette_Garganacl
-const u16 gOverworldPalette_Garganacl[] = INCBIN_U16("graphics/pokemon/garganacl/overworld_normal.gbapal");
-#define gOverworldPalette_GastrodonEast gOverworldPalette_GastrodonEast
-const u16 gOverworldPalette_GastrodonEast[] = INCBIN_U16("graphics/pokemon/gastrodon/east/overworld_normal.gbapal");
-#define gOverworldPalette_GastrodonWestSea gOverworldPalette_GastrodonWestSea
-const u16 gOverworldPalette_GastrodonWestSea[] = INCBIN_U16("graphics/pokemon/gastrodon/overworld_normal.gbapal");
-#define gOverworldPalette_Genesect gOverworldPalette_Genesect
-const u16 gOverworldPalette_Genesect[] = INCBIN_U16("graphics/pokemon/genesect/overworld_normal.gbapal");
-#define gOverworldPalette_GeodudeAlola gOverworldPalette_GeodudeAlola
-const u16 gOverworldPalette_GeodudeAlola[] = INCBIN_U16("graphics/pokemon/geodude/alola/overworld_normal.gbapal");
-#define gOverworldPalette_Gholdengo gOverworldPalette_Gholdengo
-const u16 gOverworldPalette_Gholdengo[] = INCBIN_U16("graphics/pokemon/gholdengo/overworld_normal.gbapal");
-#define gOverworldPalette_Gible gOverworldPalette_Gible
-const u16 gOverworldPalette_Gible[] = INCBIN_U16("graphics/pokemon/gible/overworld_normal.gbapal");
-#define gOverworldPalette_Gigalith gOverworldPalette_Gigalith
-const u16 gOverworldPalette_Gigalith[] = INCBIN_U16("graphics/pokemon/gigalith/overworld_normal.gbapal");
-#define gOverworldPalette_GimmighoulChest gOverworldPalette_GimmighoulChest
-const u16 gOverworldPalette_GimmighoulChest[] = INCBIN_U16("graphics/pokemon/gimmighoul/overworld_normal.gbapal");
-#define gOverworldPalette_GiratinaAltered gOverworldPalette_GiratinaAltered
-const u16 gOverworldPalette_GiratinaAltered[] = INCBIN_U16("graphics/pokemon/giratina/overworld_normal.gbapal");
-#define gOverworldPalette_GiratinaOrigin gOverworldPalette_GiratinaOrigin
-const u16 gOverworldPalette_GiratinaOrigin[] = INCBIN_U16("graphics/pokemon/giratina/origin/overworld_normal.gbapal");
-#define gOverworldPalette_Glaceon gOverworldPalette_Glaceon
-const u16 gOverworldPalette_Glaceon[] = INCBIN_U16("graphics/pokemon/glaceon/overworld_normal.gbapal");
-#define gOverworldPalette_Glameow gOverworldPalette_Glameow
-const u16 gOverworldPalette_Glameow[] = INCBIN_U16("graphics/pokemon/glameow/overworld_normal.gbapal");
-#define gOverworldPalette_Glastrier gOverworldPalette_Glastrier
-const u16 gOverworldPalette_Glastrier[] = INCBIN_U16("graphics/pokemon/glastrier/overworld_normal.gbapal");
-#define gOverworldPalette_Glimmet gOverworldPalette_Glimmet
-const u16 gOverworldPalette_Glimmet[] = INCBIN_U16("graphics/pokemon/glimmet/overworld_normal.gbapal");
-#define gOverworldPalette_Glimmora gOverworldPalette_Glimmora
-const u16 gOverworldPalette_Glimmora[] = INCBIN_U16("graphics/pokemon/glimmora/overworld_normal.gbapal");
-#define gOverworldPalette_Gliscor gOverworldPalette_Gliscor
-const u16 gOverworldPalette_Gliscor[] = INCBIN_U16("graphics/pokemon/gliscor/overworld_normal.gbapal");
-#define gOverworldPalette_Gogoat gOverworldPalette_Gogoat
-const u16 gOverworldPalette_Gogoat[] = INCBIN_U16("graphics/pokemon/gogoat/overworld_normal.gbapal");
-#define gOverworldPalette_GolemAlola gOverworldPalette_GolemAlola
-const u16 gOverworldPalette_GolemAlola[] = INCBIN_U16("graphics/pokemon/golem/alola/overworld_normal.gbapal");
-#define gOverworldPalette_Golett gOverworldPalette_Golett
-const u16 gOverworldPalette_Golett[] = INCBIN_U16("graphics/pokemon/golett/overworld_normal.gbapal");
-#define gOverworldPalette_Golisopod gOverworldPalette_Golisopod
-const u16 gOverworldPalette_Golisopod[] = INCBIN_U16("graphics/pokemon/golisopod/overworld_normal.gbapal");
-#define gOverworldPalette_Golurk gOverworldPalette_Golurk
-const u16 gOverworldPalette_Golurk[] = INCBIN_U16("graphics/pokemon/golurk/overworld_normal.gbapal");
-#define gOverworldPalette_Goodra gOverworldPalette_Goodra
-const u16 gOverworldPalette_Goodra[] = INCBIN_U16("graphics/pokemon/goodra/overworld_normal.gbapal");
-#define gOverworldPalette_GoodraHisui gOverworldPalette_GoodraHisui
-const u16 gOverworldPalette_GoodraHisui[] = INCBIN_U16("graphics/pokemon/goodra/hisui/overworld_normal.gbapal");
-#define gOverworldPalette_Goomy gOverworldPalette_Goomy
-const u16 gOverworldPalette_Goomy[] = INCBIN_U16("graphics/pokemon/goomy/overworld_normal.gbapal");
-#define gOverworldPalette_Gossifleur gOverworldPalette_Gossifleur
-const u16 gOverworldPalette_Gossifleur[] = INCBIN_U16("graphics/pokemon/gossifleur/overworld_normal.gbapal");
-#define gOverworldPalette_Gothita gOverworldPalette_Gothita
-const u16 gOverworldPalette_Gothita[] = INCBIN_U16("graphics/pokemon/gothita/overworld_normal.gbapal");
-#define gOverworldPalette_Gothitelle gOverworldPalette_Gothitelle
-const u16 gOverworldPalette_Gothitelle[] = INCBIN_U16("graphics/pokemon/gothitelle/overworld_normal.gbapal");
-#define gOverworldPalette_Gothorita gOverworldPalette_Gothorita
-const u16 gOverworldPalette_Gothorita[] = INCBIN_U16("graphics/pokemon/gothorita/overworld_normal.gbapal");
-#define gOverworldPalette_GougingFire gOverworldPalette_GougingFire
-const u16 gOverworldPalette_GougingFire[] = INCBIN_U16("graphics/pokemon/gouging_fire/overworld_normal.gbapal");
-#define gOverworldPalette_Gourgeist gOverworldPalette_Gourgeist
-const u16 gOverworldPalette_Gourgeist[] = INCBIN_U16("graphics/pokemon/gourgeist/overworld_normal.gbapal");
-#define gOverworldPalette_Grafaiai gOverworldPalette_Grafaiai
-const u16 gOverworldPalette_Grafaiai[] = INCBIN_U16("graphics/pokemon/grafaiai/overworld_normal.gbapal");
-#define gOverworldPalette_Grapploct gOverworldPalette_Grapploct
-const u16 gOverworldPalette_Grapploct[] = INCBIN_U16("graphics/pokemon/grapploct/overworld_normal.gbapal");
-#define gOverworldPalette_GravelerAlola gOverworldPalette_GravelerAlola
-const u16 gOverworldPalette_GravelerAlola[] = INCBIN_U16("graphics/pokemon/graveler/alola/overworld_normal.gbapal");
-#define gOverworldPalette_GreatTusk gOverworldPalette_GreatTusk
-const u16 gOverworldPalette_GreatTusk[] = INCBIN_U16("graphics/pokemon/great_tusk/overworld_normal.gbapal");
-#define gOverworldPalette_Greavard gOverworldPalette_Greavard
-const u16 gOverworldPalette_Greavard[] = INCBIN_U16("graphics/pokemon/greavard/overworld_normal.gbapal");
-#define gOverworldPalette_Greedent gOverworldPalette_Greedent
-const u16 gOverworldPalette_Greedent[] = INCBIN_U16("graphics/pokemon/greedent/overworld_normal.gbapal");
-#define gOverworldPalette_Greninja gOverworldPalette_Greninja
-extern const u16 gOverworldPalette_Greninja[16] __attribute__((alias("gOverworldPalette_GreninjaMega")));
-#define gOverworldPalette_GrimerAlola gOverworldPalette_GrimerAlola
-const u16 gOverworldPalette_GrimerAlola[] = INCBIN_U16("graphics/pokemon/grimer/alola/overworld_normal.gbapal");
-#define gOverworldPalette_Grimmsnarl gOverworldPalette_Grimmsnarl
-const u16 gOverworldPalette_Grimmsnarl[] = INCBIN_U16("graphics/pokemon/grimmsnarl/overworld_normal.gbapal");
-#define gOverworldPalette_Grookey gOverworldPalette_Grookey
-const u16 gOverworldPalette_Grookey[] = INCBIN_U16("graphics/pokemon/grookey/overworld_normal.gbapal");
-#define gOverworldPalette_Grotle gOverworldPalette_Grotle
-const u16 gOverworldPalette_Grotle[] = INCBIN_U16("graphics/pokemon/grotle/overworld_normal.gbapal");
-#define gOverworldPalette_GroudonPrimal gOverworldPalette_GroudonPrimal
-const u16 gOverworldPalette_GroudonPrimal[] = INCBIN_U16("graphics/pokemon/groudon/primal/overworld_normal.gbapal");
-#define gOverworldPalette_GrowlitheHisui gOverworldPalette_GrowlitheHisui
-const u16 gOverworldPalette_GrowlitheHisui[] = INCBIN_U16("graphics/pokemon/growlithe/hisui/overworld_normal.gbapal");
-#define gOverworldPalette_Grubbin gOverworldPalette_Grubbin
-const u16 gOverworldPalette_Grubbin[] = INCBIN_U16("graphics/pokemon/grubbin/overworld_normal.gbapal");
-#define gOverworldPalette_Gumshoos gOverworldPalette_Gumshoos
-const u16 gOverworldPalette_Gumshoos[] = INCBIN_U16("graphics/pokemon/gumshoos/overworld_normal.gbapal");
-#define gOverworldPalette_Gurdurr gOverworldPalette_Gurdurr
-const u16 gOverworldPalette_Gurdurr[] = INCBIN_U16("graphics/pokemon/gurdurr/overworld_normal.gbapal");
-#define gOverworldPalette_Guzzlord gOverworldPalette_Guzzlord
-const u16 gOverworldPalette_Guzzlord[] = INCBIN_U16("graphics/pokemon/guzzlord/overworld_normal.gbapal");
-#define gOverworldPalette_HakamoO gOverworldPalette_HakamoO
-const u16 gOverworldPalette_HakamoO[] = INCBIN_U16("graphics/pokemon/hakamo_o/overworld_normal.gbapal");
-#define gOverworldPalette_Happiny gOverworldPalette_Happiny
-const u16 gOverworldPalette_Happiny[] = INCBIN_U16("graphics/pokemon/happiny/overworld_normal.gbapal");
-#define gOverworldPalette_Hatenna gOverworldPalette_Hatenna
-const u16 gOverworldPalette_Hatenna[] = INCBIN_U16("graphics/pokemon/hatenna/overworld_normal.gbapal");
-#define gOverworldPalette_Hatterene gOverworldPalette_Hatterene
-const u16 gOverworldPalette_Hatterene[] = INCBIN_U16("graphics/pokemon/hatterene/overworld_normal.gbapal");
-#define gOverworldPalette_Hattrem gOverworldPalette_Hattrem
-const u16 gOverworldPalette_Hattrem[] = INCBIN_U16("graphics/pokemon/hattrem/overworld_normal.gbapal");
-#define gOverworldPalette_Hawlucha gOverworldPalette_Hawlucha
-const u16 gOverworldPalette_Hawlucha[] = INCBIN_U16("graphics/pokemon/hawlucha/overworld_normal.gbapal");
-#define gOverworldPalette_Haxorus gOverworldPalette_Haxorus
-const u16 gOverworldPalette_Haxorus[] = INCBIN_U16("graphics/pokemon/haxorus/overworld_normal.gbapal");
-#define gOverworldPalette_Heatmor gOverworldPalette_Heatmor
-const u16 gOverworldPalette_Heatmor[] = INCBIN_U16("graphics/pokemon/heatmor/overworld_normal.gbapal");
-#define gOverworldPalette_Heatran gOverworldPalette_Heatran
-const u16 gOverworldPalette_Heatran[] = INCBIN_U16("graphics/pokemon/heatran/overworld_normal.gbapal");
-#define gOverworldPalette_Heliolisk gOverworldPalette_Heliolisk
-const u16 gOverworldPalette_Heliolisk[] = INCBIN_U16("graphics/pokemon/heliolisk/overworld_normal.gbapal");
-#define gOverworldPalette_Helioptile gOverworldPalette_Helioptile
-const u16 gOverworldPalette_Helioptile[] = INCBIN_U16("graphics/pokemon/helioptile/overworld_normal.gbapal");
-#define gOverworldPalette_Herdier gOverworldPalette_Herdier
-const u16 gOverworldPalette_Herdier[] = INCBIN_U16("graphics/pokemon/herdier/overworld_normal.gbapal");
-#define gOverworldPalette_Hippopotas gOverworldPalette_Hippopotas
-const u16 gOverworldPalette_Hippopotas[] = INCBIN_U16("graphics/pokemon/hippopotas/overworld_normal.gbapal");
-#define gOverworldPalette_Hippowdon gOverworldPalette_Hippowdon
-const u16 gOverworldPalette_Hippowdon[] = INCBIN_U16("graphics/pokemon/hippowdon/overworld_normal.gbapal");
-#define gOverworldPalette_HippowdonF gOverworldPalette_HippowdonF
-const u16 gOverworldPalette_HippowdonF[] = INCBIN_U16("graphics/pokemon/hippowdon/overworld_normalf.gbapal");
-#define gOverworldPalette_Honchkrow gOverworldPalette_Honchkrow
-const u16 gOverworldPalette_Honchkrow[] = INCBIN_U16("graphics/pokemon/honchkrow/overworld_normal.gbapal");
-#define gOverworldPalette_Honedge gOverworldPalette_Honedge
-const u16 gOverworldPalette_Honedge[] = INCBIN_U16("graphics/pokemon/honedge/overworld_normal.gbapal");
-#define gOverworldPalette_HoopaConfined gOverworldPalette_HoopaConfined
-const u16 gOverworldPalette_HoopaConfined[] = INCBIN_U16("graphics/pokemon/hoopa/overworld_normal.gbapal");
-#define gOverworldPalette_HoopaUnbound gOverworldPalette_HoopaUnbound
-const u16 gOverworldPalette_HoopaUnbound[] = INCBIN_U16("graphics/pokemon/hoopa/unbound/overworld_normal.gbapal");
-#define gOverworldPalette_Houndstone gOverworldPalette_Houndstone
-const u16 gOverworldPalette_Houndstone[] = INCBIN_U16("graphics/pokemon/houndstone/overworld_normal.gbapal");
-#define gOverworldPalette_Hydrapple gOverworldPalette_Hydrapple
-const u16 gOverworldPalette_Hydrapple[] = INCBIN_U16("graphics/pokemon/hydrapple/overworld_normal.gbapal");
-#define gOverworldPalette_Hydreigon gOverworldPalette_Hydreigon
-const u16 gOverworldPalette_Hydreigon[] = INCBIN_U16("graphics/pokemon/hydreigon/overworld_normal.gbapal");
-#define gOverworldPalette_Impidimp gOverworldPalette_Impidimp
-const u16 gOverworldPalette_Impidimp[] = INCBIN_U16("graphics/pokemon/impidimp/overworld_normal.gbapal");
-#define gOverworldPalette_Incineroar gOverworldPalette_Incineroar
-extern const u16 gOverworldPalette_Incineroar[16] __attribute__((alias("gOverworldPalette_IncineroarMega")));
-#define gOverworldPalette_IndeedeeF gOverworldPalette_IndeedeeF
-const u16 gOverworldPalette_IndeedeeF[] = INCBIN_U16("graphics/pokemon/indeedee/f/overworld_normal.gbapal");
-#define gOverworldPalette_IndeedeeM gOverworldPalette_IndeedeeM
-const u16 gOverworldPalette_IndeedeeM[] = INCBIN_U16("graphics/pokemon/indeedee/overworld_normal.gbapal");
-#define gOverworldPalette_Infernape gOverworldPalette_Infernape
-extern const u16 gOverworldPalette_Infernape[16] __attribute__((alias("gOverworldPalette_InfernapeMega")));
-#define gOverworldPalette_Inkay gOverworldPalette_Inkay
-const u16 gOverworldPalette_Inkay[] = INCBIN_U16("graphics/pokemon/inkay/overworld_normal.gbapal");
-#define gOverworldPalette_Inteleon gOverworldPalette_Inteleon
-const u16 gOverworldPalette_Inteleon[] = INCBIN_U16("graphics/pokemon/inteleon/overworld_normal.gbapal");
-#define gOverworldPalette_IronBoulder gOverworldPalette_IronBoulder
-const u16 gOverworldPalette_IronBoulder[] = INCBIN_U16("graphics/pokemon/iron_boulder/overworld_normal.gbapal");
-#define gOverworldPalette_IronBundle gOverworldPalette_IronBundle
-const u16 gOverworldPalette_IronBundle[] = INCBIN_U16("graphics/pokemon/iron_bundle/overworld_normal.gbapal");
-#define gOverworldPalette_IronCrown gOverworldPalette_IronCrown
-const u16 gOverworldPalette_IronCrown[] = INCBIN_U16("graphics/pokemon/iron_crown/overworld_normal.gbapal");
-#define gOverworldPalette_IronHands gOverworldPalette_IronHands
-const u16 gOverworldPalette_IronHands[] = INCBIN_U16("graphics/pokemon/iron_hands/overworld_normal.gbapal");
-#define gOverworldPalette_IronJugulis gOverworldPalette_IronJugulis
-const u16 gOverworldPalette_IronJugulis[] = INCBIN_U16("graphics/pokemon/iron_jugulis/overworld_normal.gbapal");
-#define gOverworldPalette_IronLeaves gOverworldPalette_IronLeaves
-const u16 gOverworldPalette_IronLeaves[] = INCBIN_U16("graphics/pokemon/iron_leaves/overworld_normal.gbapal");
-#define gOverworldPalette_IronMoth gOverworldPalette_IronMoth
-const u16 gOverworldPalette_IronMoth[] = INCBIN_U16("graphics/pokemon/iron_moth/overworld_normal.gbapal");
-#define gOverworldPalette_IronThorns gOverworldPalette_IronThorns
-const u16 gOverworldPalette_IronThorns[] = INCBIN_U16("graphics/pokemon/iron_thorns/overworld_normal.gbapal");
-#define gOverworldPalette_IronTreads gOverworldPalette_IronTreads
-const u16 gOverworldPalette_IronTreads[] = INCBIN_U16("graphics/pokemon/iron_treads/overworld_normal.gbapal");
-#define gOverworldPalette_IronValiant gOverworldPalette_IronValiant
-const u16 gOverworldPalette_IronValiant[] = INCBIN_U16("graphics/pokemon/iron_valiant/overworld_normal.gbapal");
-#define gOverworldPalette_JangmoO gOverworldPalette_JangmoO
-const u16 gOverworldPalette_JangmoO[] = INCBIN_U16("graphics/pokemon/jangmo_o/overworld_normal.gbapal");
-#define gOverworldPalette_Jellicent gOverworldPalette_Jellicent
-const u16 gOverworldPalette_Jellicent[] = INCBIN_U16("graphics/pokemon/jellicent/overworld_normal.gbapal");
-#define gOverworldPalette_JellicentF gOverworldPalette_JellicentF
-const u16 gOverworldPalette_JellicentF[] = INCBIN_U16("graphics/pokemon/jellicent/overworld_normalf.gbapal");
-#define gOverworldPalette_Joltik gOverworldPalette_Joltik
-const u16 gOverworldPalette_Joltik[] = INCBIN_U16("graphics/pokemon/joltik/overworld_normal.gbapal");
-#define gOverworldPalette_Karrablast gOverworldPalette_Karrablast
-const u16 gOverworldPalette_Karrablast[] = INCBIN_U16("graphics/pokemon/karrablast/overworld_normal.gbapal");
-#define gOverworldPalette_Kartana gOverworldPalette_Kartana
-const u16 gOverworldPalette_Kartana[] = INCBIN_U16("graphics/pokemon/kartana/overworld_normal.gbapal");
-#define gOverworldPalette_KeldeoOrdinary gOverworldPalette_KeldeoOrdinary
-const u16 gOverworldPalette_KeldeoOrdinary[] = INCBIN_U16("graphics/pokemon/keldeo/overworld_normal.gbapal");
-#define gOverworldPalette_Kilowattrel gOverworldPalette_Kilowattrel
-const u16 gOverworldPalette_Kilowattrel[] = INCBIN_U16("graphics/pokemon/kilowattrel/overworld_normal.gbapal");
-#define gOverworldPalette_Kingambit gOverworldPalette_Kingambit
-const u16 gOverworldPalette_Kingambit[] = INCBIN_U16("graphics/pokemon/kingambit/overworld_normal.gbapal");
-#define gOverworldPalette_Klang gOverworldPalette_Klang
-const u16 gOverworldPalette_Klang[] = INCBIN_U16("graphics/pokemon/klang/overworld_normal.gbapal");
-#define gOverworldPalette_Klawf gOverworldPalette_Klawf
-const u16 gOverworldPalette_Klawf[] = INCBIN_U16("graphics/pokemon/klawf/overworld_normal.gbapal");
-#define gOverworldPalette_Kleavor gOverworldPalette_Kleavor
-const u16 gOverworldPalette_Kleavor[] = INCBIN_U16("graphics/pokemon/kleavor/overworld_normal.gbapal");
-#define gOverworldPalette_Klefki gOverworldPalette_Klefki
-const u16 gOverworldPalette_Klefki[] = INCBIN_U16("graphics/pokemon/klefki/overworld_normal.gbapal");
-#define gOverworldPalette_Klink gOverworldPalette_Klink
-const u16 gOverworldPalette_Klink[] = INCBIN_U16("graphics/pokemon/klink/overworld_normal.gbapal");
-#define gOverworldPalette_Klinklang gOverworldPalette_Klinklang
-extern const u16 gOverworldPalette_Klinklang[16] __attribute__((alias("gOverworldPalette_KlinklangMega")));
-#define gOverworldPalette_Komala gOverworldPalette_Komala
-const u16 gOverworldPalette_Komala[] = INCBIN_U16("graphics/pokemon/komala/overworld_normal.gbapal");
-#define gOverworldPalette_KommoO gOverworldPalette_KommoO
-const u16 gOverworldPalette_KommoO[] = INCBIN_U16("graphics/pokemon/kommo_o/overworld_normal.gbapal");
-#define gOverworldPalette_Koraidon gOverworldPalette_Koraidon
-const u16 gOverworldPalette_Koraidon[] = INCBIN_U16("graphics/pokemon/koraidon/overworld_normal.gbapal");
-#define gOverworldPalette_Kricketot gOverworldPalette_Kricketot
-const u16 gOverworldPalette_Kricketot[] = INCBIN_U16("graphics/pokemon/kricketot/overworld_normal.gbapal");
-#define gOverworldPalette_Kricketune gOverworldPalette_Kricketune
-const u16 gOverworldPalette_Kricketune[] = INCBIN_U16("graphics/pokemon/kricketune/overworld_normal.gbapal");
-#define gOverworldPalette_Krokorok gOverworldPalette_Krokorok
-const u16 gOverworldPalette_Krokorok[] = INCBIN_U16("graphics/pokemon/krokorok/overworld_normal.gbapal");
-#define gOverworldPalette_Krookodile gOverworldPalette_Krookodile
-const u16 gOverworldPalette_Krookodile[] = INCBIN_U16("graphics/pokemon/krookodile/overworld_normal.gbapal");
-#define gOverworldPalette_Kubfu gOverworldPalette_Kubfu
-const u16 gOverworldPalette_Kubfu[] = INCBIN_U16("graphics/pokemon/kubfu/overworld_normal.gbapal");
-#define gOverworldPalette_KyogrePrimal gOverworldPalette_KyogrePrimal
-const u16 gOverworldPalette_KyogrePrimal[] = INCBIN_U16("graphics/pokemon/kyogre/primal/overworld_normal.gbapal");
-#define gOverworldPalette_Kyurem gOverworldPalette_Kyurem
-const u16 gOverworldPalette_Kyurem[] = INCBIN_U16("graphics/pokemon/kyurem/overworld_normal.gbapal");
-#define gOverworldPalette_KyuremBlack gOverworldPalette_KyuremBlack
-const u16 gOverworldPalette_KyuremBlack[] = INCBIN_U16("graphics/pokemon/kyurem/black/overworld_normal.gbapal");
-#define gOverworldPalette_KyuremWhite gOverworldPalette_KyuremWhite
-const u16 gOverworldPalette_KyuremWhite[] = INCBIN_U16("graphics/pokemon/kyurem/white/overworld_normal.gbapal");
-#define gOverworldPalette_Lampent gOverworldPalette_Lampent
-const u16 gOverworldPalette_Lampent[] = INCBIN_U16("graphics/pokemon/lampent/overworld_normal.gbapal");
-#define gOverworldPalette_LandorusIncarnate gOverworldPalette_LandorusIncarnate
-const u16 gOverworldPalette_LandorusIncarnate[] = INCBIN_U16("graphics/pokemon/landorus/overworld_normal.gbapal");
-#define gOverworldPalette_LandorusTherian gOverworldPalette_LandorusTherian
-const u16 gOverworldPalette_LandorusTherian[] = INCBIN_U16("graphics/pokemon/landorus/therian/overworld_normal.gbapal");
-#define gOverworldPalette_Larvesta gOverworldPalette_Larvesta
-const u16 gOverworldPalette_Larvesta[] = INCBIN_U16("graphics/pokemon/larvesta/overworld_normal.gbapal");
-#define gOverworldPalette_Leafeon gOverworldPalette_Leafeon
-const u16 gOverworldPalette_Leafeon[] = INCBIN_U16("graphics/pokemon/leafeon/overworld_normal.gbapal");
-#define gOverworldPalette_Leavanny gOverworldPalette_Leavanny
-const u16 gOverworldPalette_Leavanny[] = INCBIN_U16("graphics/pokemon/leavanny/overworld_normal.gbapal");
-#define gOverworldPalette_Lechonk gOverworldPalette_Lechonk
-const u16 gOverworldPalette_Lechonk[] = INCBIN_U16("graphics/pokemon/lechonk/overworld_normal.gbapal");
-#define gOverworldPalette_Lickilicky gOverworldPalette_Lickilicky
-const u16 gOverworldPalette_Lickilicky[] = INCBIN_U16("graphics/pokemon/lickilicky/overworld_normal.gbapal");
-#define gOverworldPalette_Liepard gOverworldPalette_Liepard
-const u16 gOverworldPalette_Liepard[] = INCBIN_U16("graphics/pokemon/liepard/overworld_normal.gbapal");
-#define gOverworldPalette_Lilligant gOverworldPalette_Lilligant
-const u16 gOverworldPalette_Lilligant[] = INCBIN_U16("graphics/pokemon/lilligant/overworld_normal.gbapal");
-#define gOverworldPalette_LilligantHisui gOverworldPalette_LilligantHisui
-const u16 gOverworldPalette_LilligantHisui[] = INCBIN_U16("graphics/pokemon/lilligant/hisui/overworld_normal.gbapal");
-#define gOverworldPalette_Lillipup gOverworldPalette_Lillipup
-const u16 gOverworldPalette_Lillipup[] = INCBIN_U16("graphics/pokemon/lillipup/overworld_normal.gbapal");
-#define gOverworldPalette_LinooneGalar gOverworldPalette_LinooneGalar
-const u16 gOverworldPalette_LinooneGalar[] = INCBIN_U16("graphics/pokemon/linoone/galar/overworld_normal.gbapal");
-#define gOverworldPalette_Litleo gOverworldPalette_Litleo
-const u16 gOverworldPalette_Litleo[] = INCBIN_U16("graphics/pokemon/litleo/overworld_normal.gbapal");
-#define gOverworldPalette_Litten gOverworldPalette_Litten
-const u16 gOverworldPalette_Litten[] = INCBIN_U16("graphics/pokemon/litten/overworld_normal.gbapal");
-#define gOverworldPalette_Litwick gOverworldPalette_Litwick
-const u16 gOverworldPalette_Litwick[] = INCBIN_U16("graphics/pokemon/litwick/overworld_normal.gbapal");
-#define gOverworldPalette_Lokix gOverworldPalette_Lokix
-const u16 gOverworldPalette_Lokix[] = INCBIN_U16("graphics/pokemon/lokix/overworld_normal.gbapal");
-#define gOverworldPalette_Lopunny gOverworldPalette_Lopunny
-const u16 gOverworldPalette_Lopunny[] = INCBIN_U16("graphics/pokemon/lopunny/overworld_normal.gbapal");
-#define gOverworldPalette_Lucario gOverworldPalette_Lucario
-const u16 gOverworldPalette_Lucario[] = INCBIN_U16("graphics/pokemon/lucario/overworld_normal.gbapal");
-#define gOverworldPalette_Lumineon gOverworldPalette_Lumineon
-const u16 gOverworldPalette_Lumineon[] = INCBIN_U16("graphics/pokemon/lumineon/overworld_normal.gbapal");
-#define gOverworldPalette_Lunala gOverworldPalette_Lunala
-const u16 gOverworldPalette_Lunala[] = INCBIN_U16("graphics/pokemon/lunala/overworld_normal.gbapal");
-#define gOverworldPalette_Lurantis gOverworldPalette_Lurantis
-const u16 gOverworldPalette_Lurantis[] = INCBIN_U16("graphics/pokemon/lurantis/overworld_normal.gbapal");
-#define gOverworldPalette_Luxio gOverworldPalette_Luxio
-const u16 gOverworldPalette_Luxio[] = INCBIN_U16("graphics/pokemon/luxio/overworld_normal.gbapal");
-#define gOverworldPalette_Luxray gOverworldPalette_Luxray
-const u16 gOverworldPalette_Luxray[] = INCBIN_U16("graphics/pokemon/luxray/overworld_normal.gbapal");
-#define gOverworldPalette_LycanrocDusk gOverworldPalette_LycanrocDusk
-const u16 gOverworldPalette_LycanrocDusk[] = INCBIN_U16("graphics/pokemon/lycanroc/dusk/overworld_normal.gbapal");
-#define gOverworldPalette_LycanrocMidday gOverworldPalette_LycanrocMidday
-const u16 gOverworldPalette_LycanrocMidday[] = INCBIN_U16("graphics/pokemon/lycanroc/overworld_normal.gbapal");
-#define gOverworldPalette_LycanrocMidnight gOverworldPalette_LycanrocMidnight
-const u16 gOverworldPalette_LycanrocMidnight[] = INCBIN_U16("graphics/pokemon/lycanroc/midnight/overworld_normal.gbapal");
-#define gOverworldPalette_Mabosstiff gOverworldPalette_Mabosstiff
-const u16 gOverworldPalette_Mabosstiff[] = INCBIN_U16("graphics/pokemon/mabosstiff/overworld_normal.gbapal");
-#define gOverworldPalette_Magearna gOverworldPalette_Magearna
-const u16 gOverworldPalette_Magearna[] = INCBIN_U16("graphics/pokemon/magearna/overworld_normal.gbapal");
-#define gOverworldPalette_MagearnaOriginal gOverworldPalette_MagearnaOriginal
-const u16 gOverworldPalette_MagearnaOriginal[] = INCBIN_U16("graphics/pokemon/magearna/original_color/overworld_normal.gbapal");
-#define gOverworldPalette_Magmortar gOverworldPalette_Magmortar
-const u16 gOverworldPalette_Magmortar[] = INCBIN_U16("graphics/pokemon/magmortar/overworld_normal.gbapal");
-#define gOverworldPalette_Magnezone gOverworldPalette_Magnezone
-const u16 gOverworldPalette_Magnezone[] = INCBIN_U16("graphics/pokemon/magnezone/overworld_normal.gbapal");
-#define gOverworldPalette_Malamar gOverworldPalette_Malamar
-const u16 gOverworldPalette_Malamar[] = INCBIN_U16("graphics/pokemon/malamar/overworld_normal.gbapal");
-#define gOverworldPalette_Mamoswine gOverworldPalette_Mamoswine
-const u16 gOverworldPalette_Mamoswine[] = INCBIN_U16("graphics/pokemon/mamoswine/overworld_normal.gbapal");
-#define gOverworldPalette_Manaphy gOverworldPalette_Manaphy
-const u16 gOverworldPalette_Manaphy[] = INCBIN_U16("graphics/pokemon/manaphy/overworld_normal.gbapal");
-#define gOverworldPalette_Mandibuzz gOverworldPalette_Mandibuzz
-const u16 gOverworldPalette_Mandibuzz[] = INCBIN_U16("graphics/pokemon/mandibuzz/overworld_normal.gbapal");
-#define gOverworldPalette_Mantyke gOverworldPalette_Mantyke
-const u16 gOverworldPalette_Mantyke[] = INCBIN_U16("graphics/pokemon/mantyke/overworld_normal.gbapal");
-#define gOverworldPalette_Maractus gOverworldPalette_Maractus
-const u16 gOverworldPalette_Maractus[] = INCBIN_U16("graphics/pokemon/maractus/overworld_normal.gbapal");
-#define gOverworldPalette_Mareanie gOverworldPalette_Mareanie
-const u16 gOverworldPalette_Mareanie[] = INCBIN_U16("graphics/pokemon/mareanie/overworld_normal.gbapal");
-#define gOverworldPalette_MarowakAlola gOverworldPalette_MarowakAlola
-const u16 gOverworldPalette_MarowakAlola[] = INCBIN_U16("graphics/pokemon/marowak/alola/overworld_normal.gbapal");
-#define gOverworldPalette_Marshadow gOverworldPalette_Marshadow
-const u16 gOverworldPalette_Marshadow[] = INCBIN_U16("graphics/pokemon/marshadow/overworld_normal.gbapal");
-#define gOverworldPalette_Maschiff gOverworldPalette_Maschiff
-const u16 gOverworldPalette_Maschiff[] = INCBIN_U16("graphics/pokemon/maschiff/overworld_normal.gbapal");
-#define gOverworldPalette_MausholdFour gOverworldPalette_MausholdFour
-const u16 gOverworldPalette_MausholdFour[] = INCBIN_U16("graphics/pokemon/maushold/four/overworld_normal.gbapal");
-#define gOverworldPalette_MausholdThree gOverworldPalette_MausholdThree
-extern const __typeof__(gOverworldPalette_MausholdFour) gOverworldPalette_MausholdThree __attribute__((alias("gOverworldPalette_MausholdFour")));
-#define gOverworldPalette_Melmetal gOverworldPalette_Melmetal
-const u16 gOverworldPalette_Melmetal[] = INCBIN_U16("graphics/pokemon/melmetal/overworld_normal.gbapal");
-#define gOverworldPalette_MeloettaAria gOverworldPalette_MeloettaAria
-const u16 gOverworldPalette_MeloettaAria[] = INCBIN_U16("graphics/pokemon/meloetta/overworld_normal.gbapal");
-#define gOverworldPalette_MeloettaPirouette gOverworldPalette_MeloettaPirouette
-const u16 gOverworldPalette_MeloettaPirouette[] = INCBIN_U16("graphics/pokemon/meloetta/pirouette/overworld_normal.gbapal");
-#define gOverworldPalette_Meltan gOverworldPalette_Meltan
-const u16 gOverworldPalette_Meltan[] = INCBIN_U16("graphics/pokemon/meltan/overworld_normal.gbapal");
-#define gOverworldPalette_Meowscarada gOverworldPalette_Meowscarada
-const u16 gOverworldPalette_Meowscarada[] = INCBIN_U16("graphics/pokemon/meowscarada/overworld_normal.gbapal");
-#define gOverworldPalette_MeowsticF gOverworldPalette_MeowsticF
-const u16 gOverworldPalette_MeowsticF[] = INCBIN_U16("graphics/pokemon/meowstic/f/overworld_normal.gbapal");
-#define gOverworldPalette_MeowsticM gOverworldPalette_MeowsticM
-const u16 gOverworldPalette_MeowsticM[] = INCBIN_U16("graphics/pokemon/meowstic/overworld_normal.gbapal");
-#define gOverworldPalette_MeowthAlola gOverworldPalette_MeowthAlola
-const u16 gOverworldPalette_MeowthAlola[] = INCBIN_U16("graphics/pokemon/meowth/alola/overworld_normal.gbapal");
-#define gOverworldPalette_MeowthGalar gOverworldPalette_MeowthGalar
-const u16 gOverworldPalette_MeowthGalar[] = INCBIN_U16("graphics/pokemon/meowth/galar/overworld_normal.gbapal");
-#define gOverworldPalette_Mesprit gOverworldPalette_Mesprit
-const u16 gOverworldPalette_Mesprit[] = INCBIN_U16("graphics/pokemon/mesprit/overworld_normal.gbapal");
-#define gOverworldPalette_MewtwoMegaX gOverworldPalette_MewtwoMegaX
-const u16 gOverworldPalette_MewtwoMegaX[] = INCBIN_U16("graphics/pokemon/mewtwo/mega_x/overworld_normal.gbapal");
-#define gOverworldPalette_MewtwoMegaY gOverworldPalette_MewtwoMegaY
-const u16 gOverworldPalette_MewtwoMegaY[] = INCBIN_U16("graphics/pokemon/mewtwo/mega_y/overworld_normal.gbapal");
-#define gOverworldPalette_Mienfoo gOverworldPalette_Mienfoo
-const u16 gOverworldPalette_Mienfoo[] = INCBIN_U16("graphics/pokemon/mienfoo/overworld_normal.gbapal");
-#define gOverworldPalette_Mienshao gOverworldPalette_Mienshao
-const u16 gOverworldPalette_Mienshao[] = INCBIN_U16("graphics/pokemon/mienshao/overworld_normal.gbapal");
-#define gOverworldPalette_Milcery gOverworldPalette_Milcery
-const u16 gOverworldPalette_Milcery[] = INCBIN_U16("graphics/pokemon/milcery/overworld_normal.gbapal");
-#define gOverworldPalette_MimeJr gOverworldPalette_MimeJr
-const u16 gOverworldPalette_MimeJr[] = INCBIN_U16("graphics/pokemon/mime_jr/overworld_normal.gbapal");
-#define gOverworldPalette_MimikyuDisguised gOverworldPalette_MimikyuDisguised
-const u16 gOverworldPalette_MimikyuDisguised[] = INCBIN_U16("graphics/pokemon/mimikyu/overworld_normal.gbapal");
-#define gOverworldPalette_Minccino gOverworldPalette_Minccino
-const u16 gOverworldPalette_Minccino[] = INCBIN_U16("graphics/pokemon/minccino/overworld_normal.gbapal");
-#define gOverworldPalette_MiniorMeteor gOverworldPalette_MiniorMeteor
-const u16 gOverworldPalette_MiniorMeteor[] = INCBIN_U16("graphics/pokemon/minior/overworld_normal.gbapal");
-#define gOverworldPalette_Miraidon gOverworldPalette_Miraidon
-const u16 gOverworldPalette_Miraidon[] = INCBIN_U16("graphics/pokemon/miraidon/overworld_normal.gbapal");
-#define gOverworldPalette_Mismagius gOverworldPalette_Mismagius
-const u16 gOverworldPalette_Mismagius[] = INCBIN_U16("graphics/pokemon/mismagius/overworld_normal.gbapal");
-#define gOverworldPalette_MoltresGalar gOverworldPalette_MoltresGalar
-const u16 gOverworldPalette_MoltresGalar[] = INCBIN_U16("graphics/pokemon/moltres/galar/overworld_normal.gbapal");
-#define gOverworldPalette_Monferno gOverworldPalette_Monferno
-const u16 gOverworldPalette_Monferno[] = INCBIN_U16("graphics/pokemon/monferno/overworld_normal.gbapal");
-#define gOverworldPalette_Morelull gOverworldPalette_Morelull
-const u16 gOverworldPalette_Morelull[] = INCBIN_U16("graphics/pokemon/morelull/overworld_normal.gbapal");
-#define gOverworldPalette_Morgrem gOverworldPalette_Morgrem
-const u16 gOverworldPalette_Morgrem[] = INCBIN_U16("graphics/pokemon/morgrem/overworld_normal.gbapal");
-#define gOverworldPalette_MorpekoFullBelly gOverworldPalette_MorpekoFullBelly
-const u16 gOverworldPalette_MorpekoFullBelly[] = INCBIN_U16("graphics/pokemon/morpeko/overworld_normal.gbapal");
-#define gOverworldPalette_Mothim gOverworldPalette_Mothim
-const u16 gOverworldPalette_Mothim[] = INCBIN_U16("graphics/pokemon/mothim/overworld_normal.gbapal");
-#define gOverworldPalette_MrMimeGalar gOverworldPalette_MrMimeGalar
-const u16 gOverworldPalette_MrMimeGalar[] = INCBIN_U16("graphics/pokemon/mr_mime/galar/overworld_normal.gbapal");
-#define gOverworldPalette_MrRime gOverworldPalette_MrRime
-const u16 gOverworldPalette_MrRime[] = INCBIN_U16("graphics/pokemon/mr_rime/overworld_normal.gbapal");
-#define gOverworldPalette_Mudbray gOverworldPalette_Mudbray
-const u16 gOverworldPalette_Mudbray[] = INCBIN_U16("graphics/pokemon/mudbray/overworld_normal.gbapal");
-#define gOverworldPalette_Mudsdale gOverworldPalette_Mudsdale
-const u16 gOverworldPalette_Mudsdale[] = INCBIN_U16("graphics/pokemon/mudsdale/overworld_normal.gbapal");
-#define gOverworldPalette_MukAlola gOverworldPalette_MukAlola
-const u16 gOverworldPalette_MukAlola[] = INCBIN_U16("graphics/pokemon/muk/alola/overworld_normal.gbapal");
-#define gOverworldPalette_Munchlax gOverworldPalette_Munchlax
-const u16 gOverworldPalette_Munchlax[] = INCBIN_U16("graphics/pokemon/munchlax/overworld_normal.gbapal");
-#define gOverworldPalette_Munkidori gOverworldPalette_Munkidori
-const u16 gOverworldPalette_Munkidori[] = INCBIN_U16("graphics/pokemon/munkidori/overworld_normal.gbapal");
-#define gOverworldPalette_Munna gOverworldPalette_Munna
-const u16 gOverworldPalette_Munna[] = INCBIN_U16("graphics/pokemon/munna/overworld_normal.gbapal");
-#define gOverworldPalette_Musharna gOverworldPalette_Musharna
-const u16 gOverworldPalette_Musharna[] = INCBIN_U16("graphics/pokemon/musharna/overworld_normal.gbapal");
-#define gOverworldPalette_Nacli gOverworldPalette_Nacli
-const u16 gOverworldPalette_Nacli[] = INCBIN_U16("graphics/pokemon/nacli/overworld_normal.gbapal");
-#define gOverworldPalette_Naclstack gOverworldPalette_Naclstack
-const u16 gOverworldPalette_Naclstack[] = INCBIN_U16("graphics/pokemon/naclstack/overworld_normal.gbapal");
-#define gOverworldPalette_Naganadel gOverworldPalette_Naganadel
-const u16 gOverworldPalette_Naganadel[] = INCBIN_U16("graphics/pokemon/naganadel/overworld_normal.gbapal");
-#define gOverworldPalette_Necrozma gOverworldPalette_Necrozma
-const u16 gOverworldPalette_Necrozma[] = INCBIN_U16("graphics/pokemon/necrozma/overworld_normal.gbapal");
-#define gOverworldPalette_NecrozmaDawnWings gOverworldPalette_NecrozmaDawnWings
-const u16 gOverworldPalette_NecrozmaDawnWings[] = INCBIN_U16("graphics/pokemon/necrozma/dawn_wings/overworld_normal.gbapal");
-#define gOverworldPalette_NecrozmaDuskMane gOverworldPalette_NecrozmaDuskMane
-const u16 gOverworldPalette_NecrozmaDuskMane[] = INCBIN_U16("graphics/pokemon/necrozma/dusk_mane/overworld_normal.gbapal");
-#define gOverworldPalette_NecrozmaUltra gOverworldPalette_NecrozmaUltra
-const u16 gOverworldPalette_NecrozmaUltra[] = INCBIN_U16("graphics/pokemon/necrozma/ultra/overworld_normal.gbapal");
-#define gOverworldPalette_Nickit gOverworldPalette_Nickit
-const u16 gOverworldPalette_Nickit[] = INCBIN_U16("graphics/pokemon/nickit/overworld_normal.gbapal");
-#define gOverworldPalette_Nihilego gOverworldPalette_Nihilego
-const u16 gOverworldPalette_Nihilego[] = INCBIN_U16("graphics/pokemon/nihilego/overworld_normal.gbapal");
-#define gOverworldPalette_NinetalesAlola gOverworldPalette_NinetalesAlola
-const u16 gOverworldPalette_NinetalesAlola[] = INCBIN_U16("graphics/pokemon/ninetales/alola/overworld_normal.gbapal");
-#define gOverworldPalette_Noibat gOverworldPalette_Noibat
-const u16 gOverworldPalette_Noibat[] = INCBIN_U16("graphics/pokemon/noibat/overworld_normal.gbapal");
-#define gOverworldPalette_Noivern gOverworldPalette_Noivern
-const u16 gOverworldPalette_Noivern[] = INCBIN_U16("graphics/pokemon/noivern/overworld_normal.gbapal");
-#define gOverworldPalette_Nymble gOverworldPalette_Nymble
-const u16 gOverworldPalette_Nymble[] = INCBIN_U16("graphics/pokemon/nymble/overworld_normal.gbapal");
-#define gOverworldPalette_Obstagoon gOverworldPalette_Obstagoon
-const u16 gOverworldPalette_Obstagoon[] = INCBIN_U16("graphics/pokemon/obstagoon/overworld_normal.gbapal");
-#define gOverworldPalette_OinkologneF gOverworldPalette_OinkologneF
-const u16 gOverworldPalette_OinkologneF[] = INCBIN_U16("graphics/pokemon/oinkologne/f/overworld_normal.gbapal");
-#define gOverworldPalette_OinkologneM gOverworldPalette_OinkologneM
-const u16 gOverworldPalette_OinkologneM[] = INCBIN_U16("graphics/pokemon/oinkologne/overworld_normal.gbapal");
-#define gOverworldPalette_Okidogi gOverworldPalette_Okidogi
-const u16 gOverworldPalette_Okidogi[] = INCBIN_U16("graphics/pokemon/okidogi/overworld_normal.gbapal");
-#define gOverworldPalette_Oranguru gOverworldPalette_Oranguru
-const u16 gOverworldPalette_Oranguru[] = INCBIN_U16("graphics/pokemon/oranguru/overworld_normal.gbapal");
-#define gOverworldPalette_Orbeetle gOverworldPalette_Orbeetle
-const u16 gOverworldPalette_Orbeetle[] = INCBIN_U16("graphics/pokemon/orbeetle/overworld_normal.gbapal");
-#define gOverworldPalette_OricorioBaile gOverworldPalette_OricorioBaile
-const u16 gOverworldPalette_OricorioBaile[] = INCBIN_U16("graphics/pokemon/oricorio/overworld_normal.gbapal");
-#define gOverworldPalette_OricorioPau gOverworldPalette_OricorioPau
-const u16 gOverworldPalette_OricorioPau[] = INCBIN_U16("graphics/pokemon/oricorio/pau/overworld_normal.gbapal");
-#define gOverworldPalette_OricorioPomPom gOverworldPalette_OricorioPomPom
-const u16 gOverworldPalette_OricorioPomPom[] = INCBIN_U16("graphics/pokemon/oricorio/pom_pom/overworld_normal.gbapal");
-#define gOverworldPalette_OricorioSensu gOverworldPalette_OricorioSensu
-const u16 gOverworldPalette_OricorioSensu[] = INCBIN_U16("graphics/pokemon/oricorio/sensu/overworld_normal.gbapal");
-#define gOverworldPalette_Orthworm gOverworldPalette_Orthworm
-const u16 gOverworldPalette_Orthworm[] = INCBIN_U16("graphics/pokemon/orthworm/overworld_normal.gbapal");
-#define gOverworldPalette_Oshawott gOverworldPalette_Oshawott
-const u16 gOverworldPalette_Oshawott[] = INCBIN_U16("graphics/pokemon/oshawott/overworld_normal.gbapal");
-#define gOverworldPalette_Overqwil gOverworldPalette_Overqwil
-const u16 gOverworldPalette_Overqwil[] = INCBIN_U16("graphics/pokemon/overqwil/overworld_normal.gbapal");
-#define gOverworldPalette_Pachirisu gOverworldPalette_Pachirisu
-const u16 gOverworldPalette_Pachirisu[] = INCBIN_U16("graphics/pokemon/pachirisu/overworld_normal.gbapal");
-#define gOverworldPalette_PalafinHero gOverworldPalette_PalafinHero
-const u16 gOverworldPalette_PalafinHero[] = INCBIN_U16("graphics/pokemon/palafin/hero/overworld_normal.gbapal");
-#define gOverworldPalette_PalafinZero gOverworldPalette_PalafinZero
-const u16 gOverworldPalette_PalafinZero[] = INCBIN_U16("graphics/pokemon/palafin/overworld_normal.gbapal");
-#define gOverworldPalette_Palkia gOverworldPalette_Palkia
-const u16 gOverworldPalette_Palkia[] = INCBIN_U16("graphics/pokemon/palkia/overworld_normal.gbapal");
-#define gOverworldPalette_PalkiaOrigin gOverworldPalette_PalkiaOrigin
-const u16 gOverworldPalette_PalkiaOrigin[] = INCBIN_U16("graphics/pokemon/palkia/origin/overworld_normal.gbapal");
-#define gOverworldPalette_Palossand gOverworldPalette_Palossand
-const u16 gOverworldPalette_Palossand[] = INCBIN_U16("graphics/pokemon/palossand/overworld_normal.gbapal");
-#define gOverworldPalette_Palpitoad gOverworldPalette_Palpitoad
-const u16 gOverworldPalette_Palpitoad[] = INCBIN_U16("graphics/pokemon/palpitoad/overworld_normal.gbapal");
-#define gOverworldPalette_Pancham gOverworldPalette_Pancham
-const u16 gOverworldPalette_Pancham[] = INCBIN_U16("graphics/pokemon/pancham/overworld_normal.gbapal");
-#define gOverworldPalette_Pangoro gOverworldPalette_Pangoro
-const u16 gOverworldPalette_Pangoro[] = INCBIN_U16("graphics/pokemon/pangoro/overworld_normal.gbapal");
-#define gOverworldPalette_Panpour gOverworldPalette_Panpour
-const u16 gOverworldPalette_Panpour[] = INCBIN_U16("graphics/pokemon/panpour/overworld_normal.gbapal");
-#define gOverworldPalette_Pansage gOverworldPalette_Pansage
-const u16 gOverworldPalette_Pansage[] = INCBIN_U16("graphics/pokemon/pansage/overworld_normal.gbapal");
-#define gOverworldPalette_Pansear gOverworldPalette_Pansear
-const u16 gOverworldPalette_Pansear[] = INCBIN_U16("graphics/pokemon/pansear/overworld_normal.gbapal");
-#define gOverworldPalette_Passimian gOverworldPalette_Passimian
-const u16 gOverworldPalette_Passimian[] = INCBIN_U16("graphics/pokemon/passimian/overworld_normal.gbapal");
-#define gOverworldPalette_Patrat gOverworldPalette_Patrat
-const u16 gOverworldPalette_Patrat[] = INCBIN_U16("graphics/pokemon/patrat/overworld_normal.gbapal");
-#define gOverworldPalette_Pawmi gOverworldPalette_Pawmi
-const u16 gOverworldPalette_Pawmi[] = INCBIN_U16("graphics/pokemon/pawmi/overworld_normal.gbapal");
-#define gOverworldPalette_Pawmo gOverworldPalette_Pawmo
-const u16 gOverworldPalette_Pawmo[] = INCBIN_U16("graphics/pokemon/pawmo/overworld_normal.gbapal");
-#define gOverworldPalette_Pawmot gOverworldPalette_Pawmot
-const u16 gOverworldPalette_Pawmot[] = INCBIN_U16("graphics/pokemon/pawmot/overworld_normal.gbapal");
-#define gOverworldPalette_Pawniard gOverworldPalette_Pawniard
-const u16 gOverworldPalette_Pawniard[] = INCBIN_U16("graphics/pokemon/pawniard/overworld_normal.gbapal");
-#define gOverworldPalette_Pecharunt gOverworldPalette_Pecharunt
-const u16 gOverworldPalette_Pecharunt[] = INCBIN_U16("graphics/pokemon/pecharunt/overworld_normal.gbapal");
-#define gOverworldPalette_Perrserker gOverworldPalette_Perrserker
-const u16 gOverworldPalette_Perrserker[] = INCBIN_U16("graphics/pokemon/perrserker/overworld_normal.gbapal");
-#define gOverworldPalette_PersianAlola gOverworldPalette_PersianAlola
-const u16 gOverworldPalette_PersianAlola[] = INCBIN_U16("graphics/pokemon/persian/alola/overworld_normal.gbapal");
-#define gOverworldPalette_Petilil gOverworldPalette_Petilil
-const u16 gOverworldPalette_Petilil[] = INCBIN_U16("graphics/pokemon/petilil/overworld_normal.gbapal");
-#define gOverworldPalette_Phantump gOverworldPalette_Phantump
-const u16 gOverworldPalette_Phantump[] = INCBIN_U16("graphics/pokemon/phantump/overworld_normal.gbapal");
-#define gOverworldPalette_Pheromosa gOverworldPalette_Pheromosa
-const u16 gOverworldPalette_Pheromosa[] = INCBIN_U16("graphics/pokemon/pheromosa/overworld_normal.gbapal");
-#define gOverworldPalette_Phione gOverworldPalette_Phione
-const u16 gOverworldPalette_Phione[] = INCBIN_U16("graphics/pokemon/phione/overworld_normal.gbapal");
-#define gOverworldPalette_PichuSpikyEared gOverworldPalette_PichuSpikyEared
-const u16 gOverworldPalette_PichuSpikyEared[] = INCBIN_U16("graphics/pokemon/pichu/spiky_eared/overworld_normal.gbapal");
-#define gOverworldPalette_Pidove gOverworldPalette_Pidove
-const u16 gOverworldPalette_Pidove[] = INCBIN_U16("graphics/pokemon/pidove/overworld_normal.gbapal");
-#define gOverworldPalette_Pignite gOverworldPalette_Pignite
-const u16 gOverworldPalette_Pignite[] = INCBIN_U16("graphics/pokemon/pignite/overworld_normal.gbapal");
-#define gOverworldPalette_Pikipek gOverworldPalette_Pikipek
-const u16 gOverworldPalette_Pikipek[] = INCBIN_U16("graphics/pokemon/pikipek/overworld_normal.gbapal");
-#define gOverworldPalette_Pincurchin gOverworldPalette_Pincurchin
-const u16 gOverworldPalette_Pincurchin[] = INCBIN_U16("graphics/pokemon/pincurchin/overworld_normal.gbapal");
-#define gOverworldPalette_Piplup gOverworldPalette_Piplup
-const u16 gOverworldPalette_Piplup[] = INCBIN_U16("graphics/pokemon/piplup/overworld_normal.gbapal");
-#define gOverworldPalette_Poipole gOverworldPalette_Poipole
-const u16 gOverworldPalette_Poipole[] = INCBIN_U16("graphics/pokemon/poipole/overworld_normal.gbapal");
-#define gOverworldPalette_Poltchageist gOverworldPalette_Poltchageist
-const u16 gOverworldPalette_Poltchageist[] = INCBIN_U16("graphics/pokemon/poltchageist/overworld_normal.gbapal");
-#define gOverworldPalette_Polteageist gOverworldPalette_Polteageist
-const u16 gOverworldPalette_Polteageist[] = INCBIN_U16("graphics/pokemon/polteageist/overworld_normal.gbapal");
-#define gOverworldPalette_PonytaGalar gOverworldPalette_PonytaGalar
-const u16 gOverworldPalette_PonytaGalar[] = INCBIN_U16("graphics/pokemon/ponyta/galar/overworld_normal.gbapal");
-#define gOverworldPalette_Popplio gOverworldPalette_Popplio
-const u16 gOverworldPalette_Popplio[] = INCBIN_U16("graphics/pokemon/popplio/overworld_normal.gbapal");
-#define gOverworldPalette_PorygonZ gOverworldPalette_PorygonZ
-extern const u16 gOverworldPalette_PorygonZ[16] __attribute__((alias("gOverworldPalette_Porygon_zMega")));
-#define gOverworldPalette_Primarina gOverworldPalette_Primarina
-extern const u16 gOverworldPalette_Primarina[16] __attribute__((alias("gOverworldPalette_PrimarinaMega")));
-#define gOverworldPalette_Prinplup gOverworldPalette_Prinplup
-const u16 gOverworldPalette_Prinplup[] = INCBIN_U16("graphics/pokemon/prinplup/overworld_normal.gbapal");
-#define gOverworldPalette_Probopass gOverworldPalette_Probopass
-const u16 gOverworldPalette_Probopass[] = INCBIN_U16("graphics/pokemon/probopass/overworld_normal.gbapal");
-#define gOverworldPalette_Pumpkaboo gOverworldPalette_Pumpkaboo
-const u16 gOverworldPalette_Pumpkaboo[] = INCBIN_U16("graphics/pokemon/pumpkaboo/overworld_normal.gbapal");
-#define gOverworldPalette_Purrloin gOverworldPalette_Purrloin
-const u16 gOverworldPalette_Purrloin[] = INCBIN_U16("graphics/pokemon/purrloin/overworld_normal.gbapal");
-#define gOverworldPalette_Purugly gOverworldPalette_Purugly
-const u16 gOverworldPalette_Purugly[] = INCBIN_U16("graphics/pokemon/purugly/overworld_normal.gbapal");
-#define gOverworldPalette_Pyroar gOverworldPalette_Pyroar
-const u16 gOverworldPalette_Pyroar[] = INCBIN_U16("graphics/pokemon/pyroar/overworld_normal.gbapal");
-#define gOverworldPalette_Pyukumuku gOverworldPalette_Pyukumuku
-const u16 gOverworldPalette_Pyukumuku[] = INCBIN_U16("graphics/pokemon/pyukumuku/overworld_normal.gbapal");
-#define gOverworldPalette_Quaquaval gOverworldPalette_Quaquaval
-const u16 gOverworldPalette_Quaquaval[] = INCBIN_U16("graphics/pokemon/quaquaval/overworld_normal.gbapal");
-#define gOverworldPalette_Quaxly gOverworldPalette_Quaxly
-const u16 gOverworldPalette_Quaxly[] = INCBIN_U16("graphics/pokemon/quaxly/overworld_normal.gbapal");
-#define gOverworldPalette_Quaxwell gOverworldPalette_Quaxwell
-const u16 gOverworldPalette_Quaxwell[] = INCBIN_U16("graphics/pokemon/quaxwell/overworld_normal.gbapal");
-#define gOverworldPalette_Quilladin gOverworldPalette_Quilladin
-const u16 gOverworldPalette_Quilladin[] = INCBIN_U16("graphics/pokemon/quilladin/overworld_normal.gbapal");
-#define gOverworldPalette_QwilfishHisui gOverworldPalette_QwilfishHisui
-const u16 gOverworldPalette_QwilfishHisui[] = INCBIN_U16("graphics/pokemon/qwilfish/hisui/overworld_normal.gbapal");
-#define gOverworldPalette_Raboot gOverworldPalette_Raboot
-const u16 gOverworldPalette_Raboot[] = INCBIN_U16("graphics/pokemon/raboot/overworld_normal.gbapal");
-#define gOverworldPalette_Rabsca gOverworldPalette_Rabsca
-const u16 gOverworldPalette_Rabsca[] = INCBIN_U16("graphics/pokemon/rabsca/overworld_normal.gbapal");
-#define gOverworldPalette_RagingBolt gOverworldPalette_RagingBolt
-const u16 gOverworldPalette_RagingBolt[] = INCBIN_U16("graphics/pokemon/raging_bolt/overworld_normal.gbapal");
-#define gOverworldPalette_RaichuAlola gOverworldPalette_RaichuAlola
-const u16 gOverworldPalette_RaichuAlola[] = INCBIN_U16("graphics/pokemon/raichu/alola/overworld_normal.gbapal");
-#define gOverworldPalette_Rampardos gOverworldPalette_Rampardos
-const u16 gOverworldPalette_Rampardos[] = INCBIN_U16("graphics/pokemon/rampardos/overworld_normal.gbapal");
-#define gOverworldPalette_RapidashGalar gOverworldPalette_RapidashGalar
-const u16 gOverworldPalette_RapidashGalar[] = INCBIN_U16("graphics/pokemon/rapidash/galar/overworld_normal.gbapal");
-#define gOverworldPalette_RaticateAlola gOverworldPalette_RaticateAlola
-const u16 gOverworldPalette_RaticateAlola[] = INCBIN_U16("graphics/pokemon/raticate/alola/overworld_normal.gbapal");
-#define gOverworldPalette_RattataAlola gOverworldPalette_RattataAlola
-const u16 gOverworldPalette_RattataAlola[] = INCBIN_U16("graphics/pokemon/rattata/alola/overworld_normal.gbapal");
-#define gOverworldPalette_Regidrago gOverworldPalette_Regidrago
-const u16 gOverworldPalette_Regidrago[] = INCBIN_U16("graphics/pokemon/regidrago/overworld_normal.gbapal");
-#define gOverworldPalette_Regieleki gOverworldPalette_Regieleki
-const u16 gOverworldPalette_Regieleki[] = INCBIN_U16("graphics/pokemon/regieleki/overworld_normal.gbapal");
-#define gOverworldPalette_Regigigas gOverworldPalette_Regigigas
-const u16 gOverworldPalette_Regigigas[] = INCBIN_U16("graphics/pokemon/regigigas/overworld_normal.gbapal");
-#define gOverworldPalette_Rellor gOverworldPalette_Rellor
-const u16 gOverworldPalette_Rellor[] = INCBIN_U16("graphics/pokemon/rellor/overworld_normal.gbapal");
-#define gOverworldPalette_Reshiram gOverworldPalette_Reshiram
-const u16 gOverworldPalette_Reshiram[] = INCBIN_U16("graphics/pokemon/reshiram/overworld_normal.gbapal");
-#define gOverworldPalette_Reuniclus gOverworldPalette_Reuniclus
-const u16 gOverworldPalette_Reuniclus[] = INCBIN_U16("graphics/pokemon/reuniclus/overworld_normal.gbapal");
-#define gOverworldPalette_Revavroom gOverworldPalette_Revavroom
-const u16 gOverworldPalette_Revavroom[] = INCBIN_U16("graphics/pokemon/revavroom/overworld_normal.gbapal");
-#define gOverworldPalette_Rhyperior gOverworldPalette_Rhyperior
-const u16 gOverworldPalette_Rhyperior[] = INCBIN_U16("graphics/pokemon/rhyperior/overworld_normal.gbapal");
-#define gOverworldPalette_Ribombee gOverworldPalette_Ribombee
-const u16 gOverworldPalette_Ribombee[] = INCBIN_U16("graphics/pokemon/ribombee/overworld_normal.gbapal");
-#define gOverworldPalette_Rillaboom gOverworldPalette_Rillaboom
-const u16 gOverworldPalette_Rillaboom[] = INCBIN_U16("graphics/pokemon/rillaboom/overworld_normal.gbapal");
-#define gOverworldPalette_Riolu gOverworldPalette_Riolu
-const u16 gOverworldPalette_Riolu[] = INCBIN_U16("graphics/pokemon/riolu/overworld_normal.gbapal");
-#define gOverworldPalette_RoaringMoon gOverworldPalette_RoaringMoon
-const u16 gOverworldPalette_RoaringMoon[] = INCBIN_U16("graphics/pokemon/roaring_moon/overworld_normal.gbapal");
-#define gOverworldPalette_Rockruff gOverworldPalette_Rockruff
-const u16 gOverworldPalette_Rockruff[] = INCBIN_U16("graphics/pokemon/rockruff/overworld_normal.gbapal");
-#define gOverworldPalette_Roggenrola gOverworldPalette_Roggenrola
-const u16 gOverworldPalette_Roggenrola[] = INCBIN_U16("graphics/pokemon/roggenrola/overworld_normal.gbapal");
-#define gOverworldPalette_Rolycoly gOverworldPalette_Rolycoly
-const u16 gOverworldPalette_Rolycoly[] = INCBIN_U16("graphics/pokemon/rolycoly/overworld_normal.gbapal");
-#define gOverworldPalette_Rookidee gOverworldPalette_Rookidee
-const u16 gOverworldPalette_Rookidee[] = INCBIN_U16("graphics/pokemon/rookidee/overworld_normal.gbapal");
-#define gOverworldPalette_Roserade gOverworldPalette_Roserade
-const u16 gOverworldPalette_Roserade[] = INCBIN_U16("graphics/pokemon/roserade/overworld_normal.gbapal");
-#define gOverworldPalette_Rotom gOverworldPalette_Rotom
-const u16 gOverworldPalette_Rotom[] = INCBIN_U16("graphics/pokemon/rotom/overworld_normal.gbapal");
-#define gOverworldPalette_RotomFan gOverworldPalette_RotomFan
-const u16 gOverworldPalette_RotomFan[] = INCBIN_U16("graphics/pokemon/rotom/fan/overworld_normal.gbapal");
-#define gOverworldPalette_RotomFrost gOverworldPalette_RotomFrost
-const u16 gOverworldPalette_RotomFrost[] = INCBIN_U16("graphics/pokemon/rotom/frost/overworld_normal.gbapal");
-#define gOverworldPalette_RotomHeat gOverworldPalette_RotomHeat
-const u16 gOverworldPalette_RotomHeat[] = INCBIN_U16("graphics/pokemon/rotom/heat/overworld_normal.gbapal");
-#define gOverworldPalette_RotomMow gOverworldPalette_RotomMow
-const u16 gOverworldPalette_RotomMow[] = INCBIN_U16("graphics/pokemon/rotom/mow/overworld_normal.gbapal");
-#define gOverworldPalette_RotomWash gOverworldPalette_RotomWash
-const u16 gOverworldPalette_RotomWash[] = INCBIN_U16("graphics/pokemon/rotom/wash/overworld_normal.gbapal");
-#define gOverworldPalette_Rowlet gOverworldPalette_Rowlet
-const u16 gOverworldPalette_Rowlet[] = INCBIN_U16("graphics/pokemon/rowlet/overworld_normal.gbapal");
-#define gOverworldPalette_Rufflet gOverworldPalette_Rufflet
-const u16 gOverworldPalette_Rufflet[] = INCBIN_U16("graphics/pokemon/rufflet/overworld_normal.gbapal");
-#define gOverworldPalette_Runerigus gOverworldPalette_Runerigus
-const u16 gOverworldPalette_Runerigus[] = INCBIN_U16("graphics/pokemon/runerigus/overworld_normal.gbapal");
-#define gOverworldPalette_RunerigusLL gOverworldPalette_RunerigusLL
-const u16 gOverworldPalette_RunerigusLL[] = INCBIN_U16("graphics/pokemon/runerigus_ll/overworld_normal.gbapal");
-#define gOverworldPalette_Salandit gOverworldPalette_Salandit
-const u16 gOverworldPalette_Salandit[] = INCBIN_U16("graphics/pokemon/salandit/overworld_normal.gbapal");
-#define gOverworldPalette_Salazzle gOverworldPalette_Salazzle
-const u16 gOverworldPalette_Salazzle[] = INCBIN_U16("graphics/pokemon/salazzle/overworld_normal.gbapal");
-#define gOverworldPalette_Samurott gOverworldPalette_Samurott
-extern const u16 gOverworldPalette_Samurott[16] __attribute__((alias("gOverworldPalette_SamurottMega")));
-#define gOverworldPalette_SamurottHisui gOverworldPalette_SamurottHisui
-const u16 gOverworldPalette_SamurottHisui[] = INCBIN_U16("graphics/pokemon/samurott/hisui/overworld_normal.gbapal");
-#define gOverworldPalette_Sandaconda gOverworldPalette_Sandaconda
-const u16 gOverworldPalette_Sandaconda[] = INCBIN_U16("graphics/pokemon/sandaconda/overworld_normal.gbapal");
-#define gOverworldPalette_Sandile gOverworldPalette_Sandile
-const u16 gOverworldPalette_Sandile[] = INCBIN_U16("graphics/pokemon/sandile/overworld_normal.gbapal");
-#define gOverworldPalette_SandshrewAlola gOverworldPalette_SandshrewAlola
-const u16 gOverworldPalette_SandshrewAlola[] = INCBIN_U16("graphics/pokemon/sandshrew/alola/overworld_normal.gbapal");
-#define gOverworldPalette_SandslashAlola gOverworldPalette_SandslashAlola
-const u16 gOverworldPalette_SandslashAlola[] = INCBIN_U16("graphics/pokemon/sandslash/alola/overworld_normal.gbapal");
-#define gOverworldPalette_SandyShocks gOverworldPalette_SandyShocks
-const u16 gOverworldPalette_SandyShocks[] = INCBIN_U16("graphics/pokemon/sandy_shocks/overworld_normal.gbapal");
-#define gOverworldPalette_Sandygast gOverworldPalette_Sandygast
-const u16 gOverworldPalette_Sandygast[] = INCBIN_U16("graphics/pokemon/sandygast/overworld_normal.gbapal");
-#define gOverworldPalette_Sawk gOverworldPalette_Sawk
-const u16 gOverworldPalette_Sawk[] = INCBIN_U16("graphics/pokemon/sawk/overworld_normal.gbapal");
-#define gOverworldPalette_SawsbuckAutumn gOverworldPalette_SawsbuckAutumn
-const u16 gOverworldPalette_SawsbuckAutumn[] = INCBIN_U16("graphics/pokemon/sawsbuck/autumn/overworld_normal.gbapal");
-#define gOverworldPalette_SawsbuckSpring gOverworldPalette_SawsbuckSpring
-const u16 gOverworldPalette_SawsbuckSpring[] = INCBIN_U16("graphics/pokemon/sawsbuck/overworld_normal.gbapal");
-#define gOverworldPalette_SawsbuckSummer gOverworldPalette_SawsbuckSummer
-const u16 gOverworldPalette_SawsbuckSummer[] = INCBIN_U16("graphics/pokemon/sawsbuck/summer/overworld_normal.gbapal");
-#define gOverworldPalette_SawsbuckWinter gOverworldPalette_SawsbuckWinter
-const u16 gOverworldPalette_SawsbuckWinter[] = INCBIN_U16("graphics/pokemon/sawsbuck/winter/overworld_normal.gbapal");
-#define gOverworldPalette_Scatterbug gOverworldPalette_Scatterbug
-const u16 gOverworldPalette_Scatterbug[] = INCBIN_U16("graphics/pokemon/scatterbug/overworld_normal.gbapal");
-#define gOverworldPalette_Scolipede gOverworldPalette_Scolipede
-const u16 gOverworldPalette_Scolipede[] = INCBIN_U16("graphics/pokemon/scolipede/overworld_normal.gbapal");
-#define gOverworldPalette_Scorbunny gOverworldPalette_Scorbunny
-const u16 gOverworldPalette_Scorbunny[] = INCBIN_U16("graphics/pokemon/scorbunny/overworld_normal.gbapal");
-#define gOverworldPalette_Scovillain gOverworldPalette_Scovillain
-const u16 gOverworldPalette_Scovillain[] = INCBIN_U16("graphics/pokemon/scovillain/overworld_normal.gbapal");
-#define gOverworldPalette_Scrafty gOverworldPalette_Scrafty
-const u16 gOverworldPalette_Scrafty[] = INCBIN_U16("graphics/pokemon/scrafty/overworld_normal.gbapal");
-#define gOverworldPalette_Scraggy gOverworldPalette_Scraggy
-const u16 gOverworldPalette_Scraggy[] = INCBIN_U16("graphics/pokemon/scraggy/overworld_normal.gbapal");
-#define gOverworldPalette_ScreamTail gOverworldPalette_ScreamTail
-const u16 gOverworldPalette_ScreamTail[] = INCBIN_U16("graphics/pokemon/scream_tail/overworld_normal.gbapal");
-#define gOverworldPalette_Seismitoad gOverworldPalette_Seismitoad
-const u16 gOverworldPalette_Seismitoad[] = INCBIN_U16("graphics/pokemon/seismitoad/overworld_normal.gbapal");
-#define gOverworldPalette_Serperior gOverworldPalette_Serperior
-extern const u16 gOverworldPalette_Serperior[16] __attribute__((alias("gOverworldPalette_SerperiorMega")));
-#define gOverworldPalette_Servine gOverworldPalette_Servine
-const u16 gOverworldPalette_Servine[] = INCBIN_U16("graphics/pokemon/servine/overworld_normal.gbapal");
-#define gOverworldPalette_Sewaddle gOverworldPalette_Sewaddle
-const u16 gOverworldPalette_Sewaddle[] = INCBIN_U16("graphics/pokemon/sewaddle/overworld_normal.gbapal");
-#define gOverworldPalette_ShayminLand gOverworldPalette_ShayminLand
-const u16 gOverworldPalette_ShayminLand[] = INCBIN_U16("graphics/pokemon/shaymin/overworld_normal.gbapal");
-#define gOverworldPalette_ShayminSky gOverworldPalette_ShayminSky
-const u16 gOverworldPalette_ShayminSky[] = INCBIN_U16("graphics/pokemon/shaymin/sky/overworld_normal.gbapal");
-#define gOverworldPalette_ShellosEast gOverworldPalette_ShellosEast
-const u16 gOverworldPalette_ShellosEast[] = INCBIN_U16("graphics/pokemon/shellos/east/overworld_normal.gbapal");
-#define gOverworldPalette_ShellosWestSea gOverworldPalette_ShellosWestSea
-const u16 gOverworldPalette_ShellosWestSea[] = INCBIN_U16("graphics/pokemon/shellos/overworld_normal.gbapal");
-#define gOverworldPalette_Shelmet gOverworldPalette_Shelmet
-const u16 gOverworldPalette_Shelmet[] = INCBIN_U16("graphics/pokemon/shelmet/overworld_normal.gbapal");
-#define gOverworldPalette_Shieldon gOverworldPalette_Shieldon
-const u16 gOverworldPalette_Shieldon[] = INCBIN_U16("graphics/pokemon/shieldon/overworld_normal.gbapal");
-#define gOverworldPalette_Shiinotic gOverworldPalette_Shiinotic
-const u16 gOverworldPalette_Shiinotic[] = INCBIN_U16("graphics/pokemon/shiinotic/overworld_normal.gbapal");
-#define gOverworldPalette_Shinx gOverworldPalette_Shinx
-const u16 gOverworldPalette_Shinx[] = INCBIN_U16("graphics/pokemon/shinx/overworld_normal.gbapal");
-#define gOverworldPalette_Shroodle gOverworldPalette_Shroodle
-const u16 gOverworldPalette_Shroodle[] = INCBIN_U16("graphics/pokemon/shroodle/overworld_normal.gbapal");
-#define gOverworldPalette_Sigilyph gOverworldPalette_Sigilyph
-extern const __typeof__(gOverworldPalette_SigilyphMega) gOverworldPalette_Sigilyph __attribute__((alias("gOverworldPalette_SigilyphMega")));
-#define gOverworldPalette_Silicobra gOverworldPalette_Silicobra
-const u16 gOverworldPalette_Silicobra[] = INCBIN_U16("graphics/pokemon/silicobra/overworld_normal.gbapal");
-#define gOverworldPalette_Silvally gOverworldPalette_Silvally
-const u16 gOverworldPalette_Silvally[] = INCBIN_U16("graphics/pokemon/silvally/overworld_normal.gbapal");
-#define gOverworldPalette_Simipour gOverworldPalette_Simipour
-const u16 gOverworldPalette_Simipour[] = INCBIN_U16("graphics/pokemon/simipour/overworld_normal.gbapal");
-#define gOverworldPalette_Simisage gOverworldPalette_Simisage
-const u16 gOverworldPalette_Simisage[] = INCBIN_U16("graphics/pokemon/simisage/overworld_normal.gbapal");
-#define gOverworldPalette_Simisear gOverworldPalette_Simisear
-const u16 gOverworldPalette_Simisear[] = INCBIN_U16("graphics/pokemon/simisear/overworld_normal.gbapal");
-#define gOverworldPalette_Sinistcha gOverworldPalette_Sinistcha
-const u16 gOverworldPalette_Sinistcha[] = INCBIN_U16("graphics/pokemon/sinistcha/overworld_normal.gbapal");
-#define gOverworldPalette_Sinistea gOverworldPalette_Sinistea
-const u16 gOverworldPalette_Sinistea[] = INCBIN_U16("graphics/pokemon/sinistea/overworld_normal.gbapal");
-#define gOverworldPalette_Sirfetchd gOverworldPalette_Sirfetchd
-const u16 gOverworldPalette_Sirfetchd[] = INCBIN_U16("graphics/pokemon/sirfetchd/overworld_normal.gbapal");
-#define gOverworldPalette_Sizzlipede gOverworldPalette_Sizzlipede
-const u16 gOverworldPalette_Sizzlipede[] = INCBIN_U16("graphics/pokemon/sizzlipede/overworld_normal.gbapal");
-#define gOverworldPalette_Skeledirge gOverworldPalette_Skeledirge
-const u16 gOverworldPalette_Skeledirge[] = INCBIN_U16("graphics/pokemon/skeledirge/overworld_normal.gbapal");
-#define gOverworldPalette_Skiddo gOverworldPalette_Skiddo
-const u16 gOverworldPalette_Skiddo[] = INCBIN_U16("graphics/pokemon/skiddo/overworld_normal.gbapal");
-#define gOverworldPalette_Skorupi gOverworldPalette_Skorupi
-const u16 gOverworldPalette_Skorupi[] = INCBIN_U16("graphics/pokemon/skorupi/overworld_normal.gbapal");
-#define gOverworldPalette_Skrelp gOverworldPalette_Skrelp
-const u16 gOverworldPalette_Skrelp[] = INCBIN_U16("graphics/pokemon/skrelp/overworld_normal.gbapal");
-#define gOverworldPalette_Skuntank gOverworldPalette_Skuntank
-const u16 gOverworldPalette_Skuntank[] = INCBIN_U16("graphics/pokemon/skuntank/overworld_normal.gbapal");
-#define gOverworldPalette_Skwovet gOverworldPalette_Skwovet
-const u16 gOverworldPalette_Skwovet[] = INCBIN_U16("graphics/pokemon/skwovet/overworld_normal.gbapal");
-#define gOverworldPalette_Sliggoo gOverworldPalette_Sliggoo
-const u16 gOverworldPalette_Sliggoo[] = INCBIN_U16("graphics/pokemon/sliggoo/overworld_normal.gbapal");
-#define gOverworldPalette_SliggooHisui gOverworldPalette_SliggooHisui
-const u16 gOverworldPalette_SliggooHisui[] = INCBIN_U16("graphics/pokemon/sliggoo/hisui/overworld_normal.gbapal");
-#define gOverworldPalette_SlitherWing gOverworldPalette_SlitherWing
-const u16 gOverworldPalette_SlitherWing[] = INCBIN_U16("graphics/pokemon/slither_wing/overworld_normal.gbapal");
-#define gOverworldPalette_SlowbroGalar gOverworldPalette_SlowbroGalar
-const u16 gOverworldPalette_SlowbroGalar[] = INCBIN_U16("graphics/pokemon/slowbro/galar/overworld_normal.gbapal");
-#define gOverworldPalette_SlowkingGalar gOverworldPalette_SlowkingGalar
-const u16 gOverworldPalette_SlowkingGalar[] = INCBIN_U16("graphics/pokemon/slowking/galar/overworld_normal.gbapal");
-#define gOverworldPalette_SlowpokeGalar gOverworldPalette_SlowpokeGalar
-const u16 gOverworldPalette_SlowpokeGalar[] = INCBIN_U16("graphics/pokemon/slowpoke/galar/overworld_normal.gbapal");
-#define gOverworldPalette_Slurpuff gOverworldPalette_Slurpuff
-const u16 gOverworldPalette_Slurpuff[] = INCBIN_U16("graphics/pokemon/slurpuff/overworld_normal.gbapal");
-#define gOverworldPalette_Smoliv gOverworldPalette_Smoliv
-const u16 gOverworldPalette_Smoliv[] = INCBIN_U16("graphics/pokemon/smoliv/overworld_normal.gbapal");
-#define gOverworldPalette_SneaselHisui gOverworldPalette_SneaselHisui
-const u16 gOverworldPalette_SneaselHisui[] = INCBIN_U16("graphics/pokemon/sneasel/hisui/overworld_normal.gbapal");
-#define gOverworldPalette_Sneasler gOverworldPalette_Sneasler
-const u16 gOverworldPalette_Sneasler[] = INCBIN_U16("graphics/pokemon/sneasler/overworld_normal.gbapal");
-#define gOverworldPalette_Snivy gOverworldPalette_Snivy
-const u16 gOverworldPalette_Snivy[] = INCBIN_U16("graphics/pokemon/snivy/overworld_normal.gbapal");
-#define gOverworldPalette_Snom gOverworldPalette_Snom
-const u16 gOverworldPalette_Snom[] = INCBIN_U16("graphics/pokemon/snom/overworld_normal.gbapal");
-#define gOverworldPalette_Snover gOverworldPalette_Snover
-const u16 gOverworldPalette_Snover[] = INCBIN_U16("graphics/pokemon/snover/overworld_normal.gbapal");
-#define gOverworldPalette_Sobble gOverworldPalette_Sobble
-const u16 gOverworldPalette_Sobble[] = INCBIN_U16("graphics/pokemon/sobble/overworld_normal.gbapal");
-#define gOverworldPalette_Solgaleo gOverworldPalette_Solgaleo
-const u16 gOverworldPalette_Solgaleo[] = INCBIN_U16("graphics/pokemon/solgaleo/overworld_normal.gbapal");
-#define gOverworldPalette_Solosis gOverworldPalette_Solosis
-const u16 gOverworldPalette_Solosis[] = INCBIN_U16("graphics/pokemon/solosis/overworld_normal.gbapal");
-#define gOverworldPalette_Spectrier gOverworldPalette_Spectrier
-const u16 gOverworldPalette_Spectrier[] = INCBIN_U16("graphics/pokemon/spectrier/overworld_normal.gbapal");
-#define gOverworldPalette_Spewpa gOverworldPalette_Spewpa
-const u16 gOverworldPalette_Spewpa[] = INCBIN_U16("graphics/pokemon/spewpa/overworld_normal.gbapal");
-#define gOverworldPalette_Spidops gOverworldPalette_Spidops
-const u16 gOverworldPalette_Spidops[] = INCBIN_U16("graphics/pokemon/spidops/overworld_normal.gbapal");
-#define gOverworldPalette_Spiritomb gOverworldPalette_Spiritomb
-const u16 gOverworldPalette_Spiritomb[] = INCBIN_U16("graphics/pokemon/spiritomb/overworld_normal.gbapal");
-#define gOverworldPalette_Sprigatito gOverworldPalette_Sprigatito
-const u16 gOverworldPalette_Sprigatito[] = INCBIN_U16("graphics/pokemon/sprigatito/overworld_normal.gbapal");
-#define gOverworldPalette_Spritzee gOverworldPalette_Spritzee
-const u16 gOverworldPalette_Spritzee[] = INCBIN_U16("graphics/pokemon/spritzee/overworld_normal.gbapal");
-#define gOverworldPalette_SquawkabillyBlue gOverworldPalette_SquawkabillyBlue
-const u16 gOverworldPalette_SquawkabillyBlue[] = INCBIN_U16("graphics/pokemon/squawkabilly/blue/overworld_normal.gbapal");
-#define gOverworldPalette_SquawkabillyGreen gOverworldPalette_SquawkabillyGreen
-const u16 gOverworldPalette_SquawkabillyGreen[] = INCBIN_U16("graphics/pokemon/squawkabilly/overworld_normal.gbapal");
-#define gOverworldPalette_SquawkabillyWhite gOverworldPalette_SquawkabillyWhite
-const u16 gOverworldPalette_SquawkabillyWhite[] = INCBIN_U16("graphics/pokemon/squawkabilly/white/overworld_normal.gbapal");
-#define gOverworldPalette_SquawkabillyYellow gOverworldPalette_SquawkabillyYellow
-const u16 gOverworldPalette_SquawkabillyYellow[] = INCBIN_U16("graphics/pokemon/squawkabilly/yellow/overworld_normal.gbapal");
-#define gOverworldPalette_Stakataka gOverworldPalette_Stakataka
-const u16 gOverworldPalette_Stakataka[] = INCBIN_U16("graphics/pokemon/stakataka/overworld_normal.gbapal");
-#define gOverworldPalette_Staraptor gOverworldPalette_Staraptor
-const u16 gOverworldPalette_Staraptor[] = INCBIN_U16("graphics/pokemon/staraptor/overworld_normal.gbapal");
-#define gOverworldPalette_Staravia gOverworldPalette_Staravia
-const u16 gOverworldPalette_Staravia[] = INCBIN_U16("graphics/pokemon/staravia/overworld_normal.gbapal");
-#define gOverworldPalette_Starly gOverworldPalette_Starly
-const u16 gOverworldPalette_Starly[] = INCBIN_U16("graphics/pokemon/starly/overworld_normal.gbapal");
-#define gOverworldPalette_Steenee gOverworldPalette_Steenee
-const u16 gOverworldPalette_Steenee[] = INCBIN_U16("graphics/pokemon/steenee/overworld_normal.gbapal");
-#define gOverworldPalette_Stonjourner gOverworldPalette_Stonjourner
-const u16 gOverworldPalette_Stonjourner[] = INCBIN_U16("graphics/pokemon/stonjourner/overworld_normal.gbapal");
-#define gOverworldPalette_Stoutland gOverworldPalette_Stoutland
-const u16 gOverworldPalette_Stoutland[] = INCBIN_U16("graphics/pokemon/stoutland/overworld_normal.gbapal");
-#define gOverworldPalette_Stufful gOverworldPalette_Stufful
-const u16 gOverworldPalette_Stufful[] = INCBIN_U16("graphics/pokemon/stufful/overworld_normal.gbapal");
-#define gOverworldPalette_Stunfisk gOverworldPalette_Stunfisk
-const u16 gOverworldPalette_Stunfisk[] = INCBIN_U16("graphics/pokemon/stunfisk/overworld_normal.gbapal");
-#define gOverworldPalette_StunfiskGalar gOverworldPalette_StunfiskGalar
-const u16 gOverworldPalette_StunfiskGalar[] = INCBIN_U16("graphics/pokemon/stunfisk/galar/overworld_normal.gbapal");
-#define gOverworldPalette_Stunky gOverworldPalette_Stunky
-const u16 gOverworldPalette_Stunky[] = INCBIN_U16("graphics/pokemon/stunky/overworld_normal.gbapal");
-#define gOverworldPalette_Swadloon gOverworldPalette_Swadloon
-const u16 gOverworldPalette_Swadloon[] = INCBIN_U16("graphics/pokemon/swadloon/overworld_normal.gbapal");
-#define gOverworldPalette_Swanna gOverworldPalette_Swanna
-const u16 gOverworldPalette_Swanna[] = INCBIN_U16("graphics/pokemon/swanna/overworld_normal.gbapal");
-#define gOverworldPalette_Swirlix gOverworldPalette_Swirlix
-const u16 gOverworldPalette_Swirlix[] = INCBIN_U16("graphics/pokemon/swirlix/overworld_normal.gbapal");
-#define gOverworldPalette_Swoobat gOverworldPalette_Swoobat
-const u16 gOverworldPalette_Swoobat[] = INCBIN_U16("graphics/pokemon/swoobat/overworld_normal.gbapal");
-#define gOverworldPalette_Sylveon gOverworldPalette_Sylveon
-const u16 gOverworldPalette_Sylveon[] = INCBIN_U16("graphics/pokemon/sylveon/overworld_normal.gbapal");
-#define gOverworldPalette_Tadbulb gOverworldPalette_Tadbulb
-const u16 gOverworldPalette_Tadbulb[] = INCBIN_U16("graphics/pokemon/tadbulb/overworld_normal.gbapal");
-#define gOverworldPalette_Tandemaus gOverworldPalette_Tandemaus
-extern const __typeof__(gOverworldPalette_MausholdFour) gOverworldPalette_Tandemaus __attribute__((alias("gOverworldPalette_MausholdFour")));
-#define gOverworldPalette_Tangrowth gOverworldPalette_Tangrowth
-const u16 gOverworldPalette_Tangrowth[] = INCBIN_U16("graphics/pokemon/tangrowth/overworld_normal.gbapal");
-#define gOverworldPalette_TapuBulu gOverworldPalette_TapuBulu
-const u16 gOverworldPalette_TapuBulu[] = INCBIN_U16("graphics/pokemon/tapu_bulu/overworld_normal.gbapal");
-#define gOverworldPalette_TapuFini gOverworldPalette_TapuFini
-const u16 gOverworldPalette_TapuFini[] = INCBIN_U16("graphics/pokemon/tapu_fini/overworld_normal.gbapal");
-#define gOverworldPalette_TapuKoko gOverworldPalette_TapuKoko
-const u16 gOverworldPalette_TapuKoko[] = INCBIN_U16("graphics/pokemon/tapu_koko/overworld_normal.gbapal");
-#define gOverworldPalette_TapuLele gOverworldPalette_TapuLele
-const u16 gOverworldPalette_TapuLele[] = INCBIN_U16("graphics/pokemon/tapu_lele/overworld_normal.gbapal");
-#define gOverworldPalette_Tarountula gOverworldPalette_Tarountula
-const u16 gOverworldPalette_Tarountula[] = INCBIN_U16("graphics/pokemon/tarountula/overworld_normal.gbapal");
-#define gOverworldPalette_TatsugiriCurly gOverworldPalette_TatsugiriCurly
-const u16 gOverworldPalette_TatsugiriCurly[] = INCBIN_U16("graphics/pokemon/tatsugiri/overworld_normal.gbapal");
-#define gOverworldPalette_TatsugiriDroopy gOverworldPalette_TatsugiriDroopy
-const u16 gOverworldPalette_TatsugiriDroopy[] = INCBIN_U16("graphics/pokemon/tatsugiri/droopy/overworld_normal.gbapal");
-#define gOverworldPalette_TatsugiriStretchy gOverworldPalette_TatsugiriStretchy
-const u16 gOverworldPalette_TatsugiriStretchy[] = INCBIN_U16("graphics/pokemon/tatsugiri/stretchy/overworld_normal.gbapal");
-#define gOverworldPalette_TaurosPaldeaAqua gOverworldPalette_TaurosPaldeaAqua
-const u16 gOverworldPalette_TaurosPaldeaAqua[] = INCBIN_U16("graphics/pokemon/tauros/paldea_aqua/overworld_normal.gbapal");
-#define gOverworldPalette_TaurosPaldeaBlaze gOverworldPalette_TaurosPaldeaBlaze
-const u16 gOverworldPalette_TaurosPaldeaBlaze[] = INCBIN_U16("graphics/pokemon/tauros/paldea_blaze/overworld_normal.gbapal");
-#define gOverworldPalette_TaurosPaldeaCombat gOverworldPalette_TaurosPaldeaCombat
-const u16 gOverworldPalette_TaurosPaldeaCombat[] = INCBIN_U16("graphics/pokemon/tauros/paldea_combat/overworld_normal.gbapal");
-#define gOverworldPalette_Tepig gOverworldPalette_Tepig
-const u16 gOverworldPalette_Tepig[] = INCBIN_U16("graphics/pokemon/tepig/overworld_normal.gbapal");
-#define gOverworldPalette_TerapagosNormal gOverworldPalette_TerapagosNormal
-const u16 gOverworldPalette_TerapagosNormal[] = INCBIN_U16("graphics/pokemon/terapagos/overworld_normal.gbapal");
-#define gOverworldPalette_TerapagosTerastal gOverworldPalette_TerapagosTerastal
-const u16 gOverworldPalette_TerapagosTerastal[] = INCBIN_U16("graphics/pokemon/terapagos/terastal/overworld_normal.gbapal");
-#define gOverworldPalette_Terrakion gOverworldPalette_Terrakion
-const u16 gOverworldPalette_Terrakion[] = INCBIN_U16("graphics/pokemon/terrakion/overworld_normal.gbapal");
-#define gOverworldPalette_Thievul gOverworldPalette_Thievul
-extern const __typeof__(gOverworldPalette_Nickit) gOverworldPalette_Thievul __attribute__((alias("gOverworldPalette_Nickit")));
-#define gOverworldPalette_Throh gOverworldPalette_Throh
-const u16 gOverworldPalette_Throh[] = INCBIN_U16("graphics/pokemon/throh/overworld_normal.gbapal");
-#define gOverworldPalette_ThundurusIncarnate gOverworldPalette_ThundurusIncarnate
-const u16 gOverworldPalette_ThundurusIncarnate[] = INCBIN_U16("graphics/pokemon/thundurus/overworld_normal.gbapal");
-#define gOverworldPalette_ThundurusTherian gOverworldPalette_ThundurusTherian
-const u16 gOverworldPalette_ThundurusTherian[] = INCBIN_U16("graphics/pokemon/thundurus/therian/overworld_normal.gbapal");
-#define gOverworldPalette_Thwackey gOverworldPalette_Thwackey
-const u16 gOverworldPalette_Thwackey[] = INCBIN_U16("graphics/pokemon/thwackey/overworld_normal.gbapal");
-#define gOverworldPalette_Timburr gOverworldPalette_Timburr
-const u16 gOverworldPalette_Timburr[] = INCBIN_U16("graphics/pokemon/timburr/overworld_normal.gbapal");
-#define gOverworldPalette_TingLu gOverworldPalette_TingLu
-const u16 gOverworldPalette_TingLu[] = INCBIN_U16("graphics/pokemon/ting_lu/overworld_normal.gbapal");
-#define gOverworldPalette_Tinkatink gOverworldPalette_Tinkatink
-const u16 gOverworldPalette_Tinkatink[] = INCBIN_U16("graphics/pokemon/tinkatink/overworld_normal.gbapal");
-#define gOverworldPalette_Tinkaton gOverworldPalette_Tinkaton
-const u16 gOverworldPalette_Tinkaton[] = INCBIN_U16("graphics/pokemon/tinkaton/overworld_normal.gbapal");
-#define gOverworldPalette_Tinkatuff gOverworldPalette_Tinkatuff
-const u16 gOverworldPalette_Tinkatuff[] = INCBIN_U16("graphics/pokemon/tinkatuff/overworld_normal.gbapal");
-#define gOverworldPalette_Tirtouga gOverworldPalette_Tirtouga
-const u16 gOverworldPalette_Tirtouga[] = INCBIN_U16("graphics/pokemon/tirtouga/overworld_normal.gbapal");
-#define gOverworldPalette_Toedscool gOverworldPalette_Toedscool
-const u16 gOverworldPalette_Toedscool[] = INCBIN_U16("graphics/pokemon/toedscool/overworld_normal.gbapal");
-#define gOverworldPalette_Toedscruel gOverworldPalette_Toedscruel
-const u16 gOverworldPalette_Toedscruel[] = INCBIN_U16("graphics/pokemon/toedscruel/overworld_normal.gbapal");
-#define gOverworldPalette_Togedemaru gOverworldPalette_Togedemaru
-const u16 gOverworldPalette_Togedemaru[] = INCBIN_U16("graphics/pokemon/togedemaru/overworld_normal.gbapal");
-#define gOverworldPalette_Togekiss gOverworldPalette_Togekiss
-const u16 gOverworldPalette_Togekiss[] = INCBIN_U16("graphics/pokemon/togekiss/overworld_normal.gbapal");
-#define gOverworldPalette_TornadusIncarnate gOverworldPalette_TornadusIncarnate
-const u16 gOverworldPalette_TornadusIncarnate[] = INCBIN_U16("graphics/pokemon/tornadus/overworld_normal.gbapal");
-#define gOverworldPalette_TornadusTherian gOverworldPalette_TornadusTherian
-const u16 gOverworldPalette_TornadusTherian[] = INCBIN_U16("graphics/pokemon/tornadus/therian/overworld_normal.gbapal");
-#define gOverworldPalette_Torracat gOverworldPalette_Torracat
-const u16 gOverworldPalette_Torracat[] = INCBIN_U16("graphics/pokemon/torracat/overworld_normal.gbapal");
-#define gOverworldPalette_Torterra gOverworldPalette_Torterra
-extern const __typeof__(gOverworldPalette_TorterraMega) gOverworldPalette_Torterra __attribute__((alias("gOverworldPalette_TorterraMega")));
-#define gOverworldPalette_Toucannon gOverworldPalette_Toucannon
-const u16 gOverworldPalette_Toucannon[] = INCBIN_U16("graphics/pokemon/toucannon/overworld_normal.gbapal");
-#define gOverworldPalette_Toxapex gOverworldPalette_Toxapex
-const u16 gOverworldPalette_Toxapex[] = INCBIN_U16("graphics/pokemon/toxapex/overworld_normal.gbapal");
-#define gOverworldPalette_Toxel gOverworldPalette_Toxel
-const u16 gOverworldPalette_Toxel[] = INCBIN_U16("graphics/pokemon/toxel/overworld_normal.gbapal");
-#define gOverworldPalette_Toxicroak gOverworldPalette_Toxicroak
-const u16 gOverworldPalette_Toxicroak[] = INCBIN_U16("graphics/pokemon/toxicroak/overworld_normal.gbapal");
-#define gOverworldPalette_ToxtricityAmped gOverworldPalette_ToxtricityAmped
-const u16 gOverworldPalette_ToxtricityAmped[] = INCBIN_U16("graphics/pokemon/toxtricity/overworld_normal.gbapal");
-#define gOverworldPalette_ToxtricityLowKey gOverworldPalette_ToxtricityLowKey
-const u16 gOverworldPalette_ToxtricityLowKey[] = INCBIN_U16("graphics/pokemon/toxtricity/low_key/overworld_normal.gbapal");
-#define gOverworldPalette_Tranquill gOverworldPalette_Tranquill
-const u16 gOverworldPalette_Tranquill[] = INCBIN_U16("graphics/pokemon/tranquill/overworld_normal.gbapal");
-#define gOverworldPalette_Trevenant gOverworldPalette_Trevenant
-const u16 gOverworldPalette_Trevenant[] = INCBIN_U16("graphics/pokemon/trevenant/overworld_normal.gbapal");
-#define gOverworldPalette_Trubbish gOverworldPalette_Trubbish
-const u16 gOverworldPalette_Trubbish[] = INCBIN_U16("graphics/pokemon/trubbish/overworld_normal.gbapal");
-#define gOverworldPalette_Trumbeak gOverworldPalette_Trumbeak
-const u16 gOverworldPalette_Trumbeak[] = INCBIN_U16("graphics/pokemon/trumbeak/overworld_normal.gbapal");
-#define gOverworldPalette_Tsareena gOverworldPalette_Tsareena
-extern const __typeof__(gOverworldPalette_TsareenaMega) gOverworldPalette_Tsareena __attribute__((alias("gOverworldPalette_TsareenaMega")));
-#define gOverworldPalette_Turtonator gOverworldPalette_Turtonator
-const u16 gOverworldPalette_Turtonator[] = INCBIN_U16("graphics/pokemon/turtonator/overworld_normal.gbapal");
-#define gOverworldPalette_Turtwig gOverworldPalette_Turtwig
-const u16 gOverworldPalette_Turtwig[] = INCBIN_U16("graphics/pokemon/turtwig/overworld_normal.gbapal");
-#define gOverworldPalette_Tympole gOverworldPalette_Tympole
-const u16 gOverworldPalette_Tympole[] = INCBIN_U16("graphics/pokemon/tympole/overworld_normal.gbapal");
-#define gOverworldPalette_Tynamo gOverworldPalette_Tynamo
-const u16 gOverworldPalette_Tynamo[] = INCBIN_U16("graphics/pokemon/tynamo/overworld_normal.gbapal");
-#define gOverworldPalette_TypeNull gOverworldPalette_TypeNull
-const u16 gOverworldPalette_TypeNull[] = INCBIN_U16("graphics/pokemon/type_null/overworld_normal.gbapal");
-#define gOverworldPalette_TyphlosionHisui gOverworldPalette_TyphlosionHisui
-const u16 gOverworldPalette_TyphlosionHisui[] = INCBIN_U16("graphics/pokemon/typhlosion/hisui/overworld_normal.gbapal");
-#define gOverworldPalette_Tyrantrum gOverworldPalette_Tyrantrum
-const u16 gOverworldPalette_Tyrantrum[] = INCBIN_U16("graphics/pokemon/tyrantrum/overworld_normal.gbapal");
-#define gOverworldPalette_Tyrunt gOverworldPalette_Tyrunt
-const u16 gOverworldPalette_Tyrunt[] = INCBIN_U16("graphics/pokemon/tyrunt/overworld_normal.gbapal");
-#define gOverworldPalette_Unfezant gOverworldPalette_Unfezant
-const u16 gOverworldPalette_Unfezant[] = INCBIN_U16("graphics/pokemon/unfezant/overworld_normal.gbapal");
-#define gOverworldPalette_UnfezantF gOverworldPalette_UnfezantF
-const u16 gOverworldPalette_UnfezantF[] = INCBIN_U16("graphics/pokemon/unfezant/overworld_normalf.gbapal");
-#define gOverworldPalette_Ursaluna gOverworldPalette_Ursaluna
-const u16 gOverworldPalette_Ursaluna[] = INCBIN_U16("graphics/pokemon/ursaluna/overworld_normal.gbapal");
-#define gOverworldPalette_Urshifu gOverworldPalette_Urshifu
-const u16 gOverworldPalette_Urshifu[] = INCBIN_U16("graphics/pokemon/urshifu/overworld_normal.gbapal");
-#define gOverworldPalette_Uxie gOverworldPalette_Uxie
-const u16 gOverworldPalette_Uxie[] = INCBIN_U16("graphics/pokemon/uxie/overworld_normal.gbapal");
-#define gOverworldPalette_Vanillish gOverworldPalette_Vanillish
-const u16 gOverworldPalette_Vanillish[] = INCBIN_U16("graphics/pokemon/vanillish/overworld_normal.gbapal");
-#define gOverworldPalette_Vanillite gOverworldPalette_Vanillite
-const u16 gOverworldPalette_Vanillite[] = INCBIN_U16("graphics/pokemon/vanillite/overworld_normal.gbapal");
-#define gOverworldPalette_Vanilluxe gOverworldPalette_Vanilluxe
-const u16 gOverworldPalette_Vanilluxe[] = INCBIN_U16("graphics/pokemon/vanilluxe/overworld_normal.gbapal");
-#define gOverworldPalette_Varoom gOverworldPalette_Varoom
-const u16 gOverworldPalette_Varoom[] = INCBIN_U16("graphics/pokemon/varoom/overworld_normal.gbapal");
-#define gOverworldPalette_Veluza gOverworldPalette_Veluza
-const u16 gOverworldPalette_Veluza[] = INCBIN_U16("graphics/pokemon/veluza/overworld_normal.gbapal");
-#define gOverworldPalette_Venipede gOverworldPalette_Venipede
-const u16 gOverworldPalette_Venipede[] = INCBIN_U16("graphics/pokemon/venipede/overworld_normal.gbapal");
-#define gOverworldPalette_Vespiquen gOverworldPalette_Vespiquen
-const u16 gOverworldPalette_Vespiquen[] = INCBIN_U16("graphics/pokemon/vespiquen/overworld_normal.gbapal");
-#define gOverworldPalette_Victini gOverworldPalette_Victini
-const u16 gOverworldPalette_Victini[] = INCBIN_U16("graphics/pokemon/victini/overworld_normal.gbapal");
-#define gOverworldPalette_Vikavolt gOverworldPalette_Vikavolt
-const u16 gOverworldPalette_Vikavolt[] = INCBIN_U16("graphics/pokemon/vikavolt/overworld_normal.gbapal");
-#define gOverworldPalette_Virizion gOverworldPalette_Virizion
-const u16 gOverworldPalette_Virizion[] = INCBIN_U16("graphics/pokemon/virizion/overworld_normal.gbapal");
-#define gOverworldPalette_Volcanion gOverworldPalette_Volcanion
-const u16 gOverworldPalette_Volcanion[] = INCBIN_U16("graphics/pokemon/volcanion/overworld_normal.gbapal");
-#define gOverworldPalette_Volcarona gOverworldPalette_Volcarona
-const u16 gOverworldPalette_Volcarona[] = INCBIN_U16("graphics/pokemon/volcarona/overworld_normal.gbapal");
-#define gOverworldPalette_VoltorbHisui gOverworldPalette_VoltorbHisui
-const u16 gOverworldPalette_VoltorbHisui[] = INCBIN_U16("graphics/pokemon/voltorb/hisui/overworld_normal.gbapal");
-#define gOverworldPalette_Vullaby gOverworldPalette_Vullaby
-const u16 gOverworldPalette_Vullaby[] = INCBIN_U16("graphics/pokemon/vullaby/overworld_normal.gbapal");
-#define gOverworldPalette_VulpixAlola gOverworldPalette_VulpixAlola
-const u16 gOverworldPalette_VulpixAlola[] = INCBIN_U16("graphics/pokemon/vulpix/alola/overworld_normal.gbapal");
-#define gOverworldPalette_WalkingWake gOverworldPalette_WalkingWake
-const u16 gOverworldPalette_WalkingWake[] = INCBIN_U16("graphics/pokemon/walking_wake/overworld_normal.gbapal");
-#define gOverworldPalette_Watchog gOverworldPalette_Watchog
-const u16 gOverworldPalette_Watchog[] = INCBIN_U16("graphics/pokemon/watchog/overworld_normal.gbapal");
-#define gOverworldPalette_Wattrel gOverworldPalette_Wattrel
-const u16 gOverworldPalette_Wattrel[] = INCBIN_U16("graphics/pokemon/wattrel/overworld_normal.gbapal");
-#define gOverworldPalette_Weavile gOverworldPalette_Weavile
-const u16 gOverworldPalette_Weavile[] = INCBIN_U16("graphics/pokemon/weavile/overworld_normal.gbapal");
-#define gOverworldPalette_WeezingGalar gOverworldPalette_WeezingGalar
-const u16 gOverworldPalette_WeezingGalar[] = INCBIN_U16("graphics/pokemon/weezing/galar/overworld_normal.gbapal");
-#define gOverworldPalette_Whimsicott gOverworldPalette_Whimsicott
-const u16 gOverworldPalette_Whimsicott[] = INCBIN_U16("graphics/pokemon/whimsicott/overworld_normal.gbapal");
-#define gOverworldPalette_Whirlipede gOverworldPalette_Whirlipede
-const u16 gOverworldPalette_Whirlipede[] = INCBIN_U16("graphics/pokemon/whirlipede/overworld_normal.gbapal");
-#define gOverworldPalette_Wiglett gOverworldPalette_Wiglett
-const u16 gOverworldPalette_Wiglett[] = INCBIN_U16("graphics/pokemon/wiglett/overworld_normal.gbapal");
-#define gOverworldPalette_Wimpod gOverworldPalette_Wimpod
-const u16 gOverworldPalette_Wimpod[] = INCBIN_U16("graphics/pokemon/wimpod/overworld_normal.gbapal");
-#define gOverworldPalette_WishiwashiSolo gOverworldPalette_WishiwashiSolo
-const u16 gOverworldPalette_WishiwashiSolo[] = INCBIN_U16("graphics/pokemon/wishiwashi/overworld_normal.gbapal");
-#define gOverworldPalette_WoChien gOverworldPalette_WoChien
-const u16 gOverworldPalette_WoChien[] = INCBIN_U16("graphics/pokemon/wo_chien/overworld_normal.gbapal");
-#define gOverworldPalette_Woobat gOverworldPalette_Woobat
-const u16 gOverworldPalette_Woobat[] = INCBIN_U16("graphics/pokemon/woobat/overworld_normal.gbapal");
-#define gOverworldPalette_Wooloo gOverworldPalette_Wooloo
-const u16 gOverworldPalette_Wooloo[] = INCBIN_U16("graphics/pokemon/wooloo/overworld_normal.gbapal");
-#define gOverworldPalette_WooperPaldea gOverworldPalette_WooperPaldea
-const u16 gOverworldPalette_WooperPaldea[] = INCBIN_U16("graphics/pokemon/wooper/paldea/overworld_normal.gbapal");
-#define gOverworldPalette_WormadamPlant gOverworldPalette_WormadamPlant
-const u16 gOverworldPalette_WormadamPlant[] = INCBIN_U16("graphics/pokemon/wormadam/overworld_normal.gbapal");
-#define gOverworldPalette_WormadamSandy gOverworldPalette_WormadamSandy
-const u16 gOverworldPalette_WormadamSandy[] = INCBIN_U16("graphics/pokemon/wormadam/sandy/overworld_normal.gbapal");
-#define gOverworldPalette_WormadamTrash gOverworldPalette_WormadamTrash
-const u16 gOverworldPalette_WormadamTrash[] = INCBIN_U16("graphics/pokemon/wormadam/trash/overworld_normal.gbapal");
-#define gOverworldPalette_Wugtrio gOverworldPalette_Wugtrio
-const u16 gOverworldPalette_Wugtrio[] = INCBIN_U16("graphics/pokemon/wugtrio/overworld_normal.gbapal");
-#define gOverworldPalette_Wyrdeer gOverworldPalette_Wyrdeer
-const u16 gOverworldPalette_Wyrdeer[] = INCBIN_U16("graphics/pokemon/wyrdeer/overworld_normal.gbapal");
-#define gOverworldPalette_XerneasNeutral gOverworldPalette_XerneasNeutral
-const u16 gOverworldPalette_XerneasNeutral[] = INCBIN_U16("graphics/pokemon/xerneas/overworld_normal.gbapal");
-#define gOverworldPalette_Xurkitree gOverworldPalette_Xurkitree
-const u16 gOverworldPalette_Xurkitree[] = INCBIN_U16("graphics/pokemon/xurkitree/overworld_normal.gbapal");
-#define gOverworldPalette_Yamask gOverworldPalette_Yamask
-const u16 gOverworldPalette_Yamask[] = INCBIN_U16("graphics/pokemon/yamask/overworld_normal.gbapal");
-#define gOverworldPalette_YamaskGalar gOverworldPalette_YamaskGalar
-const u16 gOverworldPalette_YamaskGalar[] = INCBIN_U16("graphics/pokemon/yamask/galar/overworld_normal.gbapal");
-#define gOverworldPalette_YamaskLL gOverworldPalette_YamaskLL
-const u16 gOverworldPalette_YamaskLL[] = INCBIN_U16("graphics/pokemon/yamask_ll/overworld_normal.gbapal");
-#define gOverworldPalette_Yamper gOverworldPalette_Yamper
-const u16 gOverworldPalette_Yamper[] = INCBIN_U16("graphics/pokemon/yamper/overworld_normal.gbapal");
-#define gOverworldPalette_Yanmega gOverworldPalette_Yanmega
-const u16 gOverworldPalette_Yanmega[] = INCBIN_U16("graphics/pokemon/yanmega/overworld_normal.gbapal");
-#define gOverworldPalette_Yungoos gOverworldPalette_Yungoos
-const u16 gOverworldPalette_Yungoos[] = INCBIN_U16("graphics/pokemon/yungoos/overworld_normal.gbapal");
-#define gOverworldPalette_Yveltal gOverworldPalette_Yveltal
-const u16 gOverworldPalette_Yveltal[] = INCBIN_U16("graphics/pokemon/yveltal/overworld_normal.gbapal");
-#define gOverworldPalette_ZacianCrowned gOverworldPalette_ZacianCrowned
-const u16 gOverworldPalette_ZacianCrowned[] = INCBIN_U16("graphics/pokemon/zacian/crowned_sword/overworld_normal.gbapal");
-#define gOverworldPalette_ZacianHero gOverworldPalette_ZacianHero
-const u16 gOverworldPalette_ZacianHero[] = INCBIN_U16("graphics/pokemon/zacian/overworld_normal.gbapal");
-#define gOverworldPalette_ZamazentaCrowned gOverworldPalette_ZamazentaCrowned
-const u16 gOverworldPalette_ZamazentaCrowned[] = INCBIN_U16("graphics/pokemon/zamazenta/crowned_shield/overworld_normal.gbapal");
-#define gOverworldPalette_ZamazentaHero gOverworldPalette_ZamazentaHero
-const u16 gOverworldPalette_ZamazentaHero[] = INCBIN_U16("graphics/pokemon/zamazenta/overworld_normal.gbapal");
-#define gOverworldPalette_ZapdosGalar gOverworldPalette_ZapdosGalar
-const u16 gOverworldPalette_ZapdosGalar[] = INCBIN_U16("graphics/pokemon/zapdos/galar/overworld_normal.gbapal");
-#define gOverworldPalette_Zarude gOverworldPalette_Zarude
-const u16 gOverworldPalette_Zarude[] = INCBIN_U16("graphics/pokemon/zarude/overworld_normal.gbapal");
-#define gOverworldPalette_Zebstrika gOverworldPalette_Zebstrika
-const u16 gOverworldPalette_Zebstrika[] = INCBIN_U16("graphics/pokemon/zebstrika/overworld_normal.gbapal");
-#define gOverworldPalette_Zekrom gOverworldPalette_Zekrom
-const u16 gOverworldPalette_Zekrom[] = INCBIN_U16("graphics/pokemon/zekrom/overworld_normal.gbapal");
-#define gOverworldPalette_Zeraora gOverworldPalette_Zeraora
-const u16 gOverworldPalette_Zeraora[] = INCBIN_U16("graphics/pokemon/zeraora/overworld_normal.gbapal");
-#define gOverworldPalette_ZigzagoonGalar gOverworldPalette_ZigzagoonGalar
-const u16 gOverworldPalette_ZigzagoonGalar[] = INCBIN_U16("graphics/pokemon/zigzagoon/galar/overworld_normal.gbapal");
-#define gOverworldPalette_Zoroark gOverworldPalette_Zoroark
-const u16 gOverworldPalette_Zoroark[] = INCBIN_U16("graphics/pokemon/zoroark/overworld_normal.gbapal");
-#define gOverworldPalette_ZoroarkHisui gOverworldPalette_ZoroarkHisui
-const u16 gOverworldPalette_ZoroarkHisui[] = INCBIN_U16("graphics/pokemon/zoroark/hisui/overworld_normal.gbapal");
-#define gOverworldPalette_Zorua gOverworldPalette_Zorua
-const u16 gOverworldPalette_Zorua[] = INCBIN_U16("graphics/pokemon/zorua/overworld_normal.gbapal");
-#define gOverworldPalette_ZoruaHisui gOverworldPalette_ZoruaHisui
-const u16 gOverworldPalette_ZoruaHisui[] = INCBIN_U16("graphics/pokemon/zorua/hisui/overworld_normal.gbapal");
-#define gOverworldPalette_Zweilous gOverworldPalette_Zweilous
-const u16 gOverworldPalette_Zweilous[] = INCBIN_U16("graphics/pokemon/zweilous/overworld_normal.gbapal");
-#define gOverworldPalette_Zygarde10 gOverworldPalette_Zygarde10
-const u16 gOverworldPalette_Zygarde10[] = INCBIN_U16("graphics/pokemon/zygarde/10_percent/overworld_normal.gbapal");
-#define gOverworldPalette_Zygarde50 gOverworldPalette_Zygarde50
-const u16 gOverworldPalette_Zygarde50[] = INCBIN_U16("graphics/pokemon/zygarde/overworld_normal.gbapal");
-#define gOverworldPalette_ZygardeComplete gOverworldPalette_ZygardeComplete
-const u16 gOverworldPalette_ZygardeComplete[] = INCBIN_U16("graphics/pokemon/zygarde/complete/overworld_normal.gbapal");
-#define gShinyOverworldPalette_Abomasnow gShinyOverworldPalette_Abomasnow
-const u16 gShinyOverworldPalette_Abomasnow[] = INCBIN_U16("graphics/pokemon/abomasnow/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Accelgor gShinyOverworldPalette_Accelgor
-extern const __typeof__(gOverworldPalette_Accelgor) gShinyOverworldPalette_Accelgor __attribute__((alias("gOverworldPalette_Accelgor")));
-#define gShinyOverworldPalette_AegislashShield gShinyOverworldPalette_AegislashShield
-const u16 gShinyOverworldPalette_AegislashShield[] = INCBIN_U16("graphics/pokemon/aegislash/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Alomomola gShinyOverworldPalette_Alomomola
-const u16 gShinyOverworldPalette_Alomomola[] = INCBIN_U16("graphics/pokemon/alomomola/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Amaura gShinyOverworldPalette_Amaura
-extern const __typeof__(gOverworldPalette_Amaura) gShinyOverworldPalette_Amaura __attribute__((alias("gOverworldPalette_Amaura")));
-#define gShinyOverworldPalette_Ambipom gShinyOverworldPalette_Ambipom
-const u16 gShinyOverworldPalette_Ambipom[] = INCBIN_U16("graphics/pokemon/ambipom/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Amoonguss gShinyOverworldPalette_Amoonguss
-const u16 gShinyOverworldPalette_Amoonguss[] = INCBIN_U16("graphics/pokemon/amoonguss/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Annihilape gShinyOverworldPalette_Annihilape
-const u16 gShinyOverworldPalette_Annihilape[] = INCBIN_U16("graphics/pokemon/annihilape/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Appletun gShinyOverworldPalette_Appletun
-const u16 gShinyOverworldPalette_Appletun[] = INCBIN_U16("graphics/pokemon/appletun/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Applin gShinyOverworldPalette_Applin
-const u16 gShinyOverworldPalette_Applin[] = INCBIN_U16("graphics/pokemon/applin/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Araquanid gShinyOverworldPalette_Araquanid
-const u16 gShinyOverworldPalette_Araquanid[] = INCBIN_U16("graphics/pokemon/araquanid/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Arboliva gShinyOverworldPalette_Arboliva
-const u16 gShinyOverworldPalette_Arboliva[] = INCBIN_U16("graphics/pokemon/arboliva/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_ArcanineHisui gShinyOverworldPalette_ArcanineHisui
-const u16 gShinyOverworldPalette_ArcanineHisui[] = INCBIN_U16("graphics/pokemon/arcanine/hisui/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Archaludon gShinyOverworldPalette_Archaludon
-const u16 gShinyOverworldPalette_Archaludon[] = INCBIN_U16("graphics/pokemon/archaludon/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Archen gShinyOverworldPalette_Archen
-extern const __typeof__(gOverworldPalette_Archen) gShinyOverworldPalette_Archen __attribute__((alias("gOverworldPalette_Archen")));
-#define gShinyOverworldPalette_Archeops gShinyOverworldPalette_Archeops
-extern const __typeof__(gOverworldPalette_Archeops) gShinyOverworldPalette_Archeops __attribute__((alias("gOverworldPalette_Archeops")));
-#define gShinyOverworldPalette_Arctibax gShinyOverworldPalette_Arctibax
-const u16 gShinyOverworldPalette_Arctibax[] = INCBIN_U16("graphics/pokemon/arctibax/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Arctovish gShinyOverworldPalette_Arctovish
-const u16 gShinyOverworldPalette_Arctovish[] = INCBIN_U16("graphics/pokemon/arctovish/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Arctozolt gShinyOverworldPalette_Arctozolt
-const u16 gShinyOverworldPalette_Arctozolt[] = INCBIN_U16("graphics/pokemon/arctozolt/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Armarouge gShinyOverworldPalette_Armarouge
-const u16 gShinyOverworldPalette_Armarouge[] = INCBIN_U16("graphics/pokemon/armarouge/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Aromatisse gShinyOverworldPalette_Aromatisse
-const u16 gShinyOverworldPalette_Aromatisse[] = INCBIN_U16("graphics/pokemon/aromatisse/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Arrokuda gShinyOverworldPalette_Arrokuda
-const u16 gShinyOverworldPalette_Arrokuda[] = INCBIN_U16("graphics/pokemon/arrokuda/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_ArticunoGalar gShinyOverworldPalette_ArticunoGalar
-const u16 gShinyOverworldPalette_ArticunoGalar[] = INCBIN_U16("graphics/pokemon/articuno/galar/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Audino gShinyOverworldPalette_Audino
-const u16 gShinyOverworldPalette_Audino[] = INCBIN_U16("graphics/pokemon/audino/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Aurorus gShinyOverworldPalette_Aurorus
-extern const __typeof__(gOverworldPalette_Aurorus) gShinyOverworldPalette_Aurorus __attribute__((alias("gOverworldPalette_Aurorus")));
-#define gShinyOverworldPalette_Avalugg gShinyOverworldPalette_Avalugg
-const u16 gShinyOverworldPalette_Avalugg[] = INCBIN_U16("graphics/pokemon/avalugg/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_AvaluggHisui gShinyOverworldPalette_AvaluggHisui
-const u16 gShinyOverworldPalette_AvaluggHisui[] = INCBIN_U16("graphics/pokemon/avalugg/hisui/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Axew gShinyOverworldPalette_Axew
-const u16 gShinyOverworldPalette_Axew[] = INCBIN_U16("graphics/pokemon/axew/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Azelf gShinyOverworldPalette_Azelf
-const u16 gShinyOverworldPalette_Azelf[] = INCBIN_U16("graphics/pokemon/azelf/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Barbaracle gShinyOverworldPalette_Barbaracle
-const u16 gShinyOverworldPalette_Barbaracle[] = INCBIN_U16("graphics/pokemon/barbaracle/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Barraskewda gShinyOverworldPalette_Barraskewda
-const u16 gShinyOverworldPalette_Barraskewda[] = INCBIN_U16("graphics/pokemon/barraskewda/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_BasculegionF gShinyOverworldPalette_BasculegionF
-const u16 gShinyOverworldPalette_BasculegionF[] = INCBIN_U16("graphics/pokemon/basculegion/f/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_BasculegionM gShinyOverworldPalette_BasculegionM
-const u16 gShinyOverworldPalette_BasculegionM[] = INCBIN_U16("graphics/pokemon/basculegion/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_BasculinBlueStriped gShinyOverworldPalette_BasculinBlueStriped
-const u16 gShinyOverworldPalette_BasculinBlueStriped[] = INCBIN_U16("graphics/pokemon/basculin/blue_striped/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_BasculinRedStriped gShinyOverworldPalette_BasculinRedStriped
-const u16 gShinyOverworldPalette_BasculinRedStriped[] = INCBIN_U16("graphics/pokemon/basculin/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_BasculinWhiteStriped gShinyOverworldPalette_BasculinWhiteStriped
-const u16 gShinyOverworldPalette_BasculinWhiteStriped[] = INCBIN_U16("graphics/pokemon/basculin/white_striped/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Bastiodon gShinyOverworldPalette_Bastiodon
-const u16 gShinyOverworldPalette_Bastiodon[] = INCBIN_U16("graphics/pokemon/bastiodon/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Baxcalibur gShinyOverworldPalette_Baxcalibur
-const u16 gShinyOverworldPalette_Baxcalibur[] = INCBIN_U16("graphics/pokemon/baxcalibur/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Beartic gShinyOverworldPalette_Beartic
-const u16 gShinyOverworldPalette_Beartic[] = INCBIN_U16("graphics/pokemon/beartic/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Beheeyem gShinyOverworldPalette_Beheeyem
-extern const __typeof__(gOverworldPalette_Beheeyem) gShinyOverworldPalette_Beheeyem __attribute__((alias("gOverworldPalette_Beheeyem")));
-#define gShinyOverworldPalette_Bellibolt gShinyOverworldPalette_Bellibolt
-const u16 gShinyOverworldPalette_Bellibolt[] = INCBIN_U16("graphics/pokemon/bellibolt/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Bergmite gShinyOverworldPalette_Bergmite
-extern const __typeof__(gOverworldPalette_Bergmite) gShinyOverworldPalette_Bergmite __attribute__((alias("gOverworldPalette_Bergmite")));
-#define gShinyOverworldPalette_Bewear gShinyOverworldPalette_Bewear
-const u16 gShinyOverworldPalette_Bewear[] = INCBIN_U16("graphics/pokemon/bewear/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Bibarel gShinyOverworldPalette_Bibarel
-const u16 gShinyOverworldPalette_Bibarel[] = INCBIN_U16("graphics/pokemon/bibarel/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Bidoof gShinyOverworldPalette_Bidoof
-const u16 gShinyOverworldPalette_Bidoof[] = INCBIN_U16("graphics/pokemon/bidoof/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Binacle gShinyOverworldPalette_Binacle
-extern const __typeof__(gOverworldPalette_Binacle) gShinyOverworldPalette_Binacle __attribute__((alias("gOverworldPalette_Binacle")));
-#define gShinyOverworldPalette_Bisharp gShinyOverworldPalette_Bisharp
-const u16 gShinyOverworldPalette_Bisharp[] = INCBIN_U16("graphics/pokemon/bisharp/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Blacephalon gShinyOverworldPalette_Blacephalon
-const u16 gShinyOverworldPalette_Blacephalon[] = INCBIN_U16("graphics/pokemon/blacephalon/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Blipbug gShinyOverworldPalette_Blipbug
-const u16 gShinyOverworldPalette_Blipbug[] = INCBIN_U16("graphics/pokemon/blipbug/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Blitzle gShinyOverworldPalette_Blitzle
-const u16 gShinyOverworldPalette_Blitzle[] = INCBIN_U16("graphics/pokemon/blitzle/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Boldore gShinyOverworldPalette_Boldore
-const u16 gShinyOverworldPalette_Boldore[] = INCBIN_U16("graphics/pokemon/boldore/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Boltund gShinyOverworldPalette_Boltund
-const u16 gShinyOverworldPalette_Boltund[] = INCBIN_U16("graphics/pokemon/boltund/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Bombirdier gShinyOverworldPalette_Bombirdier
-const u16 gShinyOverworldPalette_Bombirdier[] = INCBIN_U16("graphics/pokemon/bombirdier/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Bonsly gShinyOverworldPalette_Bonsly
-const u16 gShinyOverworldPalette_Bonsly[] = INCBIN_U16("graphics/pokemon/bonsly/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Bouffalant gShinyOverworldPalette_Bouffalant
-const u16 gShinyOverworldPalette_Bouffalant[] = INCBIN_U16("graphics/pokemon/bouffalant/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Bounsweet gShinyOverworldPalette_Bounsweet
-const u16 gShinyOverworldPalette_Bounsweet[] = INCBIN_U16("graphics/pokemon/bounsweet/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Braixen gShinyOverworldPalette_Braixen
-const u16 gShinyOverworldPalette_Braixen[] = INCBIN_U16("graphics/pokemon/braixen/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Brambleghast gShinyOverworldPalette_Brambleghast
-const u16 gShinyOverworldPalette_Brambleghast[] = INCBIN_U16("graphics/pokemon/brambleghast/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Bramblin gShinyOverworldPalette_Bramblin
-const u16 gShinyOverworldPalette_Bramblin[] = INCBIN_U16("graphics/pokemon/bramblin/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Braviary gShinyOverworldPalette_Braviary
-const u16 gShinyOverworldPalette_Braviary[] = INCBIN_U16("graphics/pokemon/braviary/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_BraviaryHisui gShinyOverworldPalette_BraviaryHisui
-const u16 gShinyOverworldPalette_BraviaryHisui[] = INCBIN_U16("graphics/pokemon/braviary/hisui/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Brionne gShinyOverworldPalette_Brionne
-const u16 gShinyOverworldPalette_Brionne[] = INCBIN_U16("graphics/pokemon/brionne/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Bronzong gShinyOverworldPalette_Bronzong
-const u16 gShinyOverworldPalette_Bronzong[] = INCBIN_U16("graphics/pokemon/bronzong/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Bronzor gShinyOverworldPalette_Bronzor
-const u16 gShinyOverworldPalette_Bronzor[] = INCBIN_U16("graphics/pokemon/bronzor/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_BruteBonnet gShinyOverworldPalette_BruteBonnet
-const u16 gShinyOverworldPalette_BruteBonnet[] = INCBIN_U16("graphics/pokemon/brute_bonnet/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Bruxish gShinyOverworldPalette_Bruxish
-const u16 gShinyOverworldPalette_Bruxish[] = INCBIN_U16("graphics/pokemon/bruxish/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Budew gShinyOverworldPalette_Budew
-const u16 gShinyOverworldPalette_Budew[] = INCBIN_U16("graphics/pokemon/budew/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Buizel gShinyOverworldPalette_Buizel
-const u16 gShinyOverworldPalette_Buizel[] = INCBIN_U16("graphics/pokemon/buizel/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Buneary gShinyOverworldPalette_Buneary
-const u16 gShinyOverworldPalette_Buneary[] = INCBIN_U16("graphics/pokemon/buneary/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_BurmyPlant gShinyOverworldPalette_BurmyPlant
-const u16 gShinyOverworldPalette_BurmyPlant[] = INCBIN_U16("graphics/pokemon/burmy/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_BurmySandy gShinyOverworldPalette_BurmySandy
-const u16 gShinyOverworldPalette_BurmySandy[] = INCBIN_U16("graphics/pokemon/burmy/sandy/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_BurmyTrash gShinyOverworldPalette_BurmyTrash
-const u16 gShinyOverworldPalette_BurmyTrash[] = INCBIN_U16("graphics/pokemon/burmy/trash/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Buzzwole gShinyOverworldPalette_Buzzwole
-const u16 gShinyOverworldPalette_Buzzwole[] = INCBIN_U16("graphics/pokemon/buzzwole/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Calyrex gShinyOverworldPalette_Calyrex
-const u16 gShinyOverworldPalette_Calyrex[] = INCBIN_U16("graphics/pokemon/calyrex/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_CalyrexIce gShinyOverworldPalette_CalyrexIce
-const u16 gShinyOverworldPalette_CalyrexIce[] = INCBIN_U16("graphics/pokemon/calyrex/ice/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_CalyrexShadow gShinyOverworldPalette_CalyrexShadow
-const u16 gShinyOverworldPalette_CalyrexShadow[] = INCBIN_U16("graphics/pokemon/calyrex/shadow/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Capsakid gShinyOverworldPalette_Capsakid
-const u16 gShinyOverworldPalette_Capsakid[] = INCBIN_U16("graphics/pokemon/capsakid/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Carbink gShinyOverworldPalette_Carbink
-const u16 gShinyOverworldPalette_Carbink[] = INCBIN_U16("graphics/pokemon/carbink/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Carkol gShinyOverworldPalette_Carkol
-const u16 gShinyOverworldPalette_Carkol[] = INCBIN_U16("graphics/pokemon/carkol/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Carnivine gShinyOverworldPalette_Carnivine
-const u16 gShinyOverworldPalette_Carnivine[] = INCBIN_U16("graphics/pokemon/carnivine/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Carracosta gShinyOverworldPalette_Carracosta
-const u16 gShinyOverworldPalette_Carracosta[] = INCBIN_U16("graphics/pokemon/carracosta/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_CastformNormal gShinyOverworldPalette_CastformNormal
-extern const __typeof__(gOverworldPalette_Castform) gShinyOverworldPalette_CastformNormal __attribute__((alias("gOverworldPalette_Castform")));
-#define gShinyOverworldPalette_CastformRainy gShinyOverworldPalette_CastformRainy
-extern const __typeof__(gOverworldPalette_CastformRainy) gShinyOverworldPalette_CastformRainy __attribute__((alias("gOverworldPalette_CastformRainy")));
-#define gShinyOverworldPalette_CastformSnowy gShinyOverworldPalette_CastformSnowy
-const u16 gShinyOverworldPalette_CastformSnowy[] = INCBIN_U16("graphics/pokemon/castform/snowy/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_CastformSunny gShinyOverworldPalette_CastformSunny
-const u16 gShinyOverworldPalette_CastformSunny[] = INCBIN_U16("graphics/pokemon/castform/sunny/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Celesteela gShinyOverworldPalette_Celesteela
-const u16 gShinyOverworldPalette_Celesteela[] = INCBIN_U16("graphics/pokemon/celesteela/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Centiskorch gShinyOverworldPalette_Centiskorch
-const u16 gShinyOverworldPalette_Centiskorch[] = INCBIN_U16("graphics/pokemon/centiskorch/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Ceruledge gShinyOverworldPalette_Ceruledge
-const u16 gShinyOverworldPalette_Ceruledge[] = INCBIN_U16("graphics/pokemon/ceruledge/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Cetitan gShinyOverworldPalette_Cetitan
-const u16 gShinyOverworldPalette_Cetitan[] = INCBIN_U16("graphics/pokemon/cetitan/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Cetoddle gShinyOverworldPalette_Cetoddle
-const u16 gShinyOverworldPalette_Cetoddle[] = INCBIN_U16("graphics/pokemon/cetoddle/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Chandelure gShinyOverworldPalette_Chandelure
-const u16 gShinyOverworldPalette_Chandelure[] = INCBIN_U16("graphics/pokemon/chandelure/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Charcadet gShinyOverworldPalette_Charcadet
-const u16 gShinyOverworldPalette_Charcadet[] = INCBIN_U16("graphics/pokemon/charcadet/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_CharizardMegaX gShinyOverworldPalette_CharizardMegaX
-const u16 gShinyOverworldPalette_CharizardMegaX[] = INCBIN_U16("graphics/pokemon/charizard/mega_x/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_CharizardMegaY gShinyOverworldPalette_CharizardMegaY
-const u16 gShinyOverworldPalette_CharizardMegaY[] = INCBIN_U16("graphics/pokemon/charizard/mega_y/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Charjabug gShinyOverworldPalette_Charjabug
-const u16 gShinyOverworldPalette_Charjabug[] = INCBIN_U16("graphics/pokemon/charjabug/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Chatot gShinyOverworldPalette_Chatot
-const u16 gShinyOverworldPalette_Chatot[] = INCBIN_U16("graphics/pokemon/chatot/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_CherrimOvercast gShinyOverworldPalette_CherrimOvercast
-const u16 gShinyOverworldPalette_CherrimOvercast[] = INCBIN_U16("graphics/pokemon/cherrim/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Cherubi gShinyOverworldPalette_Cherubi
-const u16 gShinyOverworldPalette_Cherubi[] = INCBIN_U16("graphics/pokemon/cherubi/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Chesnaught gShinyOverworldPalette_Chesnaught
-extern const __typeof__(gOverworldPalette_ChesnaughtMega) gShinyOverworldPalette_Chesnaught __attribute__((alias("gOverworldPalette_ChesnaughtMega")));
-#define gShinyOverworldPalette_Chespin gShinyOverworldPalette_Chespin
-const u16 gShinyOverworldPalette_Chespin[] = INCBIN_U16("graphics/pokemon/chespin/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Chewtle gShinyOverworldPalette_Chewtle
-const u16 gShinyOverworldPalette_Chewtle[] = INCBIN_U16("graphics/pokemon/chewtle/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_ChiYu gShinyOverworldPalette_ChiYu
-const u16 gShinyOverworldPalette_ChiYu[] = INCBIN_U16("graphics/pokemon/chi_yu/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_ChienPao gShinyOverworldPalette_ChienPao
-const u16 gShinyOverworldPalette_ChienPao[] = INCBIN_U16("graphics/pokemon/chien_pao/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Chimchar gShinyOverworldPalette_Chimchar
-const u16 gShinyOverworldPalette_Chimchar[] = INCBIN_U16("graphics/pokemon/chimchar/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Chingling gShinyOverworldPalette_Chingling
-const u16 gShinyOverworldPalette_Chingling[] = INCBIN_U16("graphics/pokemon/chingling/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Cinccino gShinyOverworldPalette_Cinccino
-const u16 gShinyOverworldPalette_Cinccino[] = INCBIN_U16("graphics/pokemon/cinccino/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Cinderace gShinyOverworldPalette_Cinderace
-const u16 gShinyOverworldPalette_Cinderace[] = INCBIN_U16("graphics/pokemon/cinderace/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Clauncher gShinyOverworldPalette_Clauncher
-const u16 gShinyOverworldPalette_Clauncher[] = INCBIN_U16("graphics/pokemon/clauncher/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Clawitzer gShinyOverworldPalette_Clawitzer
-const u16 gShinyOverworldPalette_Clawitzer[] = INCBIN_U16("graphics/pokemon/clawitzer/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Clobbopus gShinyOverworldPalette_Clobbopus
-const u16 gShinyOverworldPalette_Clobbopus[] = INCBIN_U16("graphics/pokemon/clobbopus/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Clodsire gShinyOverworldPalette_Clodsire
-const u16 gShinyOverworldPalette_Clodsire[] = INCBIN_U16("graphics/pokemon/clodsire/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Coalossal gShinyOverworldPalette_Coalossal
-const u16 gShinyOverworldPalette_Coalossal[] = INCBIN_U16("graphics/pokemon/coalossal/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Cobalion gShinyOverworldPalette_Cobalion
-const u16 gShinyOverworldPalette_Cobalion[] = INCBIN_U16("graphics/pokemon/cobalion/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Cofagrigus gShinyOverworldPalette_Cofagrigus
-extern const __typeof__(gOverworldPalette_CofagrigusMega) gShinyOverworldPalette_Cofagrigus __attribute__((alias("gOverworldPalette_CofagrigusMega")));
-#define gShinyOverworldPalette_Combee gShinyOverworldPalette_Combee
-const u16 gShinyOverworldPalette_Combee[] = INCBIN_U16("graphics/pokemon/combee/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Comfey gShinyOverworldPalette_Comfey
-const u16 gShinyOverworldPalette_Comfey[] = INCBIN_U16("graphics/pokemon/comfey/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Conkeldurr gShinyOverworldPalette_Conkeldurr
-const u16 gShinyOverworldPalette_Conkeldurr[] = INCBIN_U16("graphics/pokemon/conkeldurr/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Copperajah gShinyOverworldPalette_Copperajah
-const u16 gShinyOverworldPalette_Copperajah[] = INCBIN_U16("graphics/pokemon/copperajah/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_CorsolaGalar gShinyOverworldPalette_CorsolaGalar
-const u16 gShinyOverworldPalette_CorsolaGalar[] = INCBIN_U16("graphics/pokemon/corsola/galar/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Corviknight gShinyOverworldPalette_Corviknight
-const u16 gShinyOverworldPalette_Corviknight[] = INCBIN_U16("graphics/pokemon/corviknight/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Corvisquire gShinyOverworldPalette_Corvisquire
-const u16 gShinyOverworldPalette_Corvisquire[] = INCBIN_U16("graphics/pokemon/corvisquire/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Cosmoem gShinyOverworldPalette_Cosmoem
-const u16 gShinyOverworldPalette_Cosmoem[] = INCBIN_U16("graphics/pokemon/cosmoem/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Cosmog gShinyOverworldPalette_Cosmog
-const u16 gShinyOverworldPalette_Cosmog[] = INCBIN_U16("graphics/pokemon/cosmog/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Cottonee gShinyOverworldPalette_Cottonee
-const u16 gShinyOverworldPalette_Cottonee[] = INCBIN_U16("graphics/pokemon/cottonee/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Crabominable gShinyOverworldPalette_Crabominable
-const u16 gShinyOverworldPalette_Crabominable[] = INCBIN_U16("graphics/pokemon/crabominable/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Crabrawler gShinyOverworldPalette_Crabrawler
-const u16 gShinyOverworldPalette_Crabrawler[] = INCBIN_U16("graphics/pokemon/crabrawler/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Cramorant gShinyOverworldPalette_Cramorant
-const u16 gShinyOverworldPalette_Cramorant[] = INCBIN_U16("graphics/pokemon/cramorant/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Cranidos gShinyOverworldPalette_Cranidos
-extern const __typeof__(gOverworldPalette_Cranidos) gShinyOverworldPalette_Cranidos __attribute__((alias("gOverworldPalette_Cranidos")));
-#define gShinyOverworldPalette_Cresselia gShinyOverworldPalette_Cresselia
-const u16 gShinyOverworldPalette_Cresselia[] = INCBIN_U16("graphics/pokemon/cresselia/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Croagunk gShinyOverworldPalette_Croagunk
-const u16 gShinyOverworldPalette_Croagunk[] = INCBIN_U16("graphics/pokemon/croagunk/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Crocalor gShinyOverworldPalette_Crocalor
-const u16 gShinyOverworldPalette_Crocalor[] = INCBIN_U16("graphics/pokemon/crocalor/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Crustle gShinyOverworldPalette_Crustle
-const u16 gShinyOverworldPalette_Crustle[] = INCBIN_U16("graphics/pokemon/crustle/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Cryogonal gShinyOverworldPalette_Cryogonal
-extern const __typeof__(gOverworldPalette_Cryogonal) gShinyOverworldPalette_Cryogonal __attribute__((alias("gOverworldPalette_Cryogonal")));
-#define gShinyOverworldPalette_Cubchoo gShinyOverworldPalette_Cubchoo
-const u16 gShinyOverworldPalette_Cubchoo[] = INCBIN_U16("graphics/pokemon/cubchoo/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Cufant gShinyOverworldPalette_Cufant
-const u16 gShinyOverworldPalette_Cufant[] = INCBIN_U16("graphics/pokemon/cufant/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Cursola gShinyOverworldPalette_Cursola
-const u16 gShinyOverworldPalette_Cursola[] = INCBIN_U16("graphics/pokemon/cursola/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Cutiefly gShinyOverworldPalette_Cutiefly
-const u16 gShinyOverworldPalette_Cutiefly[] = INCBIN_U16("graphics/pokemon/cutiefly/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Cyclizar gShinyOverworldPalette_Cyclizar
-const u16 gShinyOverworldPalette_Cyclizar[] = INCBIN_U16("graphics/pokemon/cyclizar/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Dachsbun gShinyOverworldPalette_Dachsbun
-const u16 gShinyOverworldPalette_Dachsbun[] = INCBIN_U16("graphics/pokemon/dachsbun/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Darkrai gShinyOverworldPalette_Darkrai
-const u16 gShinyOverworldPalette_Darkrai[] = INCBIN_U16("graphics/pokemon/darkrai/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_DarmanitanGalarStandard gShinyOverworldPalette_DarmanitanGalarStandard
-const u16 gShinyOverworldPalette_DarmanitanGalarStandard[] = INCBIN_U16("graphics/pokemon/darmanitan/galar_standard/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_DarmanitanStandard gShinyOverworldPalette_DarmanitanStandard
-const u16 gShinyOverworldPalette_DarmanitanStandard[] = INCBIN_U16("graphics/pokemon/darmanitan/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Dartrix gShinyOverworldPalette_Dartrix
-const u16 gShinyOverworldPalette_Dartrix[] = INCBIN_U16("graphics/pokemon/dartrix/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Darumaka gShinyOverworldPalette_Darumaka
-const u16 gShinyOverworldPalette_Darumaka[] = INCBIN_U16("graphics/pokemon/darumaka/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_DarumakaGalar gShinyOverworldPalette_DarumakaGalar
-const u16 gShinyOverworldPalette_DarumakaGalar[] = INCBIN_U16("graphics/pokemon/darumaka/galar/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Decidueye gShinyOverworldPalette_Decidueye
-extern const u16 gShinyOverworldPalette_Decidueye[16] __attribute__((alias("gShinyOverworldPalette_DecidueyeMega")));
-#define gShinyOverworldPalette_DecidueyeHisui gShinyOverworldPalette_DecidueyeHisui
-const u16 gShinyOverworldPalette_DecidueyeHisui[] = INCBIN_U16("graphics/pokemon/decidueye/hisui/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Dedenne gShinyOverworldPalette_Dedenne
-const u16 gShinyOverworldPalette_Dedenne[] = INCBIN_U16("graphics/pokemon/dedenne/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_DeerlingAutumn gShinyOverworldPalette_DeerlingAutumn
-extern const __typeof__(gOverworldPalette_DeerlingAutumn) gShinyOverworldPalette_DeerlingAutumn __attribute__((alias("gOverworldPalette_DeerlingAutumn")));
-#define gShinyOverworldPalette_DeerlingSpring gShinyOverworldPalette_DeerlingSpring
-extern const __typeof__(gOverworldPalette_DeerlingSpring) gShinyOverworldPalette_DeerlingSpring __attribute__((alias("gOverworldPalette_DeerlingSpring")));
-#define gShinyOverworldPalette_DeerlingSummer gShinyOverworldPalette_DeerlingSummer
-const u16 gShinyOverworldPalette_DeerlingSummer[] = INCBIN_U16("graphics/pokemon/deerling/summer/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_DeerlingWinter gShinyOverworldPalette_DeerlingWinter
-extern const __typeof__(gOverworldPalette_DeerlingWinter) gShinyOverworldPalette_DeerlingWinter __attribute__((alias("gOverworldPalette_DeerlingWinter")));
-#define gShinyOverworldPalette_Deino gShinyOverworldPalette_Deino
-extern const __typeof__(gOverworldPalette_Deino) gShinyOverworldPalette_Deino __attribute__((alias("gOverworldPalette_Deino")));
-#define gShinyOverworldPalette_Delphox gShinyOverworldPalette_Delphox
-extern const u16 gShinyOverworldPalette_Delphox[16] __attribute__((alias("gShinyOverworldPalette_DelphoxMega")));
-#define gShinyOverworldPalette_DeoxysAttack gShinyOverworldPalette_DeoxysAttack
-const u16 gShinyOverworldPalette_DeoxysAttack[] = INCBIN_U16("graphics/pokemon/deoxys/attack/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_DeoxysDefense gShinyOverworldPalette_DeoxysDefense
-const u16 gShinyOverworldPalette_DeoxysDefense[] = INCBIN_U16("graphics/pokemon/deoxys/defense/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_DeoxysNormal gShinyOverworldPalette_DeoxysNormal
-extern const u16 gShinyOverworldPalette_DeoxysNormal[16] __attribute__((alias("gShinyOverworldPalette_Deoxys")));
-#define gShinyOverworldPalette_DeoxysSpeed gShinyOverworldPalette_DeoxysSpeed
-const u16 gShinyOverworldPalette_DeoxysSpeed[] = INCBIN_U16("graphics/pokemon/deoxys/speed/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Dewott gShinyOverworldPalette_Dewott
-const u16 gShinyOverworldPalette_Dewott[] = INCBIN_U16("graphics/pokemon/dewott/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Dewpider gShinyOverworldPalette_Dewpider
-const u16 gShinyOverworldPalette_Dewpider[] = INCBIN_U16("graphics/pokemon/dewpider/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Dhelmise gShinyOverworldPalette_Dhelmise
-const u16 gShinyOverworldPalette_Dhelmise[] = INCBIN_U16("graphics/pokemon/dhelmise/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Dialga gShinyOverworldPalette_Dialga
-const u16 gShinyOverworldPalette_Dialga[] = INCBIN_U16("graphics/pokemon/dialga/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_DialgaOrigin gShinyOverworldPalette_DialgaOrigin
-const u16 gShinyOverworldPalette_DialgaOrigin[] = INCBIN_U16("graphics/pokemon/dialga/origin/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Diancie gShinyOverworldPalette_Diancie
-extern const __typeof__(gOverworldPalette_Diancie) gShinyOverworldPalette_Diancie __attribute__((alias("gOverworldPalette_Diancie")));
-#define gShinyOverworldPalette_DiglettAlola gShinyOverworldPalette_DiglettAlola
-const u16 gShinyOverworldPalette_DiglettAlola[] = INCBIN_U16("graphics/pokemon/diglett/alola/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Dipplin gShinyOverworldPalette_Dipplin
-const u16 gShinyOverworldPalette_Dipplin[] = INCBIN_U16("graphics/pokemon/dipplin/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Dolliv gShinyOverworldPalette_Dolliv
-const u16 gShinyOverworldPalette_Dolliv[] = INCBIN_U16("graphics/pokemon/dolliv/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Dondozo gShinyOverworldPalette_Dondozo
-const u16 gShinyOverworldPalette_Dondozo[] = INCBIN_U16("graphics/pokemon/dondozo/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Dottler gShinyOverworldPalette_Dottler
-const u16 gShinyOverworldPalette_Dottler[] = INCBIN_U16("graphics/pokemon/dottler/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Doublade gShinyOverworldPalette_Doublade
-extern const __typeof__(gOverworldPalette_Doublade) gShinyOverworldPalette_Doublade __attribute__((alias("gOverworldPalette_Doublade")));
-#define gShinyOverworldPalette_Dracovish gShinyOverworldPalette_Dracovish
-const u16 gShinyOverworldPalette_Dracovish[] = INCBIN_U16("graphics/pokemon/dracovish/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Dracozolt gShinyOverworldPalette_Dracozolt
-const u16 gShinyOverworldPalette_Dracozolt[] = INCBIN_U16("graphics/pokemon/dracozolt/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Dragalge gShinyOverworldPalette_Dragalge
-extern const __typeof__(gOverworldPalette_Dragalge) gShinyOverworldPalette_Dragalge __attribute__((alias("gOverworldPalette_Dragalge")));
-#define gShinyOverworldPalette_Dragapult gShinyOverworldPalette_Dragapult
-const u16 gShinyOverworldPalette_Dragapult[] = INCBIN_U16("graphics/pokemon/dragapult/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Drakloak gShinyOverworldPalette_Drakloak
-const u16 gShinyOverworldPalette_Drakloak[] = INCBIN_U16("graphics/pokemon/drakloak/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Drampa gShinyOverworldPalette_Drampa
-const u16 gShinyOverworldPalette_Drampa[] = INCBIN_U16("graphics/pokemon/drampa/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Drapion gShinyOverworldPalette_Drapion
-const u16 gShinyOverworldPalette_Drapion[] = INCBIN_U16("graphics/pokemon/drapion/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Drednaw gShinyOverworldPalette_Drednaw
-const u16 gShinyOverworldPalette_Drednaw[] = INCBIN_U16("graphics/pokemon/drednaw/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Dreepy gShinyOverworldPalette_Dreepy
-const u16 gShinyOverworldPalette_Dreepy[] = INCBIN_U16("graphics/pokemon/dreepy/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Drifblim gShinyOverworldPalette_Drifblim
-const u16 gShinyOverworldPalette_Drifblim[] = INCBIN_U16("graphics/pokemon/drifblim/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Drifloon gShinyOverworldPalette_Drifloon
-const u16 gShinyOverworldPalette_Drifloon[] = INCBIN_U16("graphics/pokemon/drifloon/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Drilbur gShinyOverworldPalette_Drilbur
-const u16 gShinyOverworldPalette_Drilbur[] = INCBIN_U16("graphics/pokemon/drilbur/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Drizzile gShinyOverworldPalette_Drizzile
-const u16 gShinyOverworldPalette_Drizzile[] = INCBIN_U16("graphics/pokemon/drizzile/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Druddigon gShinyOverworldPalette_Druddigon
-extern const __typeof__(gOverworldPalette_Druddigon) gShinyOverworldPalette_Druddigon __attribute__((alias("gOverworldPalette_Druddigon")));
-#define gShinyOverworldPalette_Dubwool gShinyOverworldPalette_Dubwool
-const u16 gShinyOverworldPalette_Dubwool[] = INCBIN_U16("graphics/pokemon/dubwool/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Ducklett gShinyOverworldPalette_Ducklett
-const u16 gShinyOverworldPalette_Ducklett[] = INCBIN_U16("graphics/pokemon/ducklett/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Dudunsparce gShinyOverworldPalette_Dudunsparce
-const u16 gShinyOverworldPalette_Dudunsparce[] = INCBIN_U16("graphics/pokemon/dudunsparce/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_DudunsparceThreeSegment gShinyOverworldPalette_DudunsparceThreeSegment
-const u16 gShinyOverworldPalette_DudunsparceThreeSegment[] = INCBIN_U16("graphics/pokemon/dudunsparce/three_segment/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_DugtrioAlola gShinyOverworldPalette_DugtrioAlola
-const u16 gShinyOverworldPalette_DugtrioAlola[] = INCBIN_U16("graphics/pokemon/dugtrio/alola/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Duosion gShinyOverworldPalette_Duosion
-const u16 gShinyOverworldPalette_Duosion[] = INCBIN_U16("graphics/pokemon/duosion/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Duraludon gShinyOverworldPalette_Duraludon
-const u16 gShinyOverworldPalette_Duraludon[] = INCBIN_U16("graphics/pokemon/duraludon/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Durant gShinyOverworldPalette_Durant
-const u16 gShinyOverworldPalette_Durant[] = INCBIN_U16("graphics/pokemon/durant/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Dusknoir gShinyOverworldPalette_Dusknoir
-const u16 gShinyOverworldPalette_Dusknoir[] = INCBIN_U16("graphics/pokemon/dusknoir/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Dwebble gShinyOverworldPalette_Dwebble
-const u16 gShinyOverworldPalette_Dwebble[] = INCBIN_U16("graphics/pokemon/dwebble/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Eelektrik gShinyOverworldPalette_Eelektrik
-const u16 gShinyOverworldPalette_Eelektrik[] = INCBIN_U16("graphics/pokemon/eelektrik/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Eelektross gShinyOverworldPalette_Eelektross
-const u16 gShinyOverworldPalette_Eelektross[] = INCBIN_U16("graphics/pokemon/eelektross/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_EiscueIce gShinyOverworldPalette_EiscueIce
-const u16 gShinyOverworldPalette_EiscueIce[] = INCBIN_U16("graphics/pokemon/eiscue/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Eldegoss gShinyOverworldPalette_Eldegoss
-const u16 gShinyOverworldPalette_Eldegoss[] = INCBIN_U16("graphics/pokemon/eldegoss/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Electivire gShinyOverworldPalette_Electivire
-const u16 gShinyOverworldPalette_Electivire[] = INCBIN_U16("graphics/pokemon/electivire/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_ElectrodeHisui gShinyOverworldPalette_ElectrodeHisui
-const u16 gShinyOverworldPalette_ElectrodeHisui[] = INCBIN_U16("graphics/pokemon/electrode/hisui/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Elgyem gShinyOverworldPalette_Elgyem
-extern const __typeof__(gOverworldPalette_Elgyem) gShinyOverworldPalette_Elgyem __attribute__((alias("gOverworldPalette_Elgyem")));
-#define gShinyOverworldPalette_Emboar gShinyOverworldPalette_Emboar
-extern const u16 gShinyOverworldPalette_Emboar[16] __attribute__((alias("gShinyOverworldPalette_EmboarMega")));
-#define gShinyOverworldPalette_Emolga gShinyOverworldPalette_Emolga
-const u16 gShinyOverworldPalette_Emolga[] = INCBIN_U16("graphics/pokemon/emolga/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Empoleon gShinyOverworldPalette_Empoleon
-const u16 gShinyOverworldPalette_Empoleon[] = INCBIN_U16("graphics/pokemon/empoleon/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_EnamorusIncarnate gShinyOverworldPalette_EnamorusIncarnate
-const u16 gShinyOverworldPalette_EnamorusIncarnate[] = INCBIN_U16("graphics/pokemon/enamorus/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_EnamorusTherian gShinyOverworldPalette_EnamorusTherian
-extern const __typeof__(gOverworldPalette_EnamorusTherian) gShinyOverworldPalette_EnamorusTherian __attribute__((alias("gOverworldPalette_EnamorusTherian")));
-#define gShinyOverworldPalette_Escavalier gShinyOverworldPalette_Escavalier
-const u16 gShinyOverworldPalette_Escavalier[] = INCBIN_U16("graphics/pokemon/escavalier/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Espathra gShinyOverworldPalette_Espathra
-const u16 gShinyOverworldPalette_Espathra[] = INCBIN_U16("graphics/pokemon/espathra/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Espurr gShinyOverworldPalette_Espurr
-const u16 gShinyOverworldPalette_Espurr[] = INCBIN_U16("graphics/pokemon/espurr/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Eternatus gShinyOverworldPalette_Eternatus
-const u16 gShinyOverworldPalette_Eternatus[] = INCBIN_U16("graphics/pokemon/eternatus/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Excadrill gShinyOverworldPalette_Excadrill
-const u16 gShinyOverworldPalette_Excadrill[] = INCBIN_U16("graphics/pokemon/excadrill/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_ExeggutorAlola gShinyOverworldPalette_ExeggutorAlola
-const u16 gShinyOverworldPalette_ExeggutorAlola[] = INCBIN_U16("graphics/pokemon/exeggutor/alola/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Falinks gShinyOverworldPalette_Falinks
-const u16 gShinyOverworldPalette_Falinks[] = INCBIN_U16("graphics/pokemon/falinks/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_FarfetchdGalar gShinyOverworldPalette_FarfetchdGalar
-const u16 gShinyOverworldPalette_FarfetchdGalar[] = INCBIN_U16("graphics/pokemon/farfetchd/galar/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Farigiraf gShinyOverworldPalette_Farigiraf
-const u16 gShinyOverworldPalette_Farigiraf[] = INCBIN_U16("graphics/pokemon/farigiraf/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Fennekin gShinyOverworldPalette_Fennekin
-const u16 gShinyOverworldPalette_Fennekin[] = INCBIN_U16("graphics/pokemon/fennekin/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Ferroseed gShinyOverworldPalette_Ferroseed
-extern const __typeof__(gOverworldPalette_Ferroseed) gShinyOverworldPalette_Ferroseed __attribute__((alias("gOverworldPalette_Ferroseed")));
-#define gShinyOverworldPalette_Ferrothorn gShinyOverworldPalette_Ferrothorn
-const u16 gShinyOverworldPalette_Ferrothorn[] = INCBIN_U16("graphics/pokemon/ferrothorn/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Fezandipiti gShinyOverworldPalette_Fezandipiti
-const u16 gShinyOverworldPalette_Fezandipiti[] = INCBIN_U16("graphics/pokemon/fezandipiti/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Fidough gShinyOverworldPalette_Fidough
-const u16 gShinyOverworldPalette_Fidough[] = INCBIN_U16("graphics/pokemon/fidough/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Finizen gShinyOverworldPalette_Finizen
-const u16 gShinyOverworldPalette_Finizen[] = INCBIN_U16("graphics/pokemon/finizen/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Finneon gShinyOverworldPalette_Finneon
-const u16 gShinyOverworldPalette_Finneon[] = INCBIN_U16("graphics/pokemon/finneon/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Flamigo gShinyOverworldPalette_Flamigo
-const u16 gShinyOverworldPalette_Flamigo[] = INCBIN_U16("graphics/pokemon/flamigo/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Flapple gShinyOverworldPalette_Flapple
-const u16 gShinyOverworldPalette_Flapple[] = INCBIN_U16("graphics/pokemon/flapple/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Flittle gShinyOverworldPalette_Flittle
-const u16 gShinyOverworldPalette_Flittle[] = INCBIN_U16("graphics/pokemon/flittle/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Floatzel gShinyOverworldPalette_Floatzel
-const u16 gShinyOverworldPalette_Floatzel[] = INCBIN_U16("graphics/pokemon/floatzel/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Floragato gShinyOverworldPalette_Floragato
-const u16 gShinyOverworldPalette_Floragato[] = INCBIN_U16("graphics/pokemon/floragato/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_FlutterMane gShinyOverworldPalette_FlutterMane
-const u16 gShinyOverworldPalette_FlutterMane[] = INCBIN_U16("graphics/pokemon/flutter_mane/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Fomantis gShinyOverworldPalette_Fomantis
-const u16 gShinyOverworldPalette_Fomantis[] = INCBIN_U16("graphics/pokemon/fomantis/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Foongus gShinyOverworldPalette_Foongus
-extern const __typeof__(gOverworldPalette_Foongus) gShinyOverworldPalette_Foongus __attribute__((alias("gOverworldPalette_Foongus")));
-#define gShinyOverworldPalette_Fraxure gShinyOverworldPalette_Fraxure
-extern const __typeof__(gOverworldPalette_Fraxure) gShinyOverworldPalette_Fraxure __attribute__((alias("gOverworldPalette_Fraxure")));
-#define gShinyOverworldPalette_Frigibax gShinyOverworldPalette_Frigibax
-const u16 gShinyOverworldPalette_Frigibax[] = INCBIN_U16("graphics/pokemon/frigibax/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Frillish gShinyOverworldPalette_Frillish
-extern const __typeof__(gOverworldPalette_Frillish) gShinyOverworldPalette_Frillish __attribute__((alias("gOverworldPalette_Frillish")));
-#define gShinyOverworldPalette_FrillishF gShinyOverworldPalette_FrillishF
-const u16 gShinyOverworldPalette_FrillishF[] = INCBIN_U16("graphics/pokemon/frillish/overworld_shinyf.gbapal");
-#define gShinyOverworldPalette_Froakie gShinyOverworldPalette_Froakie
-const u16 gShinyOverworldPalette_Froakie[] = INCBIN_U16("graphics/pokemon/froakie/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Frogadier gShinyOverworldPalette_Frogadier
-const u16 gShinyOverworldPalette_Frogadier[] = INCBIN_U16("graphics/pokemon/frogadier/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Froslass gShinyOverworldPalette_Froslass
-const u16 gShinyOverworldPalette_Froslass[] = INCBIN_U16("graphics/pokemon/froslass/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Frosmoth gShinyOverworldPalette_Frosmoth
-const u16 gShinyOverworldPalette_Frosmoth[] = INCBIN_U16("graphics/pokemon/frosmoth/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Fuecoco gShinyOverworldPalette_Fuecoco
-const u16 gShinyOverworldPalette_Fuecoco[] = INCBIN_U16("graphics/pokemon/fuecoco/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Gabite gShinyOverworldPalette_Gabite
-const u16 gShinyOverworldPalette_Gabite[] = INCBIN_U16("graphics/pokemon/gabite/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Gallade gShinyOverworldPalette_Gallade
-const u16 gShinyOverworldPalette_Gallade[] = INCBIN_U16("graphics/pokemon/gallade/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Galvantula gShinyOverworldPalette_Galvantula
-const u16 gShinyOverworldPalette_Galvantula[] = INCBIN_U16("graphics/pokemon/galvantula/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Garbodor gShinyOverworldPalette_Garbodor
-extern const u16 gShinyOverworldPalette_Garbodor[16] __attribute__((alias("gShinyOverworldPalette_GarbodorMega")));
-#define gShinyOverworldPalette_Garchomp gShinyOverworldPalette_Garchomp
-const u16 gShinyOverworldPalette_Garchomp[] = INCBIN_U16("graphics/pokemon/garchomp/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Garganacl gShinyOverworldPalette_Garganacl
-const u16 gShinyOverworldPalette_Garganacl[] = INCBIN_U16("graphics/pokemon/garganacl/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_GastrodonEast gShinyOverworldPalette_GastrodonEast
-const u16 gShinyOverworldPalette_GastrodonEast[] = INCBIN_U16("graphics/pokemon/gastrodon/east/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_GastrodonWestSea gShinyOverworldPalette_GastrodonWestSea
-const u16 gShinyOverworldPalette_GastrodonWestSea[] = INCBIN_U16("graphics/pokemon/gastrodon/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Genesect gShinyOverworldPalette_Genesect
-const u16 gShinyOverworldPalette_Genesect[] = INCBIN_U16("graphics/pokemon/genesect/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_GeodudeAlola gShinyOverworldPalette_GeodudeAlola
-const u16 gShinyOverworldPalette_GeodudeAlola[] = INCBIN_U16("graphics/pokemon/geodude/alola/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Gholdengo gShinyOverworldPalette_Gholdengo
-const u16 gShinyOverworldPalette_Gholdengo[] = INCBIN_U16("graphics/pokemon/gholdengo/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Gible gShinyOverworldPalette_Gible
-const u16 gShinyOverworldPalette_Gible[] = INCBIN_U16("graphics/pokemon/gible/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Gigalith gShinyOverworldPalette_Gigalith
-const u16 gShinyOverworldPalette_Gigalith[] = INCBIN_U16("graphics/pokemon/gigalith/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_GimmighoulChest gShinyOverworldPalette_GimmighoulChest
-const u16 gShinyOverworldPalette_GimmighoulChest[] = INCBIN_U16("graphics/pokemon/gimmighoul/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_GiratinaAltered gShinyOverworldPalette_GiratinaAltered
-const u16 gShinyOverworldPalette_GiratinaAltered[] = INCBIN_U16("graphics/pokemon/giratina/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_GiratinaOrigin gShinyOverworldPalette_GiratinaOrigin
-const u16 gShinyOverworldPalette_GiratinaOrigin[] = INCBIN_U16("graphics/pokemon/giratina/origin/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Glaceon gShinyOverworldPalette_Glaceon
-const u16 gShinyOverworldPalette_Glaceon[] = INCBIN_U16("graphics/pokemon/glaceon/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Glameow gShinyOverworldPalette_Glameow
-const u16 gShinyOverworldPalette_Glameow[] = INCBIN_U16("graphics/pokemon/glameow/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Glastrier gShinyOverworldPalette_Glastrier
-const u16 gShinyOverworldPalette_Glastrier[] = INCBIN_U16("graphics/pokemon/glastrier/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Glimmet gShinyOverworldPalette_Glimmet
-const u16 gShinyOverworldPalette_Glimmet[] = INCBIN_U16("graphics/pokemon/glimmet/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Glimmora gShinyOverworldPalette_Glimmora
-const u16 gShinyOverworldPalette_Glimmora[] = INCBIN_U16("graphics/pokemon/glimmora/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Gliscor gShinyOverworldPalette_Gliscor
-const u16 gShinyOverworldPalette_Gliscor[] = INCBIN_U16("graphics/pokemon/gliscor/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Gogoat gShinyOverworldPalette_Gogoat
-const u16 gShinyOverworldPalette_Gogoat[] = INCBIN_U16("graphics/pokemon/gogoat/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_GolemAlola gShinyOverworldPalette_GolemAlola
-const u16 gShinyOverworldPalette_GolemAlola[] = INCBIN_U16("graphics/pokemon/golem/alola/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Golett gShinyOverworldPalette_Golett
-extern const __typeof__(gOverworldPalette_Golett) gShinyOverworldPalette_Golett __attribute__((alias("gOverworldPalette_Golett")));
-#define gShinyOverworldPalette_Golisopod gShinyOverworldPalette_Golisopod
-const u16 gShinyOverworldPalette_Golisopod[] = INCBIN_U16("graphics/pokemon/golisopod/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Golurk gShinyOverworldPalette_Golurk
-const u16 gShinyOverworldPalette_Golurk[] = INCBIN_U16("graphics/pokemon/golurk/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Goodra gShinyOverworldPalette_Goodra
-const u16 gShinyOverworldPalette_Goodra[] = INCBIN_U16("graphics/pokemon/goodra/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_GoodraHisui gShinyOverworldPalette_GoodraHisui
-const u16 gShinyOverworldPalette_GoodraHisui[] = INCBIN_U16("graphics/pokemon/goodra/hisui/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Goomy gShinyOverworldPalette_Goomy
-const u16 gShinyOverworldPalette_Goomy[] = INCBIN_U16("graphics/pokemon/goomy/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Gossifleur gShinyOverworldPalette_Gossifleur
-const u16 gShinyOverworldPalette_Gossifleur[] = INCBIN_U16("graphics/pokemon/gossifleur/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Gothita gShinyOverworldPalette_Gothita
-const u16 gShinyOverworldPalette_Gothita[] = INCBIN_U16("graphics/pokemon/gothita/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Gothitelle gShinyOverworldPalette_Gothitelle
-const u16 gShinyOverworldPalette_Gothitelle[] = INCBIN_U16("graphics/pokemon/gothitelle/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Gothorita gShinyOverworldPalette_Gothorita
-const u16 gShinyOverworldPalette_Gothorita[] = INCBIN_U16("graphics/pokemon/gothorita/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_GougingFire gShinyOverworldPalette_GougingFire
-const u16 gShinyOverworldPalette_GougingFire[] = INCBIN_U16("graphics/pokemon/gouging_fire/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Gourgeist gShinyOverworldPalette_Gourgeist
-const u16 gShinyOverworldPalette_Gourgeist[] = INCBIN_U16("graphics/pokemon/gourgeist/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Grafaiai gShinyOverworldPalette_Grafaiai
-const u16 gShinyOverworldPalette_Grafaiai[] = INCBIN_U16("graphics/pokemon/grafaiai/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Grapploct gShinyOverworldPalette_Grapploct
-const u16 gShinyOverworldPalette_Grapploct[] = INCBIN_U16("graphics/pokemon/grapploct/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_GravelerAlola gShinyOverworldPalette_GravelerAlola
-const u16 gShinyOverworldPalette_GravelerAlola[] = INCBIN_U16("graphics/pokemon/graveler/alola/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_GreatTusk gShinyOverworldPalette_GreatTusk
-const u16 gShinyOverworldPalette_GreatTusk[] = INCBIN_U16("graphics/pokemon/great_tusk/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Greavard gShinyOverworldPalette_Greavard
-const u16 gShinyOverworldPalette_Greavard[] = INCBIN_U16("graphics/pokemon/greavard/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Greedent gShinyOverworldPalette_Greedent
-const u16 gShinyOverworldPalette_Greedent[] = INCBIN_U16("graphics/pokemon/greedent/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Greninja gShinyOverworldPalette_Greninja
-extern const u16 gShinyOverworldPalette_Greninja[16] __attribute__((alias("gShinyOverworldPalette_GreninjaMega")));
-#define gShinyOverworldPalette_GrimerAlola gShinyOverworldPalette_GrimerAlola
-const u16 gShinyOverworldPalette_GrimerAlola[] = INCBIN_U16("graphics/pokemon/grimer/alola/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Grimmsnarl gShinyOverworldPalette_Grimmsnarl
-const u16 gShinyOverworldPalette_Grimmsnarl[] = INCBIN_U16("graphics/pokemon/grimmsnarl/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Grookey gShinyOverworldPalette_Grookey
-const u16 gShinyOverworldPalette_Grookey[] = INCBIN_U16("graphics/pokemon/grookey/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Grotle gShinyOverworldPalette_Grotle
-const u16 gShinyOverworldPalette_Grotle[] = INCBIN_U16("graphics/pokemon/grotle/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_GroudonPrimal gShinyOverworldPalette_GroudonPrimal
-const u16 gShinyOverworldPalette_GroudonPrimal[] = INCBIN_U16("graphics/pokemon/groudon/primal/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_GrowlitheHisui gShinyOverworldPalette_GrowlitheHisui
-const u16 gShinyOverworldPalette_GrowlitheHisui[] = INCBIN_U16("graphics/pokemon/growlithe/hisui/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Grubbin gShinyOverworldPalette_Grubbin
-const u16 gShinyOverworldPalette_Grubbin[] = INCBIN_U16("graphics/pokemon/grubbin/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Gumshoos gShinyOverworldPalette_Gumshoos
-const u16 gShinyOverworldPalette_Gumshoos[] = INCBIN_U16("graphics/pokemon/gumshoos/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Gurdurr gShinyOverworldPalette_Gurdurr
-const u16 gShinyOverworldPalette_Gurdurr[] = INCBIN_U16("graphics/pokemon/gurdurr/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Guzzlord gShinyOverworldPalette_Guzzlord
-const u16 gShinyOverworldPalette_Guzzlord[] = INCBIN_U16("graphics/pokemon/guzzlord/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_HakamoO gShinyOverworldPalette_HakamoO
-const u16 gShinyOverworldPalette_HakamoO[] = INCBIN_U16("graphics/pokemon/hakamo_o/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Happiny gShinyOverworldPalette_Happiny
-const u16 gShinyOverworldPalette_Happiny[] = INCBIN_U16("graphics/pokemon/happiny/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Hatenna gShinyOverworldPalette_Hatenna
-const u16 gShinyOverworldPalette_Hatenna[] = INCBIN_U16("graphics/pokemon/hatenna/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Hatterene gShinyOverworldPalette_Hatterene
-const u16 gShinyOverworldPalette_Hatterene[] = INCBIN_U16("graphics/pokemon/hatterene/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Hattrem gShinyOverworldPalette_Hattrem
-const u16 gShinyOverworldPalette_Hattrem[] = INCBIN_U16("graphics/pokemon/hattrem/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Hawlucha gShinyOverworldPalette_Hawlucha
-const u16 gShinyOverworldPalette_Hawlucha[] = INCBIN_U16("graphics/pokemon/hawlucha/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Haxorus gShinyOverworldPalette_Haxorus
-const u16 gShinyOverworldPalette_Haxorus[] = INCBIN_U16("graphics/pokemon/haxorus/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Heatmor gShinyOverworldPalette_Heatmor
-const u16 gShinyOverworldPalette_Heatmor[] = INCBIN_U16("graphics/pokemon/heatmor/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Heatran gShinyOverworldPalette_Heatran
-const u16 gShinyOverworldPalette_Heatran[] = INCBIN_U16("graphics/pokemon/heatran/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Heliolisk gShinyOverworldPalette_Heliolisk
-const u16 gShinyOverworldPalette_Heliolisk[] = INCBIN_U16("graphics/pokemon/heliolisk/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Helioptile gShinyOverworldPalette_Helioptile
-extern const __typeof__(gOverworldPalette_Helioptile) gShinyOverworldPalette_Helioptile __attribute__((alias("gOverworldPalette_Helioptile")));
-#define gShinyOverworldPalette_Herdier gShinyOverworldPalette_Herdier
-const u16 gShinyOverworldPalette_Herdier[] = INCBIN_U16("graphics/pokemon/herdier/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Hippopotas gShinyOverworldPalette_Hippopotas
-const u16 gShinyOverworldPalette_Hippopotas[] = INCBIN_U16("graphics/pokemon/hippopotas/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Hippowdon gShinyOverworldPalette_Hippowdon
-const u16 gShinyOverworldPalette_Hippowdon[] = INCBIN_U16("graphics/pokemon/hippowdon/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_HippowdonF gShinyOverworldPalette_HippowdonF
-const u16 gShinyOverworldPalette_HippowdonF[] = INCBIN_U16("graphics/pokemon/hippowdon/overworld_shinyf.gbapal");
-#define gShinyOverworldPalette_Honchkrow gShinyOverworldPalette_Honchkrow
-const u16 gShinyOverworldPalette_Honchkrow[] = INCBIN_U16("graphics/pokemon/honchkrow/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Honedge gShinyOverworldPalette_Honedge
-const u16 gShinyOverworldPalette_Honedge[] = INCBIN_U16("graphics/pokemon/honedge/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_HoopaConfined gShinyOverworldPalette_HoopaConfined
-const u16 gShinyOverworldPalette_HoopaConfined[] = INCBIN_U16("graphics/pokemon/hoopa/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_HoopaUnbound gShinyOverworldPalette_HoopaUnbound
-const u16 gShinyOverworldPalette_HoopaUnbound[] = INCBIN_U16("graphics/pokemon/hoopa/unbound/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Houndstone gShinyOverworldPalette_Houndstone
-const u16 gShinyOverworldPalette_Houndstone[] = INCBIN_U16("graphics/pokemon/houndstone/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Hydrapple gShinyOverworldPalette_Hydrapple
-const u16 gShinyOverworldPalette_Hydrapple[] = INCBIN_U16("graphics/pokemon/hydrapple/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Hydreigon gShinyOverworldPalette_Hydreigon
-const u16 gShinyOverworldPalette_Hydreigon[] = INCBIN_U16("graphics/pokemon/hydreigon/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Impidimp gShinyOverworldPalette_Impidimp
-const u16 gShinyOverworldPalette_Impidimp[] = INCBIN_U16("graphics/pokemon/impidimp/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Incineroar gShinyOverworldPalette_Incineroar
-extern const u16 gShinyOverworldPalette_Incineroar[16] __attribute__((alias("gShinyOverworldPalette_IncineroarMega")));
-#define gShinyOverworldPalette_IndeedeeF gShinyOverworldPalette_IndeedeeF
-const u16 gShinyOverworldPalette_IndeedeeF[] = INCBIN_U16("graphics/pokemon/indeedee/f/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_IndeedeeM gShinyOverworldPalette_IndeedeeM
-const u16 gShinyOverworldPalette_IndeedeeM[] = INCBIN_U16("graphics/pokemon/indeedee/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Infernape gShinyOverworldPalette_Infernape
-extern const u16 gShinyOverworldPalette_Infernape[16] __attribute__((alias("gShinyOverworldPalette_InfernapeMega")));
-#define gShinyOverworldPalette_Inkay gShinyOverworldPalette_Inkay
-const u16 gShinyOverworldPalette_Inkay[] = INCBIN_U16("graphics/pokemon/inkay/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Inteleon gShinyOverworldPalette_Inteleon
-const u16 gShinyOverworldPalette_Inteleon[] = INCBIN_U16("graphics/pokemon/inteleon/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_IronBoulder gShinyOverworldPalette_IronBoulder
-const u16 gShinyOverworldPalette_IronBoulder[] = INCBIN_U16("graphics/pokemon/iron_boulder/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_IronBundle gShinyOverworldPalette_IronBundle
-const u16 gShinyOverworldPalette_IronBundle[] = INCBIN_U16("graphics/pokemon/iron_bundle/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_IronCrown gShinyOverworldPalette_IronCrown
-const u16 gShinyOverworldPalette_IronCrown[] = INCBIN_U16("graphics/pokemon/iron_crown/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_IronHands gShinyOverworldPalette_IronHands
-const u16 gShinyOverworldPalette_IronHands[] = INCBIN_U16("graphics/pokemon/iron_hands/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_IronJugulis gShinyOverworldPalette_IronJugulis
-const u16 gShinyOverworldPalette_IronJugulis[] = INCBIN_U16("graphics/pokemon/iron_jugulis/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_IronLeaves gShinyOverworldPalette_IronLeaves
-const u16 gShinyOverworldPalette_IronLeaves[] = INCBIN_U16("graphics/pokemon/iron_leaves/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_IronMoth gShinyOverworldPalette_IronMoth
-const u16 gShinyOverworldPalette_IronMoth[] = INCBIN_U16("graphics/pokemon/iron_moth/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_IronThorns gShinyOverworldPalette_IronThorns
-const u16 gShinyOverworldPalette_IronThorns[] = INCBIN_U16("graphics/pokemon/iron_thorns/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_IronTreads gShinyOverworldPalette_IronTreads
-const u16 gShinyOverworldPalette_IronTreads[] = INCBIN_U16("graphics/pokemon/iron_treads/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_IronValiant gShinyOverworldPalette_IronValiant
-const u16 gShinyOverworldPalette_IronValiant[] = INCBIN_U16("graphics/pokemon/iron_valiant/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_JangmoO gShinyOverworldPalette_JangmoO
-const u16 gShinyOverworldPalette_JangmoO[] = INCBIN_U16("graphics/pokemon/jangmo_o/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Jellicent gShinyOverworldPalette_Jellicent
-extern const __typeof__(gOverworldPalette_Jellicent) gShinyOverworldPalette_Jellicent __attribute__((alias("gOverworldPalette_Jellicent")));
-#define gShinyOverworldPalette_JellicentF gShinyOverworldPalette_JellicentF
-const u16 gShinyOverworldPalette_JellicentF[] = INCBIN_U16("graphics/pokemon/jellicent/overworld_shinyf.gbapal");
-#define gShinyOverworldPalette_Joltik gShinyOverworldPalette_Joltik
-const u16 gShinyOverworldPalette_Joltik[] = INCBIN_U16("graphics/pokemon/joltik/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Karrablast gShinyOverworldPalette_Karrablast
-extern const __typeof__(gOverworldPalette_Karrablast) gShinyOverworldPalette_Karrablast __attribute__((alias("gOverworldPalette_Karrablast")));
-#define gShinyOverworldPalette_Kartana gShinyOverworldPalette_Kartana
-const u16 gShinyOverworldPalette_Kartana[] = INCBIN_U16("graphics/pokemon/kartana/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_KeldeoOrdinary gShinyOverworldPalette_KeldeoOrdinary
-const u16 gShinyOverworldPalette_KeldeoOrdinary[] = INCBIN_U16("graphics/pokemon/keldeo/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Kilowattrel gShinyOverworldPalette_Kilowattrel
-const u16 gShinyOverworldPalette_Kilowattrel[] = INCBIN_U16("graphics/pokemon/kilowattrel/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Kingambit gShinyOverworldPalette_Kingambit
-const u16 gShinyOverworldPalette_Kingambit[] = INCBIN_U16("graphics/pokemon/kingambit/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Klang gShinyOverworldPalette_Klang
-const u16 gShinyOverworldPalette_Klang[] = INCBIN_U16("graphics/pokemon/klang/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Klawf gShinyOverworldPalette_Klawf
-const u16 gShinyOverworldPalette_Klawf[] = INCBIN_U16("graphics/pokemon/klawf/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Kleavor gShinyOverworldPalette_Kleavor
-const u16 gShinyOverworldPalette_Kleavor[] = INCBIN_U16("graphics/pokemon/kleavor/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Klefki gShinyOverworldPalette_Klefki
-extern const __typeof__(gOverworldPalette_Klefki) gShinyOverworldPalette_Klefki __attribute__((alias("gOverworldPalette_Klefki")));
-#define gShinyOverworldPalette_Klink gShinyOverworldPalette_Klink
-const u16 gShinyOverworldPalette_Klink[] = INCBIN_U16("graphics/pokemon/klink/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Klinklang gShinyOverworldPalette_Klinklang
-extern const u16 gShinyOverworldPalette_Klinklang[16] __attribute__((alias("gShinyOverworldPalette_KlinklangMega")));
-#define gShinyOverworldPalette_Komala gShinyOverworldPalette_Komala
-const u16 gShinyOverworldPalette_Komala[] = INCBIN_U16("graphics/pokemon/komala/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_KommoO gShinyOverworldPalette_KommoO
-const u16 gShinyOverworldPalette_KommoO[] = INCBIN_U16("graphics/pokemon/kommo_o/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Koraidon gShinyOverworldPalette_Koraidon
-const u16 gShinyOverworldPalette_Koraidon[] = INCBIN_U16("graphics/pokemon/koraidon/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Kricketot gShinyOverworldPalette_Kricketot
-const u16 gShinyOverworldPalette_Kricketot[] = INCBIN_U16("graphics/pokemon/kricketot/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Kricketune gShinyOverworldPalette_Kricketune
-const u16 gShinyOverworldPalette_Kricketune[] = INCBIN_U16("graphics/pokemon/kricketune/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Krokorok gShinyOverworldPalette_Krokorok
-extern const __typeof__(gOverworldPalette_Krokorok) gShinyOverworldPalette_Krokorok __attribute__((alias("gOverworldPalette_Krokorok")));
-#define gShinyOverworldPalette_Krookodile gShinyOverworldPalette_Krookodile
-const u16 gShinyOverworldPalette_Krookodile[] = INCBIN_U16("graphics/pokemon/krookodile/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Kubfu gShinyOverworldPalette_Kubfu
-const u16 gShinyOverworldPalette_Kubfu[] = INCBIN_U16("graphics/pokemon/kubfu/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_KyogrePrimal gShinyOverworldPalette_KyogrePrimal
-const u16 gShinyOverworldPalette_KyogrePrimal[] = INCBIN_U16("graphics/pokemon/kyogre/primal/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Kyurem gShinyOverworldPalette_Kyurem
-const u16 gShinyOverworldPalette_Kyurem[] = INCBIN_U16("graphics/pokemon/kyurem/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_KyuremBlack gShinyOverworldPalette_KyuremBlack
-const u16 gShinyOverworldPalette_KyuremBlack[] = INCBIN_U16("graphics/pokemon/kyurem/black/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_KyuremWhite gShinyOverworldPalette_KyuremWhite
-const u16 gShinyOverworldPalette_KyuremWhite[] = INCBIN_U16("graphics/pokemon/kyurem/white/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Lampent gShinyOverworldPalette_Lampent
-extern const __typeof__(gOverworldPalette_Lampent) gShinyOverworldPalette_Lampent __attribute__((alias("gOverworldPalette_Lampent")));
-#define gShinyOverworldPalette_LandorusIncarnate gShinyOverworldPalette_LandorusIncarnate
-const u16 gShinyOverworldPalette_LandorusIncarnate[] = INCBIN_U16("graphics/pokemon/landorus/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_LandorusTherian gShinyOverworldPalette_LandorusTherian
-extern const __typeof__(gShinyOverworldPalette_LandorusIncarnate) gShinyOverworldPalette_LandorusTherian __attribute__((alias("gShinyOverworldPalette_LandorusIncarnate")));
-#define gShinyOverworldPalette_Larvesta gShinyOverworldPalette_Larvesta
-const u16 gShinyOverworldPalette_Larvesta[] = INCBIN_U16("graphics/pokemon/larvesta/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Leafeon gShinyOverworldPalette_Leafeon
-const u16 gShinyOverworldPalette_Leafeon[] = INCBIN_U16("graphics/pokemon/leafeon/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Leavanny gShinyOverworldPalette_Leavanny
-extern const __typeof__(gOverworldPalette_Leavanny) gShinyOverworldPalette_Leavanny __attribute__((alias("gOverworldPalette_Leavanny")));
-#define gShinyOverworldPalette_Lechonk gShinyOverworldPalette_Lechonk
-const u16 gShinyOverworldPalette_Lechonk[] = INCBIN_U16("graphics/pokemon/lechonk/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Lickilicky gShinyOverworldPalette_Lickilicky
-const u16 gShinyOverworldPalette_Lickilicky[] = INCBIN_U16("graphics/pokemon/lickilicky/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Liepard gShinyOverworldPalette_Liepard
-const u16 gShinyOverworldPalette_Liepard[] = INCBIN_U16("graphics/pokemon/liepard/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Lilligant gShinyOverworldPalette_Lilligant
-extern const __typeof__(gOverworldPalette_Lilligant) gShinyOverworldPalette_Lilligant __attribute__((alias("gOverworldPalette_Lilligant")));
-#define gShinyOverworldPalette_LilligantHisui gShinyOverworldPalette_LilligantHisui
-const u16 gShinyOverworldPalette_LilligantHisui[] = INCBIN_U16("graphics/pokemon/lilligant/hisui/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Lillipup gShinyOverworldPalette_Lillipup
-const u16 gShinyOverworldPalette_Lillipup[] = INCBIN_U16("graphics/pokemon/lillipup/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_LinooneGalar gShinyOverworldPalette_LinooneGalar
-const u16 gShinyOverworldPalette_LinooneGalar[] = INCBIN_U16("graphics/pokemon/linoone/galar/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Litleo gShinyOverworldPalette_Litleo
-const u16 gShinyOverworldPalette_Litleo[] = INCBIN_U16("graphics/pokemon/litleo/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Litten gShinyOverworldPalette_Litten
-const u16 gShinyOverworldPalette_Litten[] = INCBIN_U16("graphics/pokemon/litten/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Litwick gShinyOverworldPalette_Litwick
-const u16 gShinyOverworldPalette_Litwick[] = INCBIN_U16("graphics/pokemon/litwick/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Lokix gShinyOverworldPalette_Lokix
-const u16 gShinyOverworldPalette_Lokix[] = INCBIN_U16("graphics/pokemon/lokix/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Lopunny gShinyOverworldPalette_Lopunny
-const u16 gShinyOverworldPalette_Lopunny[] = INCBIN_U16("graphics/pokemon/lopunny/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Lucario gShinyOverworldPalette_Lucario
-const u16 gShinyOverworldPalette_Lucario[] = INCBIN_U16("graphics/pokemon/lucario/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Lumineon gShinyOverworldPalette_Lumineon
-const u16 gShinyOverworldPalette_Lumineon[] = INCBIN_U16("graphics/pokemon/lumineon/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Lunala gShinyOverworldPalette_Lunala
-const u16 gShinyOverworldPalette_Lunala[] = INCBIN_U16("graphics/pokemon/lunala/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Lurantis gShinyOverworldPalette_Lurantis
-const u16 gShinyOverworldPalette_Lurantis[] = INCBIN_U16("graphics/pokemon/lurantis/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Luxio gShinyOverworldPalette_Luxio
-const u16 gShinyOverworldPalette_Luxio[] = INCBIN_U16("graphics/pokemon/luxio/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Luxray gShinyOverworldPalette_Luxray
-const u16 gShinyOverworldPalette_Luxray[] = INCBIN_U16("graphics/pokemon/luxray/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_LycanrocDusk gShinyOverworldPalette_LycanrocDusk
-const u16 gShinyOverworldPalette_LycanrocDusk[] = INCBIN_U16("graphics/pokemon/lycanroc/dusk/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_LycanrocMidday gShinyOverworldPalette_LycanrocMidday
-const u16 gShinyOverworldPalette_LycanrocMidday[] = INCBIN_U16("graphics/pokemon/lycanroc/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_LycanrocMidnight gShinyOverworldPalette_LycanrocMidnight
-const u16 gShinyOverworldPalette_LycanrocMidnight[] = INCBIN_U16("graphics/pokemon/lycanroc/midnight/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Mabosstiff gShinyOverworldPalette_Mabosstiff
-const u16 gShinyOverworldPalette_Mabosstiff[] = INCBIN_U16("graphics/pokemon/mabosstiff/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Magearna gShinyOverworldPalette_Magearna
-extern const __typeof__(gOverworldPalette_Magearna) gShinyOverworldPalette_Magearna __attribute__((alias("gOverworldPalette_Magearna")));
-#define gShinyOverworldPalette_MagearnaOriginal gShinyOverworldPalette_MagearnaOriginal
-const u16 gShinyOverworldPalette_MagearnaOriginal[] = INCBIN_U16("graphics/pokemon/magearna/original_color/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Magmortar gShinyOverworldPalette_Magmortar
-const u16 gShinyOverworldPalette_Magmortar[] = INCBIN_U16("graphics/pokemon/magmortar/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Magnezone gShinyOverworldPalette_Magnezone
-const u16 gShinyOverworldPalette_Magnezone[] = INCBIN_U16("graphics/pokemon/magnezone/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Malamar gShinyOverworldPalette_Malamar
-extern const __typeof__(gOverworldPalette_Malamar) gShinyOverworldPalette_Malamar __attribute__((alias("gOverworldPalette_Malamar")));
-#define gShinyOverworldPalette_Mamoswine gShinyOverworldPalette_Mamoswine
-const u16 gShinyOverworldPalette_Mamoswine[] = INCBIN_U16("graphics/pokemon/mamoswine/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Manaphy gShinyOverworldPalette_Manaphy
-const u16 gShinyOverworldPalette_Manaphy[] = INCBIN_U16("graphics/pokemon/manaphy/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Mandibuzz gShinyOverworldPalette_Mandibuzz
-const u16 gShinyOverworldPalette_Mandibuzz[] = INCBIN_U16("graphics/pokemon/mandibuzz/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Mantyke gShinyOverworldPalette_Mantyke
-const u16 gShinyOverworldPalette_Mantyke[] = INCBIN_U16("graphics/pokemon/mantyke/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Maractus gShinyOverworldPalette_Maractus
-const u16 gShinyOverworldPalette_Maractus[] = INCBIN_U16("graphics/pokemon/maractus/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Mareanie gShinyOverworldPalette_Mareanie
-const u16 gShinyOverworldPalette_Mareanie[] = INCBIN_U16("graphics/pokemon/mareanie/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_MarowakAlola gShinyOverworldPalette_MarowakAlola
-const u16 gShinyOverworldPalette_MarowakAlola[] = INCBIN_U16("graphics/pokemon/marowak/alola/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Marshadow gShinyOverworldPalette_Marshadow
-const u16 gShinyOverworldPalette_Marshadow[] = INCBIN_U16("graphics/pokemon/marshadow/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Maschiff gShinyOverworldPalette_Maschiff
-const u16 gShinyOverworldPalette_Maschiff[] = INCBIN_U16("graphics/pokemon/maschiff/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_MausholdFour gShinyOverworldPalette_MausholdFour
-const u16 gShinyOverworldPalette_MausholdFour[] = INCBIN_U16("graphics/pokemon/maushold/four/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_MausholdThree gShinyOverworldPalette_MausholdThree
-extern const __typeof__(gShinyOverworldPalette_MausholdFour) gShinyOverworldPalette_MausholdThree __attribute__((alias("gShinyOverworldPalette_MausholdFour")));
-#define gShinyOverworldPalette_Melmetal gShinyOverworldPalette_Melmetal
-const u16 gShinyOverworldPalette_Melmetal[] = INCBIN_U16("graphics/pokemon/melmetal/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_MeloettaAria gShinyOverworldPalette_MeloettaAria
-const u16 gShinyOverworldPalette_MeloettaAria[] = INCBIN_U16("graphics/pokemon/meloetta/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_MeloettaPirouette gShinyOverworldPalette_MeloettaPirouette
-const u16 gShinyOverworldPalette_MeloettaPirouette[] = INCBIN_U16("graphics/pokemon/meloetta/pirouette/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Meltan gShinyOverworldPalette_Meltan
-const u16 gShinyOverworldPalette_Meltan[] = INCBIN_U16("graphics/pokemon/meltan/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Meowscarada gShinyOverworldPalette_Meowscarada
-const u16 gShinyOverworldPalette_Meowscarada[] = INCBIN_U16("graphics/pokemon/meowscarada/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_MeowsticF gShinyOverworldPalette_MeowsticF
-extern const __typeof__(gOverworldPalette_MeowsticF) gShinyOverworldPalette_MeowsticF __attribute__((alias("gOverworldPalette_MeowsticF")));
-#define gShinyOverworldPalette_MeowsticM gShinyOverworldPalette_MeowsticM
-extern const __typeof__(gOverworldPalette_MeowsticM) gShinyOverworldPalette_MeowsticM __attribute__((alias("gOverworldPalette_MeowsticM")));
-#define gShinyOverworldPalette_MeowthAlola gShinyOverworldPalette_MeowthAlola
-extern const __typeof__(gOverworldPalette_MeowthAlola) gShinyOverworldPalette_MeowthAlola __attribute__((alias("gOverworldPalette_MeowthAlola")));
-#define gShinyOverworldPalette_MeowthGalar gShinyOverworldPalette_MeowthGalar
-const u16 gShinyOverworldPalette_MeowthGalar[] = INCBIN_U16("graphics/pokemon/meowth/galar/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Mesprit gShinyOverworldPalette_Mesprit
-const u16 gShinyOverworldPalette_Mesprit[] = INCBIN_U16("graphics/pokemon/mesprit/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_MewtwoMegaX gShinyOverworldPalette_MewtwoMegaX
-const u16 gShinyOverworldPalette_MewtwoMegaX[] = INCBIN_U16("graphics/pokemon/mewtwo/mega_x/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_MewtwoMegaY gShinyOverworldPalette_MewtwoMegaY
-const u16 gShinyOverworldPalette_MewtwoMegaY[] = INCBIN_U16("graphics/pokemon/mewtwo/mega_y/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Mienfoo gShinyOverworldPalette_Mienfoo
-extern const __typeof__(gOverworldPalette_Mienfoo) gShinyOverworldPalette_Mienfoo __attribute__((alias("gOverworldPalette_Mienfoo")));
-#define gShinyOverworldPalette_Mienshao gShinyOverworldPalette_Mienshao
-const u16 gShinyOverworldPalette_Mienshao[] = INCBIN_U16("graphics/pokemon/mienshao/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Milcery gShinyOverworldPalette_Milcery
-const u16 gShinyOverworldPalette_Milcery[] = INCBIN_U16("graphics/pokemon/milcery/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_MimeJr gShinyOverworldPalette_MimeJr
-const u16 gShinyOverworldPalette_MimeJr[] = INCBIN_U16("graphics/pokemon/mime_jr/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_MimikyuDisguised gShinyOverworldPalette_MimikyuDisguised
-const u16 gShinyOverworldPalette_MimikyuDisguised[] = INCBIN_U16("graphics/pokemon/mimikyu/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Minccino gShinyOverworldPalette_Minccino
-extern const __typeof__(gOverworldPalette_Minccino) gShinyOverworldPalette_Minccino __attribute__((alias("gOverworldPalette_Minccino")));
-#define gShinyOverworldPalette_MiniorMeteor gShinyOverworldPalette_MiniorMeteor
-extern const __typeof__(gOverworldPalette_MiniorMeteor) gShinyOverworldPalette_MiniorMeteor __attribute__((alias("gOverworldPalette_MiniorMeteor")));
-#define gShinyOverworldPalette_Miraidon gShinyOverworldPalette_Miraidon
-const u16 gShinyOverworldPalette_Miraidon[] = INCBIN_U16("graphics/pokemon/miraidon/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Mismagius gShinyOverworldPalette_Mismagius
-const u16 gShinyOverworldPalette_Mismagius[] = INCBIN_U16("graphics/pokemon/mismagius/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_MoltresGalar gShinyOverworldPalette_MoltresGalar
-const u16 gShinyOverworldPalette_MoltresGalar[] = INCBIN_U16("graphics/pokemon/moltres/galar/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Monferno gShinyOverworldPalette_Monferno
-const u16 gShinyOverworldPalette_Monferno[] = INCBIN_U16("graphics/pokemon/monferno/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Morelull gShinyOverworldPalette_Morelull
-const u16 gShinyOverworldPalette_Morelull[] = INCBIN_U16("graphics/pokemon/morelull/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Morgrem gShinyOverworldPalette_Morgrem
-const u16 gShinyOverworldPalette_Morgrem[] = INCBIN_U16("graphics/pokemon/morgrem/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_MorpekoFullBelly gShinyOverworldPalette_MorpekoFullBelly
-const u16 gShinyOverworldPalette_MorpekoFullBelly[] = INCBIN_U16("graphics/pokemon/morpeko/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Mothim gShinyOverworldPalette_Mothim
-const u16 gShinyOverworldPalette_Mothim[] = INCBIN_U16("graphics/pokemon/mothim/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_MrMimeGalar gShinyOverworldPalette_MrMimeGalar
-const u16 gShinyOverworldPalette_MrMimeGalar[] = INCBIN_U16("graphics/pokemon/mr_mime/galar/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_MrRime gShinyOverworldPalette_MrRime
-const u16 gShinyOverworldPalette_MrRime[] = INCBIN_U16("graphics/pokemon/mr_rime/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Mudbray gShinyOverworldPalette_Mudbray
-const u16 gShinyOverworldPalette_Mudbray[] = INCBIN_U16("graphics/pokemon/mudbray/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Mudsdale gShinyOverworldPalette_Mudsdale
-const u16 gShinyOverworldPalette_Mudsdale[] = INCBIN_U16("graphics/pokemon/mudsdale/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_MukAlola gShinyOverworldPalette_MukAlola
-const u16 gShinyOverworldPalette_MukAlola[] = INCBIN_U16("graphics/pokemon/muk/alola/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Munchlax gShinyOverworldPalette_Munchlax
-const u16 gShinyOverworldPalette_Munchlax[] = INCBIN_U16("graphics/pokemon/munchlax/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Munkidori gShinyOverworldPalette_Munkidori
-const u16 gShinyOverworldPalette_Munkidori[] = INCBIN_U16("graphics/pokemon/munkidori/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Munna gShinyOverworldPalette_Munna
-const u16 gShinyOverworldPalette_Munna[] = INCBIN_U16("graphics/pokemon/munna/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Musharna gShinyOverworldPalette_Musharna
-const u16 gShinyOverworldPalette_Musharna[] = INCBIN_U16("graphics/pokemon/musharna/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Nacli gShinyOverworldPalette_Nacli
-const u16 gShinyOverworldPalette_Nacli[] = INCBIN_U16("graphics/pokemon/nacli/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Naclstack gShinyOverworldPalette_Naclstack
-const u16 gShinyOverworldPalette_Naclstack[] = INCBIN_U16("graphics/pokemon/naclstack/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Naganadel gShinyOverworldPalette_Naganadel
-const u16 gShinyOverworldPalette_Naganadel[] = INCBIN_U16("graphics/pokemon/naganadel/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Necrozma gShinyOverworldPalette_Necrozma
-const u16 gShinyOverworldPalette_Necrozma[] = INCBIN_U16("graphics/pokemon/necrozma/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_NecrozmaDawnWings gShinyOverworldPalette_NecrozmaDawnWings
-const u16 gShinyOverworldPalette_NecrozmaDawnWings[] = INCBIN_U16("graphics/pokemon/necrozma/dawn_wings/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_NecrozmaDuskMane gShinyOverworldPalette_NecrozmaDuskMane
-const u16 gShinyOverworldPalette_NecrozmaDuskMane[] = INCBIN_U16("graphics/pokemon/necrozma/dusk_mane/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_NecrozmaUltra gShinyOverworldPalette_NecrozmaUltra
-const u16 gShinyOverworldPalette_NecrozmaUltra[] = INCBIN_U16("graphics/pokemon/necrozma/ultra/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Nickit gShinyOverworldPalette_Nickit
-const u16 gShinyOverworldPalette_Nickit[] = INCBIN_U16("graphics/pokemon/nickit/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Nihilego gShinyOverworldPalette_Nihilego
-const u16 gShinyOverworldPalette_Nihilego[] = INCBIN_U16("graphics/pokemon/nihilego/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_NinetalesAlola gShinyOverworldPalette_NinetalesAlola
-const u16 gShinyOverworldPalette_NinetalesAlola[] = INCBIN_U16("graphics/pokemon/ninetales/alola/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Noibat gShinyOverworldPalette_Noibat
-const u16 gShinyOverworldPalette_Noibat[] = INCBIN_U16("graphics/pokemon/noibat/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Noivern gShinyOverworldPalette_Noivern
-const u16 gShinyOverworldPalette_Noivern[] = INCBIN_U16("graphics/pokemon/noivern/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Nymble gShinyOverworldPalette_Nymble
-const u16 gShinyOverworldPalette_Nymble[] = INCBIN_U16("graphics/pokemon/nymble/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Obstagoon gShinyOverworldPalette_Obstagoon
-const u16 gShinyOverworldPalette_Obstagoon[] = INCBIN_U16("graphics/pokemon/obstagoon/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_OinkologneF gShinyOverworldPalette_OinkologneF
-const u16 gShinyOverworldPalette_OinkologneF[] = INCBIN_U16("graphics/pokemon/oinkologne/f/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_OinkologneM gShinyOverworldPalette_OinkologneM
-const u16 gShinyOverworldPalette_OinkologneM[] = INCBIN_U16("graphics/pokemon/oinkologne/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Okidogi gShinyOverworldPalette_Okidogi
-const u16 gShinyOverworldPalette_Okidogi[] = INCBIN_U16("graphics/pokemon/okidogi/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Oranguru gShinyOverworldPalette_Oranguru
-const u16 gShinyOverworldPalette_Oranguru[] = INCBIN_U16("graphics/pokemon/oranguru/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Orbeetle gShinyOverworldPalette_Orbeetle
-const u16 gShinyOverworldPalette_Orbeetle[] = INCBIN_U16("graphics/pokemon/orbeetle/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_OricorioBaile gShinyOverworldPalette_OricorioBaile
-const u16 gShinyOverworldPalette_OricorioBaile[] = INCBIN_U16("graphics/pokemon/oricorio/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_OricorioPau gShinyOverworldPalette_OricorioPau
-const u16 gShinyOverworldPalette_OricorioPau[] = INCBIN_U16("graphics/pokemon/oricorio/pau/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_OricorioPomPom gShinyOverworldPalette_OricorioPomPom
-const u16 gShinyOverworldPalette_OricorioPomPom[] = INCBIN_U16("graphics/pokemon/oricorio/pom_pom/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_OricorioSensu gShinyOverworldPalette_OricorioSensu
-const u16 gShinyOverworldPalette_OricorioSensu[] = INCBIN_U16("graphics/pokemon/oricorio/sensu/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Orthworm gShinyOverworldPalette_Orthworm
-const u16 gShinyOverworldPalette_Orthworm[] = INCBIN_U16("graphics/pokemon/orthworm/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Oshawott gShinyOverworldPalette_Oshawott
-const u16 gShinyOverworldPalette_Oshawott[] = INCBIN_U16("graphics/pokemon/oshawott/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Overqwil gShinyOverworldPalette_Overqwil
-const u16 gShinyOverworldPalette_Overqwil[] = INCBIN_U16("graphics/pokemon/overqwil/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Pachirisu gShinyOverworldPalette_Pachirisu
-const u16 gShinyOverworldPalette_Pachirisu[] = INCBIN_U16("graphics/pokemon/pachirisu/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_PalafinHero gShinyOverworldPalette_PalafinHero
-const u16 gShinyOverworldPalette_PalafinHero[] = INCBIN_U16("graphics/pokemon/palafin/hero/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_PalafinZero gShinyOverworldPalette_PalafinZero
-const u16 gShinyOverworldPalette_PalafinZero[] = INCBIN_U16("graphics/pokemon/palafin/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Palkia gShinyOverworldPalette_Palkia
-const u16 gShinyOverworldPalette_Palkia[] = INCBIN_U16("graphics/pokemon/palkia/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_PalkiaOrigin gShinyOverworldPalette_PalkiaOrigin
-const u16 gShinyOverworldPalette_PalkiaOrigin[] = INCBIN_U16("graphics/pokemon/palkia/origin/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Palossand gShinyOverworldPalette_Palossand
-const u16 gShinyOverworldPalette_Palossand[] = INCBIN_U16("graphics/pokemon/palossand/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Palpitoad gShinyOverworldPalette_Palpitoad
-const u16 gShinyOverworldPalette_Palpitoad[] = INCBIN_U16("graphics/pokemon/palpitoad/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Pancham gShinyOverworldPalette_Pancham
-const u16 gShinyOverworldPalette_Pancham[] = INCBIN_U16("graphics/pokemon/pancham/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Pangoro gShinyOverworldPalette_Pangoro
-const u16 gShinyOverworldPalette_Pangoro[] = INCBIN_U16("graphics/pokemon/pangoro/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Panpour gShinyOverworldPalette_Panpour
-const u16 gShinyOverworldPalette_Panpour[] = INCBIN_U16("graphics/pokemon/panpour/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Pansage gShinyOverworldPalette_Pansage
-const u16 gShinyOverworldPalette_Pansage[] = INCBIN_U16("graphics/pokemon/pansage/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Pansear gShinyOverworldPalette_Pansear
-const u16 gShinyOverworldPalette_Pansear[] = INCBIN_U16("graphics/pokemon/pansear/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Passimian gShinyOverworldPalette_Passimian
-const u16 gShinyOverworldPalette_Passimian[] = INCBIN_U16("graphics/pokemon/passimian/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Patrat gShinyOverworldPalette_Patrat
-const u16 gShinyOverworldPalette_Patrat[] = INCBIN_U16("graphics/pokemon/patrat/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Pawmi gShinyOverworldPalette_Pawmi
-const u16 gShinyOverworldPalette_Pawmi[] = INCBIN_U16("graphics/pokemon/pawmi/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Pawmo gShinyOverworldPalette_Pawmo
-const u16 gShinyOverworldPalette_Pawmo[] = INCBIN_U16("graphics/pokemon/pawmo/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Pawmot gShinyOverworldPalette_Pawmot
-const u16 gShinyOverworldPalette_Pawmot[] = INCBIN_U16("graphics/pokemon/pawmot/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Pawniard gShinyOverworldPalette_Pawniard
-const u16 gShinyOverworldPalette_Pawniard[] = INCBIN_U16("graphics/pokemon/pawniard/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Pecharunt gShinyOverworldPalette_Pecharunt
-const u16 gShinyOverworldPalette_Pecharunt[] = INCBIN_U16("graphics/pokemon/pecharunt/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Perrserker gShinyOverworldPalette_Perrserker
-const u16 gShinyOverworldPalette_Perrserker[] = INCBIN_U16("graphics/pokemon/perrserker/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_PersianAlola gShinyOverworldPalette_PersianAlola
-const u16 gShinyOverworldPalette_PersianAlola[] = INCBIN_U16("graphics/pokemon/persian/alola/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Petilil gShinyOverworldPalette_Petilil
-extern const __typeof__(gOverworldPalette_Petilil) gShinyOverworldPalette_Petilil __attribute__((alias("gOverworldPalette_Petilil")));
-#define gShinyOverworldPalette_Phantump gShinyOverworldPalette_Phantump
-const u16 gShinyOverworldPalette_Phantump[] = INCBIN_U16("graphics/pokemon/phantump/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Pheromosa gShinyOverworldPalette_Pheromosa
-const u16 gShinyOverworldPalette_Pheromosa[] = INCBIN_U16("graphics/pokemon/pheromosa/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Phione gShinyOverworldPalette_Phione
-const u16 gShinyOverworldPalette_Phione[] = INCBIN_U16("graphics/pokemon/phione/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_PichuSpikyEared gShinyOverworldPalette_PichuSpikyEared
-const u16 gShinyOverworldPalette_PichuSpikyEared[] = INCBIN_U16("graphics/pokemon/pichu/spiky_eared/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Pidove gShinyOverworldPalette_Pidove
-const u16 gShinyOverworldPalette_Pidove[] = INCBIN_U16("graphics/pokemon/pidove/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Pignite gShinyOverworldPalette_Pignite
-const u16 gShinyOverworldPalette_Pignite[] = INCBIN_U16("graphics/pokemon/pignite/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Pikipek gShinyOverworldPalette_Pikipek
-const u16 gShinyOverworldPalette_Pikipek[] = INCBIN_U16("graphics/pokemon/pikipek/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Pincurchin gShinyOverworldPalette_Pincurchin
-const u16 gShinyOverworldPalette_Pincurchin[] = INCBIN_U16("graphics/pokemon/pincurchin/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Piplup gShinyOverworldPalette_Piplup
-const u16 gShinyOverworldPalette_Piplup[] = INCBIN_U16("graphics/pokemon/piplup/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Poipole gShinyOverworldPalette_Poipole
-const u16 gShinyOverworldPalette_Poipole[] = INCBIN_U16("graphics/pokemon/poipole/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Poltchageist gShinyOverworldPalette_Poltchageist
-const u16 gShinyOverworldPalette_Poltchageist[] = INCBIN_U16("graphics/pokemon/poltchageist/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Polteageist gShinyOverworldPalette_Polteageist
-const u16 gShinyOverworldPalette_Polteageist[] = INCBIN_U16("graphics/pokemon/polteageist/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_PonytaGalar gShinyOverworldPalette_PonytaGalar
-const u16 gShinyOverworldPalette_PonytaGalar[] = INCBIN_U16("graphics/pokemon/ponyta/galar/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Popplio gShinyOverworldPalette_Popplio
-const u16 gShinyOverworldPalette_Popplio[] = INCBIN_U16("graphics/pokemon/popplio/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_PorygonZ gShinyOverworldPalette_PorygonZ
-extern const u16 gShinyOverworldPalette_PorygonZ[16] __attribute__((alias("gShinyOverworldPalette_Porygon_zMega")));
-#define gShinyOverworldPalette_Primarina gShinyOverworldPalette_Primarina
-extern const u16 gShinyOverworldPalette_Primarina[16] __attribute__((alias("gShinyOverworldPalette_PrimarinaMega")));
-#define gShinyOverworldPalette_Prinplup gShinyOverworldPalette_Prinplup
-const u16 gShinyOverworldPalette_Prinplup[] = INCBIN_U16("graphics/pokemon/prinplup/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Probopass gShinyOverworldPalette_Probopass
-const u16 gShinyOverworldPalette_Probopass[] = INCBIN_U16("graphics/pokemon/probopass/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Pumpkaboo gShinyOverworldPalette_Pumpkaboo
-const u16 gShinyOverworldPalette_Pumpkaboo[] = INCBIN_U16("graphics/pokemon/pumpkaboo/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Purrloin gShinyOverworldPalette_Purrloin
-const u16 gShinyOverworldPalette_Purrloin[] = INCBIN_U16("graphics/pokemon/purrloin/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Purugly gShinyOverworldPalette_Purugly
-const u16 gShinyOverworldPalette_Purugly[] = INCBIN_U16("graphics/pokemon/purugly/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Pyroar gShinyOverworldPalette_Pyroar
-const u16 gShinyOverworldPalette_Pyroar[] = INCBIN_U16("graphics/pokemon/pyroar/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Pyukumuku gShinyOverworldPalette_Pyukumuku
-const u16 gShinyOverworldPalette_Pyukumuku[] = INCBIN_U16("graphics/pokemon/pyukumuku/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Quaquaval gShinyOverworldPalette_Quaquaval
-const u16 gShinyOverworldPalette_Quaquaval[] = INCBIN_U16("graphics/pokemon/quaquaval/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Quaxly gShinyOverworldPalette_Quaxly
-const u16 gShinyOverworldPalette_Quaxly[] = INCBIN_U16("graphics/pokemon/quaxly/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Quaxwell gShinyOverworldPalette_Quaxwell
-const u16 gShinyOverworldPalette_Quaxwell[] = INCBIN_U16("graphics/pokemon/quaxwell/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Quilladin gShinyOverworldPalette_Quilladin
-const u16 gShinyOverworldPalette_Quilladin[] = INCBIN_U16("graphics/pokemon/quilladin/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_QwilfishHisui gShinyOverworldPalette_QwilfishHisui
-const u16 gShinyOverworldPalette_QwilfishHisui[] = INCBIN_U16("graphics/pokemon/qwilfish/hisui/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Raboot gShinyOverworldPalette_Raboot
-const u16 gShinyOverworldPalette_Raboot[] = INCBIN_U16("graphics/pokemon/raboot/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Rabsca gShinyOverworldPalette_Rabsca
-const u16 gShinyOverworldPalette_Rabsca[] = INCBIN_U16("graphics/pokemon/rabsca/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_RagingBolt gShinyOverworldPalette_RagingBolt
-const u16 gShinyOverworldPalette_RagingBolt[] = INCBIN_U16("graphics/pokemon/raging_bolt/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_RaichuAlola gShinyOverworldPalette_RaichuAlola
-const u16 gShinyOverworldPalette_RaichuAlola[] = INCBIN_U16("graphics/pokemon/raichu/alola/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Rampardos gShinyOverworldPalette_Rampardos
-const u16 gShinyOverworldPalette_Rampardos[] = INCBIN_U16("graphics/pokemon/rampardos/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_RapidashGalar gShinyOverworldPalette_RapidashGalar
-const u16 gShinyOverworldPalette_RapidashGalar[] = INCBIN_U16("graphics/pokemon/rapidash/galar/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_RaticateAlola gShinyOverworldPalette_RaticateAlola
-const u16 gShinyOverworldPalette_RaticateAlola[] = INCBIN_U16("graphics/pokemon/raticate/alola/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_RattataAlola gShinyOverworldPalette_RattataAlola
-const u16 gShinyOverworldPalette_RattataAlola[] = INCBIN_U16("graphics/pokemon/rattata/alola/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Regidrago gShinyOverworldPalette_Regidrago
-const u16 gShinyOverworldPalette_Regidrago[] = INCBIN_U16("graphics/pokemon/regidrago/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Regieleki gShinyOverworldPalette_Regieleki
-const u16 gShinyOverworldPalette_Regieleki[] = INCBIN_U16("graphics/pokemon/regieleki/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Regigigas gShinyOverworldPalette_Regigigas
-const u16 gShinyOverworldPalette_Regigigas[] = INCBIN_U16("graphics/pokemon/regigigas/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Rellor gShinyOverworldPalette_Rellor
-const u16 gShinyOverworldPalette_Rellor[] = INCBIN_U16("graphics/pokemon/rellor/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Reshiram gShinyOverworldPalette_Reshiram
-const u16 gShinyOverworldPalette_Reshiram[] = INCBIN_U16("graphics/pokemon/reshiram/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Reuniclus gShinyOverworldPalette_Reuniclus
-const u16 gShinyOverworldPalette_Reuniclus[] = INCBIN_U16("graphics/pokemon/reuniclus/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Revavroom gShinyOverworldPalette_Revavroom
-const u16 gShinyOverworldPalette_Revavroom[] = INCBIN_U16("graphics/pokemon/revavroom/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Rhyperior gShinyOverworldPalette_Rhyperior
-const u16 gShinyOverworldPalette_Rhyperior[] = INCBIN_U16("graphics/pokemon/rhyperior/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Ribombee gShinyOverworldPalette_Ribombee
-const u16 gShinyOverworldPalette_Ribombee[] = INCBIN_U16("graphics/pokemon/ribombee/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Rillaboom gShinyOverworldPalette_Rillaboom
-const u16 gShinyOverworldPalette_Rillaboom[] = INCBIN_U16("graphics/pokemon/rillaboom/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Riolu gShinyOverworldPalette_Riolu
-const u16 gShinyOverworldPalette_Riolu[] = INCBIN_U16("graphics/pokemon/riolu/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_RoaringMoon gShinyOverworldPalette_RoaringMoon
-const u16 gShinyOverworldPalette_RoaringMoon[] = INCBIN_U16("graphics/pokemon/roaring_moon/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Rockruff gShinyOverworldPalette_Rockruff
-const u16 gShinyOverworldPalette_Rockruff[] = INCBIN_U16("graphics/pokemon/rockruff/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Roggenrola gShinyOverworldPalette_Roggenrola
-const u16 gShinyOverworldPalette_Roggenrola[] = INCBIN_U16("graphics/pokemon/roggenrola/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Rolycoly gShinyOverworldPalette_Rolycoly
-const u16 gShinyOverworldPalette_Rolycoly[] = INCBIN_U16("graphics/pokemon/rolycoly/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Rookidee gShinyOverworldPalette_Rookidee
-const u16 gShinyOverworldPalette_Rookidee[] = INCBIN_U16("graphics/pokemon/rookidee/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Roserade gShinyOverworldPalette_Roserade
-const u16 gShinyOverworldPalette_Roserade[] = INCBIN_U16("graphics/pokemon/roserade/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Rotom gShinyOverworldPalette_Rotom
-const u16 gShinyOverworldPalette_Rotom[] = INCBIN_U16("graphics/pokemon/rotom/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_RotomFan gShinyOverworldPalette_RotomFan
-const u16 gShinyOverworldPalette_RotomFan[] = INCBIN_U16("graphics/pokemon/rotom/fan/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_RotomFrost gShinyOverworldPalette_RotomFrost
-const u16 gShinyOverworldPalette_RotomFrost[] = INCBIN_U16("graphics/pokemon/rotom/frost/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_RotomHeat gShinyOverworldPalette_RotomHeat
-const u16 gShinyOverworldPalette_RotomHeat[] = INCBIN_U16("graphics/pokemon/rotom/heat/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_RotomMow gShinyOverworldPalette_RotomMow
-const u16 gShinyOverworldPalette_RotomMow[] = INCBIN_U16("graphics/pokemon/rotom/mow/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_RotomWash gShinyOverworldPalette_RotomWash
-const u16 gShinyOverworldPalette_RotomWash[] = INCBIN_U16("graphics/pokemon/rotom/wash/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Rowlet gShinyOverworldPalette_Rowlet
-const u16 gShinyOverworldPalette_Rowlet[] = INCBIN_U16("graphics/pokemon/rowlet/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Rufflet gShinyOverworldPalette_Rufflet
-const u16 gShinyOverworldPalette_Rufflet[] = INCBIN_U16("graphics/pokemon/rufflet/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Runerigus gShinyOverworldPalette_Runerigus
-const u16 gShinyOverworldPalette_Runerigus[] = INCBIN_U16("graphics/pokemon/runerigus/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_RunerigusLL gShinyOverworldPalette_RunerigusLL
-extern const __typeof__(gOverworldPalette_RunerigusLL) gShinyOverworldPalette_RunerigusLL __attribute__((alias("gOverworldPalette_RunerigusLL")));
-#define gShinyOverworldPalette_Salandit gShinyOverworldPalette_Salandit
-const u16 gShinyOverworldPalette_Salandit[] = INCBIN_U16("graphics/pokemon/salandit/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Salazzle gShinyOverworldPalette_Salazzle
-const u16 gShinyOverworldPalette_Salazzle[] = INCBIN_U16("graphics/pokemon/salazzle/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Samurott gShinyOverworldPalette_Samurott
-extern const u16 gShinyOverworldPalette_Samurott[16] __attribute__((alias("gShinyOverworldPalette_SamurottMega")));
-#define gShinyOverworldPalette_SamurottHisui gShinyOverworldPalette_SamurottHisui
-const u16 gShinyOverworldPalette_SamurottHisui[] = INCBIN_U16("graphics/pokemon/samurott/hisui/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Sandaconda gShinyOverworldPalette_Sandaconda
-const u16 gShinyOverworldPalette_Sandaconda[] = INCBIN_U16("graphics/pokemon/sandaconda/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Sandile gShinyOverworldPalette_Sandile
-const u16 gShinyOverworldPalette_Sandile[] = INCBIN_U16("graphics/pokemon/sandile/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_SandshrewAlola gShinyOverworldPalette_SandshrewAlola
-const u16 gShinyOverworldPalette_SandshrewAlola[] = INCBIN_U16("graphics/pokemon/sandshrew/alola/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_SandslashAlola gShinyOverworldPalette_SandslashAlola
-const u16 gShinyOverworldPalette_SandslashAlola[] = INCBIN_U16("graphics/pokemon/sandslash/alola/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_SandyShocks gShinyOverworldPalette_SandyShocks
-const u16 gShinyOverworldPalette_SandyShocks[] = INCBIN_U16("graphics/pokemon/sandy_shocks/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Sandygast gShinyOverworldPalette_Sandygast
-const u16 gShinyOverworldPalette_Sandygast[] = INCBIN_U16("graphics/pokemon/sandygast/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Sawk gShinyOverworldPalette_Sawk
-extern const __typeof__(gOverworldPalette_Sawk) gShinyOverworldPalette_Sawk __attribute__((alias("gOverworldPalette_Sawk")));
-#define gShinyOverworldPalette_SawsbuckAutumn gShinyOverworldPalette_SawsbuckAutumn
-extern const __typeof__(gOverworldPalette_SawsbuckAutumn) gShinyOverworldPalette_SawsbuckAutumn __attribute__((alias("gOverworldPalette_SawsbuckAutumn")));
-#define gShinyOverworldPalette_SawsbuckSpring gShinyOverworldPalette_SawsbuckSpring
-extern const __typeof__(gOverworldPalette_SawsbuckSpring) gShinyOverworldPalette_SawsbuckSpring __attribute__((alias("gOverworldPalette_SawsbuckSpring")));
-#define gShinyOverworldPalette_SawsbuckSummer gShinyOverworldPalette_SawsbuckSummer
-const u16 gShinyOverworldPalette_SawsbuckSummer[] = INCBIN_U16("graphics/pokemon/sawsbuck/summer/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_SawsbuckWinter gShinyOverworldPalette_SawsbuckWinter
-const u16 gShinyOverworldPalette_SawsbuckWinter[] = INCBIN_U16("graphics/pokemon/sawsbuck/winter/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Scatterbug gShinyOverworldPalette_Scatterbug
-extern const __typeof__(gOverworldPalette_Scatterbug) gShinyOverworldPalette_Scatterbug __attribute__((alias("gOverworldPalette_Scatterbug")));
-#define gShinyOverworldPalette_Scolipede gShinyOverworldPalette_Scolipede
-extern const __typeof__(gOverworldPalette_Scolipede) gShinyOverworldPalette_Scolipede __attribute__((alias("gOverworldPalette_Scolipede")));
-#define gShinyOverworldPalette_Scorbunny gShinyOverworldPalette_Scorbunny
-const u16 gShinyOverworldPalette_Scorbunny[] = INCBIN_U16("graphics/pokemon/scorbunny/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Scovillain gShinyOverworldPalette_Scovillain
-const u16 gShinyOverworldPalette_Scovillain[] = INCBIN_U16("graphics/pokemon/scovillain/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Scrafty gShinyOverworldPalette_Scrafty
-const u16 gShinyOverworldPalette_Scrafty[] = INCBIN_U16("graphics/pokemon/scrafty/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Scraggy gShinyOverworldPalette_Scraggy
-extern const __typeof__(gOverworldPalette_Scraggy) gShinyOverworldPalette_Scraggy __attribute__((alias("gOverworldPalette_Scraggy")));
-#define gShinyOverworldPalette_ScreamTail gShinyOverworldPalette_ScreamTail
-const u16 gShinyOverworldPalette_ScreamTail[] = INCBIN_U16("graphics/pokemon/scream_tail/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Seismitoad gShinyOverworldPalette_Seismitoad
-const u16 gShinyOverworldPalette_Seismitoad[] = INCBIN_U16("graphics/pokemon/seismitoad/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Serperior gShinyOverworldPalette_Serperior
-extern const u16 gShinyOverworldPalette_Serperior[16] __attribute__((alias("gShinyOverworldPalette_SerperiorMega")));
-#define gShinyOverworldPalette_Servine gShinyOverworldPalette_Servine
-const u16 gShinyOverworldPalette_Servine[] = INCBIN_U16("graphics/pokemon/servine/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Sewaddle gShinyOverworldPalette_Sewaddle
-const u16 gShinyOverworldPalette_Sewaddle[] = INCBIN_U16("graphics/pokemon/sewaddle/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_ShayminLand gShinyOverworldPalette_ShayminLand
-const u16 gShinyOverworldPalette_ShayminLand[] = INCBIN_U16("graphics/pokemon/shaymin/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_ShayminSky gShinyOverworldPalette_ShayminSky
-const u16 gShinyOverworldPalette_ShayminSky[] = INCBIN_U16("graphics/pokemon/shaymin/sky/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_ShellosEast gShinyOverworldPalette_ShellosEast
-const u16 gShinyOverworldPalette_ShellosEast[] = INCBIN_U16("graphics/pokemon/shellos/east/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_ShellosWestSea gShinyOverworldPalette_ShellosWestSea
-const u16 gShinyOverworldPalette_ShellosWestSea[] = INCBIN_U16("graphics/pokemon/shellos/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Shelmet gShinyOverworldPalette_Shelmet
-const u16 gShinyOverworldPalette_Shelmet[] = INCBIN_U16("graphics/pokemon/shelmet/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Shieldon gShinyOverworldPalette_Shieldon
-const u16 gShinyOverworldPalette_Shieldon[] = INCBIN_U16("graphics/pokemon/shieldon/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Shiinotic gShinyOverworldPalette_Shiinotic
-const u16 gShinyOverworldPalette_Shiinotic[] = INCBIN_U16("graphics/pokemon/shiinotic/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Shinx gShinyOverworldPalette_Shinx
-const u16 gShinyOverworldPalette_Shinx[] = INCBIN_U16("graphics/pokemon/shinx/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Shroodle gShinyOverworldPalette_Shroodle
-const u16 gShinyOverworldPalette_Shroodle[] = INCBIN_U16("graphics/pokemon/shroodle/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Sigilyph gShinyOverworldPalette_Sigilyph
-extern const __typeof__(gShinyOverworldPalette_SigilyphMega) gShinyOverworldPalette_Sigilyph __attribute__((alias("gShinyOverworldPalette_SigilyphMega")));
-#define gShinyOverworldPalette_Silicobra gShinyOverworldPalette_Silicobra
-const u16 gShinyOverworldPalette_Silicobra[] = INCBIN_U16("graphics/pokemon/silicobra/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Silvally gShinyOverworldPalette_Silvally
-const u16 gShinyOverworldPalette_Silvally[] = INCBIN_U16("graphics/pokemon/silvally/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Simipour gShinyOverworldPalette_Simipour
-extern const __typeof__(gOverworldPalette_Simipour) gShinyOverworldPalette_Simipour __attribute__((alias("gOverworldPalette_Simipour")));
-#define gShinyOverworldPalette_Simisage gShinyOverworldPalette_Simisage
-extern const __typeof__(gOverworldPalette_Simisage) gShinyOverworldPalette_Simisage __attribute__((alias("gOverworldPalette_Simisage")));
-#define gShinyOverworldPalette_Simisear gShinyOverworldPalette_Simisear
-const u16 gShinyOverworldPalette_Simisear[] = INCBIN_U16("graphics/pokemon/simisear/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Sinistcha gShinyOverworldPalette_Sinistcha
-const u16 gShinyOverworldPalette_Sinistcha[] = INCBIN_U16("graphics/pokemon/sinistcha/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Sinistea gShinyOverworldPalette_Sinistea
-const u16 gShinyOverworldPalette_Sinistea[] = INCBIN_U16("graphics/pokemon/sinistea/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Sirfetchd gShinyOverworldPalette_Sirfetchd
-const u16 gShinyOverworldPalette_Sirfetchd[] = INCBIN_U16("graphics/pokemon/sirfetchd/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Sizzlipede gShinyOverworldPalette_Sizzlipede
-const u16 gShinyOverworldPalette_Sizzlipede[] = INCBIN_U16("graphics/pokemon/sizzlipede/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Skeledirge gShinyOverworldPalette_Skeledirge
-const u16 gShinyOverworldPalette_Skeledirge[] = INCBIN_U16("graphics/pokemon/skeledirge/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Skiddo gShinyOverworldPalette_Skiddo
-extern const __typeof__(gOverworldPalette_Skiddo) gShinyOverworldPalette_Skiddo __attribute__((alias("gOverworldPalette_Skiddo")));
-#define gShinyOverworldPalette_Skorupi gShinyOverworldPalette_Skorupi
-const u16 gShinyOverworldPalette_Skorupi[] = INCBIN_U16("graphics/pokemon/skorupi/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Skrelp gShinyOverworldPalette_Skrelp
-extern const __typeof__(gOverworldPalette_Skrelp) gShinyOverworldPalette_Skrelp __attribute__((alias("gOverworldPalette_Skrelp")));
-#define gShinyOverworldPalette_Skuntank gShinyOverworldPalette_Skuntank
-const u16 gShinyOverworldPalette_Skuntank[] = INCBIN_U16("graphics/pokemon/skuntank/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Skwovet gShinyOverworldPalette_Skwovet
-const u16 gShinyOverworldPalette_Skwovet[] = INCBIN_U16("graphics/pokemon/skwovet/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Sliggoo gShinyOverworldPalette_Sliggoo
-const u16 gShinyOverworldPalette_Sliggoo[] = INCBIN_U16("graphics/pokemon/sliggoo/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_SliggooHisui gShinyOverworldPalette_SliggooHisui
-const u16 gShinyOverworldPalette_SliggooHisui[] = INCBIN_U16("graphics/pokemon/sliggoo/hisui/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_SlitherWing gShinyOverworldPalette_SlitherWing
-const u16 gShinyOverworldPalette_SlitherWing[] = INCBIN_U16("graphics/pokemon/slither_wing/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_SlowbroGalar gShinyOverworldPalette_SlowbroGalar
-const u16 gShinyOverworldPalette_SlowbroGalar[] = INCBIN_U16("graphics/pokemon/slowbro/galar/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_SlowkingGalar gShinyOverworldPalette_SlowkingGalar
-const u16 gShinyOverworldPalette_SlowkingGalar[] = INCBIN_U16("graphics/pokemon/slowking/galar/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_SlowpokeGalar gShinyOverworldPalette_SlowpokeGalar
-const u16 gShinyOverworldPalette_SlowpokeGalar[] = INCBIN_U16("graphics/pokemon/slowpoke/galar/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Slurpuff gShinyOverworldPalette_Slurpuff
-extern const __typeof__(gOverworldPalette_Slurpuff) gShinyOverworldPalette_Slurpuff __attribute__((alias("gOverworldPalette_Slurpuff")));
-#define gShinyOverworldPalette_Smoliv gShinyOverworldPalette_Smoliv
-const u16 gShinyOverworldPalette_Smoliv[] = INCBIN_U16("graphics/pokemon/smoliv/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_SneaselHisui gShinyOverworldPalette_SneaselHisui
-const u16 gShinyOverworldPalette_SneaselHisui[] = INCBIN_U16("graphics/pokemon/sneasel/hisui/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Sneasler gShinyOverworldPalette_Sneasler
-const u16 gShinyOverworldPalette_Sneasler[] = INCBIN_U16("graphics/pokemon/sneasler/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Snivy gShinyOverworldPalette_Snivy
-const u16 gShinyOverworldPalette_Snivy[] = INCBIN_U16("graphics/pokemon/snivy/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Snom gShinyOverworldPalette_Snom
-const u16 gShinyOverworldPalette_Snom[] = INCBIN_U16("graphics/pokemon/snom/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Snover gShinyOverworldPalette_Snover
-const u16 gShinyOverworldPalette_Snover[] = INCBIN_U16("graphics/pokemon/snover/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Sobble gShinyOverworldPalette_Sobble
-const u16 gShinyOverworldPalette_Sobble[] = INCBIN_U16("graphics/pokemon/sobble/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Solgaleo gShinyOverworldPalette_Solgaleo
-const u16 gShinyOverworldPalette_Solgaleo[] = INCBIN_U16("graphics/pokemon/solgaleo/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Solosis gShinyOverworldPalette_Solosis
-const u16 gShinyOverworldPalette_Solosis[] = INCBIN_U16("graphics/pokemon/solosis/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Spectrier gShinyOverworldPalette_Spectrier
-const u16 gShinyOverworldPalette_Spectrier[] = INCBIN_U16("graphics/pokemon/spectrier/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Spewpa gShinyOverworldPalette_Spewpa
-const u16 gShinyOverworldPalette_Spewpa[] = INCBIN_U16("graphics/pokemon/spewpa/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Spidops gShinyOverworldPalette_Spidops
-const u16 gShinyOverworldPalette_Spidops[] = INCBIN_U16("graphics/pokemon/spidops/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Spiritomb gShinyOverworldPalette_Spiritomb
-const u16 gShinyOverworldPalette_Spiritomb[] = INCBIN_U16("graphics/pokemon/spiritomb/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Sprigatito gShinyOverworldPalette_Sprigatito
-const u16 gShinyOverworldPalette_Sprigatito[] = INCBIN_U16("graphics/pokemon/sprigatito/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Spritzee gShinyOverworldPalette_Spritzee
-const u16 gShinyOverworldPalette_Spritzee[] = INCBIN_U16("graphics/pokemon/spritzee/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_SquawkabillyBlue gShinyOverworldPalette_SquawkabillyBlue
-const u16 gShinyOverworldPalette_SquawkabillyBlue[] = INCBIN_U16("graphics/pokemon/squawkabilly/blue/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_SquawkabillyGreen gShinyOverworldPalette_SquawkabillyGreen
-const u16 gShinyOverworldPalette_SquawkabillyGreen[] = INCBIN_U16("graphics/pokemon/squawkabilly/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_SquawkabillyWhite gShinyOverworldPalette_SquawkabillyWhite
-const u16 gShinyOverworldPalette_SquawkabillyWhite[] = INCBIN_U16("graphics/pokemon/squawkabilly/white/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_SquawkabillyYellow gShinyOverworldPalette_SquawkabillyYellow
-const u16 gShinyOverworldPalette_SquawkabillyYellow[] = INCBIN_U16("graphics/pokemon/squawkabilly/yellow/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Stakataka gShinyOverworldPalette_Stakataka
-const u16 gShinyOverworldPalette_Stakataka[] = INCBIN_U16("graphics/pokemon/stakataka/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Staraptor gShinyOverworldPalette_Staraptor
-const u16 gShinyOverworldPalette_Staraptor[] = INCBIN_U16("graphics/pokemon/staraptor/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Staravia gShinyOverworldPalette_Staravia
-const u16 gShinyOverworldPalette_Staravia[] = INCBIN_U16("graphics/pokemon/staravia/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Starly gShinyOverworldPalette_Starly
-const u16 gShinyOverworldPalette_Starly[] = INCBIN_U16("graphics/pokemon/starly/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Steenee gShinyOverworldPalette_Steenee
-const u16 gShinyOverworldPalette_Steenee[] = INCBIN_U16("graphics/pokemon/steenee/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Stonjourner gShinyOverworldPalette_Stonjourner
-const u16 gShinyOverworldPalette_Stonjourner[] = INCBIN_U16("graphics/pokemon/stonjourner/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Stoutland gShinyOverworldPalette_Stoutland
-const u16 gShinyOverworldPalette_Stoutland[] = INCBIN_U16("graphics/pokemon/stoutland/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Stufful gShinyOverworldPalette_Stufful
-const u16 gShinyOverworldPalette_Stufful[] = INCBIN_U16("graphics/pokemon/stufful/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Stunfisk gShinyOverworldPalette_Stunfisk
-const u16 gShinyOverworldPalette_Stunfisk[] = INCBIN_U16("graphics/pokemon/stunfisk/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_StunfiskGalar gShinyOverworldPalette_StunfiskGalar
-const u16 gShinyOverworldPalette_StunfiskGalar[] = INCBIN_U16("graphics/pokemon/stunfisk/galar/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Stunky gShinyOverworldPalette_Stunky
-const u16 gShinyOverworldPalette_Stunky[] = INCBIN_U16("graphics/pokemon/stunky/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Swadloon gShinyOverworldPalette_Swadloon
-const u16 gShinyOverworldPalette_Swadloon[] = INCBIN_U16("graphics/pokemon/swadloon/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Swanna gShinyOverworldPalette_Swanna
-const u16 gShinyOverworldPalette_Swanna[] = INCBIN_U16("graphics/pokemon/swanna/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Swirlix gShinyOverworldPalette_Swirlix
-const u16 gShinyOverworldPalette_Swirlix[] = INCBIN_U16("graphics/pokemon/swirlix/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Swoobat gShinyOverworldPalette_Swoobat
-const u16 gShinyOverworldPalette_Swoobat[] = INCBIN_U16("graphics/pokemon/swoobat/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Sylveon gShinyOverworldPalette_Sylveon
-const u16 gShinyOverworldPalette_Sylveon[] = INCBIN_U16("graphics/pokemon/sylveon/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Tadbulb gShinyOverworldPalette_Tadbulb
-const u16 gShinyOverworldPalette_Tadbulb[] = INCBIN_U16("graphics/pokemon/tadbulb/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Tandemaus gShinyOverworldPalette_Tandemaus
-extern const __typeof__(gShinyOverworldPalette_MausholdFour) gShinyOverworldPalette_Tandemaus __attribute__((alias("gShinyOverworldPalette_MausholdFour")));
-#define gShinyOverworldPalette_Tangrowth gShinyOverworldPalette_Tangrowth
-const u16 gShinyOverworldPalette_Tangrowth[] = INCBIN_U16("graphics/pokemon/tangrowth/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_TapuBulu gShinyOverworldPalette_TapuBulu
-const u16 gShinyOverworldPalette_TapuBulu[] = INCBIN_U16("graphics/pokemon/tapu_bulu/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_TapuFini gShinyOverworldPalette_TapuFini
-const u16 gShinyOverworldPalette_TapuFini[] = INCBIN_U16("graphics/pokemon/tapu_fini/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_TapuKoko gShinyOverworldPalette_TapuKoko
-const u16 gShinyOverworldPalette_TapuKoko[] = INCBIN_U16("graphics/pokemon/tapu_koko/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_TapuLele gShinyOverworldPalette_TapuLele
-const u16 gShinyOverworldPalette_TapuLele[] = INCBIN_U16("graphics/pokemon/tapu_lele/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Tarountula gShinyOverworldPalette_Tarountula
-const u16 gShinyOverworldPalette_Tarountula[] = INCBIN_U16("graphics/pokemon/tarountula/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_TatsugiriCurly gShinyOverworldPalette_TatsugiriCurly
-const u16 gShinyOverworldPalette_TatsugiriCurly[] = INCBIN_U16("graphics/pokemon/tatsugiri/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_TatsugiriDroopy gShinyOverworldPalette_TatsugiriDroopy
-const u16 gShinyOverworldPalette_TatsugiriDroopy[] = INCBIN_U16("graphics/pokemon/tatsugiri/droopy/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_TatsugiriStretchy gShinyOverworldPalette_TatsugiriStretchy
-const u16 gShinyOverworldPalette_TatsugiriStretchy[] = INCBIN_U16("graphics/pokemon/tatsugiri/stretchy/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_TaurosPaldeaAqua gShinyOverworldPalette_TaurosPaldeaAqua
-const u16 gShinyOverworldPalette_TaurosPaldeaAqua[] = INCBIN_U16("graphics/pokemon/tauros/paldea_aqua/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_TaurosPaldeaBlaze gShinyOverworldPalette_TaurosPaldeaBlaze
-const u16 gShinyOverworldPalette_TaurosPaldeaBlaze[] = INCBIN_U16("graphics/pokemon/tauros/paldea_blaze/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_TaurosPaldeaCombat gShinyOverworldPalette_TaurosPaldeaCombat
-const u16 gShinyOverworldPalette_TaurosPaldeaCombat[] = INCBIN_U16("graphics/pokemon/tauros/paldea_combat/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Tepig gShinyOverworldPalette_Tepig
-const u16 gShinyOverworldPalette_Tepig[] = INCBIN_U16("graphics/pokemon/tepig/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_TerapagosNormal gShinyOverworldPalette_TerapagosNormal
-const u16 gShinyOverworldPalette_TerapagosNormal[] = INCBIN_U16("graphics/pokemon/terapagos/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_TerapagosTerastal gShinyOverworldPalette_TerapagosTerastal
-const u16 gShinyOverworldPalette_TerapagosTerastal[] = INCBIN_U16("graphics/pokemon/terapagos/terastal/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Terrakion gShinyOverworldPalette_Terrakion
-const u16 gShinyOverworldPalette_Terrakion[] = INCBIN_U16("graphics/pokemon/terrakion/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Thievul gShinyOverworldPalette_Thievul
-const u16 gShinyOverworldPalette_Thievul[] = INCBIN_U16("graphics/pokemon/thievul/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Throh gShinyOverworldPalette_Throh
-const u16 gShinyOverworldPalette_Throh[] = INCBIN_U16("graphics/pokemon/throh/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_ThundurusIncarnate gShinyOverworldPalette_ThundurusIncarnate
-const u16 gShinyOverworldPalette_ThundurusIncarnate[] = INCBIN_U16("graphics/pokemon/thundurus/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_ThundurusTherian gShinyOverworldPalette_ThundurusTherian
-const u16 gShinyOverworldPalette_ThundurusTherian[] = INCBIN_U16("graphics/pokemon/thundurus/therian/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Thwackey gShinyOverworldPalette_Thwackey
-const u16 gShinyOverworldPalette_Thwackey[] = INCBIN_U16("graphics/pokemon/thwackey/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Timburr gShinyOverworldPalette_Timburr
-const u16 gShinyOverworldPalette_Timburr[] = INCBIN_U16("graphics/pokemon/timburr/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_TingLu gShinyOverworldPalette_TingLu
-const u16 gShinyOverworldPalette_TingLu[] = INCBIN_U16("graphics/pokemon/ting_lu/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Tinkatink gShinyOverworldPalette_Tinkatink
-const u16 gShinyOverworldPalette_Tinkatink[] = INCBIN_U16("graphics/pokemon/tinkatink/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Tinkaton gShinyOverworldPalette_Tinkaton
-const u16 gShinyOverworldPalette_Tinkaton[] = INCBIN_U16("graphics/pokemon/tinkaton/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Tinkatuff gShinyOverworldPalette_Tinkatuff
-const u16 gShinyOverworldPalette_Tinkatuff[] = INCBIN_U16("graphics/pokemon/tinkatuff/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Tirtouga gShinyOverworldPalette_Tirtouga
-extern const __typeof__(gOverworldPalette_Tirtouga) gShinyOverworldPalette_Tirtouga __attribute__((alias("gOverworldPalette_Tirtouga")));
-#define gShinyOverworldPalette_Toedscool gShinyOverworldPalette_Toedscool
-const u16 gShinyOverworldPalette_Toedscool[] = INCBIN_U16("graphics/pokemon/toedscool/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Toedscruel gShinyOverworldPalette_Toedscruel
-const u16 gShinyOverworldPalette_Toedscruel[] = INCBIN_U16("graphics/pokemon/toedscruel/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Togedemaru gShinyOverworldPalette_Togedemaru
-const u16 gShinyOverworldPalette_Togedemaru[] = INCBIN_U16("graphics/pokemon/togedemaru/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Togekiss gShinyOverworldPalette_Togekiss
-const u16 gShinyOverworldPalette_Togekiss[] = INCBIN_U16("graphics/pokemon/togekiss/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_TornadusIncarnate gShinyOverworldPalette_TornadusIncarnate
-const u16 gShinyOverworldPalette_TornadusIncarnate[] = INCBIN_U16("graphics/pokemon/tornadus/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_TornadusTherian gShinyOverworldPalette_TornadusTherian
-const u16 gShinyOverworldPalette_TornadusTherian[] = INCBIN_U16("graphics/pokemon/tornadus/therian/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Torracat gShinyOverworldPalette_Torracat
-const u16 gShinyOverworldPalette_Torracat[] = INCBIN_U16("graphics/pokemon/torracat/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Torterra gShinyOverworldPalette_Torterra
-extern const __typeof__(gShinyOverworldPalette_TorterraMega) gShinyOverworldPalette_Torterra __attribute__((alias("gShinyOverworldPalette_TorterraMega")));
-#define gShinyOverworldPalette_Toucannon gShinyOverworldPalette_Toucannon
-const u16 gShinyOverworldPalette_Toucannon[] = INCBIN_U16("graphics/pokemon/toucannon/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Toxapex gShinyOverworldPalette_Toxapex
-const u16 gShinyOverworldPalette_Toxapex[] = INCBIN_U16("graphics/pokemon/toxapex/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Toxel gShinyOverworldPalette_Toxel
-const u16 gShinyOverworldPalette_Toxel[] = INCBIN_U16("graphics/pokemon/toxel/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Toxicroak gShinyOverworldPalette_Toxicroak
-const u16 gShinyOverworldPalette_Toxicroak[] = INCBIN_U16("graphics/pokemon/toxicroak/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_ToxtricityAmped gShinyOverworldPalette_ToxtricityAmped
-const u16 gShinyOverworldPalette_ToxtricityAmped[] = INCBIN_U16("graphics/pokemon/toxtricity/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_ToxtricityLowKey gShinyOverworldPalette_ToxtricityLowKey
-const u16 gShinyOverworldPalette_ToxtricityLowKey[] = INCBIN_U16("graphics/pokemon/toxtricity/low_key/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Tranquill gShinyOverworldPalette_Tranquill
-const u16 gShinyOverworldPalette_Tranquill[] = INCBIN_U16("graphics/pokemon/tranquill/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Trevenant gShinyOverworldPalette_Trevenant
-const u16 gShinyOverworldPalette_Trevenant[] = INCBIN_U16("graphics/pokemon/trevenant/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Trubbish gShinyOverworldPalette_Trubbish
-const u16 gShinyOverworldPalette_Trubbish[] = INCBIN_U16("graphics/pokemon/trubbish/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Trumbeak gShinyOverworldPalette_Trumbeak
-const u16 gShinyOverworldPalette_Trumbeak[] = INCBIN_U16("graphics/pokemon/trumbeak/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Tsareena gShinyOverworldPalette_Tsareena
-extern const __typeof__(gShinyOverworldPalette_TsareenaMega) gShinyOverworldPalette_Tsareena __attribute__((alias("gShinyOverworldPalette_TsareenaMega")));
-#define gShinyOverworldPalette_Turtonator gShinyOverworldPalette_Turtonator
-const u16 gShinyOverworldPalette_Turtonator[] = INCBIN_U16("graphics/pokemon/turtonator/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Turtwig gShinyOverworldPalette_Turtwig
-const u16 gShinyOverworldPalette_Turtwig[] = INCBIN_U16("graphics/pokemon/turtwig/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Tympole gShinyOverworldPalette_Tympole
-const u16 gShinyOverworldPalette_Tympole[] = INCBIN_U16("graphics/pokemon/tympole/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Tynamo gShinyOverworldPalette_Tynamo
-extern const __typeof__(gOverworldPalette_Tynamo) gShinyOverworldPalette_Tynamo __attribute__((alias("gOverworldPalette_Tynamo")));
-#define gShinyOverworldPalette_TypeNull gShinyOverworldPalette_TypeNull
-const u16 gShinyOverworldPalette_TypeNull[] = INCBIN_U16("graphics/pokemon/type_null/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_TyphlosionHisui gShinyOverworldPalette_TyphlosionHisui
-extern const __typeof__(gOverworldPalette_TyphlosionHisui) gShinyOverworldPalette_TyphlosionHisui __attribute__((alias("gOverworldPalette_TyphlosionHisui")));
-#define gShinyOverworldPalette_Tyrantrum gShinyOverworldPalette_Tyrantrum
-extern const __typeof__(gOverworldPalette_Tyrantrum) gShinyOverworldPalette_Tyrantrum __attribute__((alias("gOverworldPalette_Tyrantrum")));
-#define gShinyOverworldPalette_Tyrunt gShinyOverworldPalette_Tyrunt
-const u16 gShinyOverworldPalette_Tyrunt[] = INCBIN_U16("graphics/pokemon/tyrunt/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Unfezant gShinyOverworldPalette_Unfezant
-const u16 gShinyOverworldPalette_Unfezant[] = INCBIN_U16("graphics/pokemon/unfezant/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_UnfezantF gShinyOverworldPalette_UnfezantF
-const u16 gShinyOverworldPalette_UnfezantF[] = INCBIN_U16("graphics/pokemon/unfezant/overworld_shinyf.gbapal");
-#define gShinyOverworldPalette_Ursaluna gShinyOverworldPalette_Ursaluna
-const u16 gShinyOverworldPalette_Ursaluna[] = INCBIN_U16("graphics/pokemon/ursaluna/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Urshifu gShinyOverworldPalette_Urshifu
-const u16 gShinyOverworldPalette_Urshifu[] = INCBIN_U16("graphics/pokemon/urshifu/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Uxie gShinyOverworldPalette_Uxie
-const u16 gShinyOverworldPalette_Uxie[] = INCBIN_U16("graphics/pokemon/uxie/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Vanillish gShinyOverworldPalette_Vanillish
-const u16 gShinyOverworldPalette_Vanillish[] = INCBIN_U16("graphics/pokemon/vanillish/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Vanillite gShinyOverworldPalette_Vanillite
-const u16 gShinyOverworldPalette_Vanillite[] = INCBIN_U16("graphics/pokemon/vanillite/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Vanilluxe gShinyOverworldPalette_Vanilluxe
-const u16 gShinyOverworldPalette_Vanilluxe[] = INCBIN_U16("graphics/pokemon/vanilluxe/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Varoom gShinyOverworldPalette_Varoom
-const u16 gShinyOverworldPalette_Varoom[] = INCBIN_U16("graphics/pokemon/varoom/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Veluza gShinyOverworldPalette_Veluza
-const u16 gShinyOverworldPalette_Veluza[] = INCBIN_U16("graphics/pokemon/veluza/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Venipede gShinyOverworldPalette_Venipede
-const u16 gShinyOverworldPalette_Venipede[] = INCBIN_U16("graphics/pokemon/venipede/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Vespiquen gShinyOverworldPalette_Vespiquen
-const u16 gShinyOverworldPalette_Vespiquen[] = INCBIN_U16("graphics/pokemon/vespiquen/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Victini gShinyOverworldPalette_Victini
-const u16 gShinyOverworldPalette_Victini[] = INCBIN_U16("graphics/pokemon/victini/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Vikavolt gShinyOverworldPalette_Vikavolt
-const u16 gShinyOverworldPalette_Vikavolt[] = INCBIN_U16("graphics/pokemon/vikavolt/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Virizion gShinyOverworldPalette_Virizion
-extern const __typeof__(gOverworldPalette_Virizion) gShinyOverworldPalette_Virizion __attribute__((alias("gOverworldPalette_Virizion")));
-#define gShinyOverworldPalette_Volcanion gShinyOverworldPalette_Volcanion
-const u16 gShinyOverworldPalette_Volcanion[] = INCBIN_U16("graphics/pokemon/volcanion/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Volcarona gShinyOverworldPalette_Volcarona
-const u16 gShinyOverworldPalette_Volcarona[] = INCBIN_U16("graphics/pokemon/volcarona/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_VoltorbHisui gShinyOverworldPalette_VoltorbHisui
-const u16 gShinyOverworldPalette_VoltorbHisui[] = INCBIN_U16("graphics/pokemon/voltorb/hisui/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Vullaby gShinyOverworldPalette_Vullaby
-const u16 gShinyOverworldPalette_Vullaby[] = INCBIN_U16("graphics/pokemon/vullaby/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_VulpixAlola gShinyOverworldPalette_VulpixAlola
-const u16 gShinyOverworldPalette_VulpixAlola[] = INCBIN_U16("graphics/pokemon/vulpix/alola/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_WalkingWake gShinyOverworldPalette_WalkingWake
-const u16 gShinyOverworldPalette_WalkingWake[] = INCBIN_U16("graphics/pokemon/walking_wake/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Watchog gShinyOverworldPalette_Watchog
-const u16 gShinyOverworldPalette_Watchog[] = INCBIN_U16("graphics/pokemon/watchog/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Wattrel gShinyOverworldPalette_Wattrel
-const u16 gShinyOverworldPalette_Wattrel[] = INCBIN_U16("graphics/pokemon/wattrel/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Weavile gShinyOverworldPalette_Weavile
-const u16 gShinyOverworldPalette_Weavile[] = INCBIN_U16("graphics/pokemon/weavile/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_WeezingGalar gShinyOverworldPalette_WeezingGalar
-const u16 gShinyOverworldPalette_WeezingGalar[] = INCBIN_U16("graphics/pokemon/weezing/galar/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Whimsicott gShinyOverworldPalette_Whimsicott
-const u16 gShinyOverworldPalette_Whimsicott[] = INCBIN_U16("graphics/pokemon/whimsicott/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Whirlipede gShinyOverworldPalette_Whirlipede
-extern const __typeof__(gOverworldPalette_Whirlipede) gShinyOverworldPalette_Whirlipede __attribute__((alias("gOverworldPalette_Whirlipede")));
-#define gShinyOverworldPalette_Wiglett gShinyOverworldPalette_Wiglett
-const u16 gShinyOverworldPalette_Wiglett[] = INCBIN_U16("graphics/pokemon/wiglett/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Wimpod gShinyOverworldPalette_Wimpod
-const u16 gShinyOverworldPalette_Wimpod[] = INCBIN_U16("graphics/pokemon/wimpod/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_WishiwashiSolo gShinyOverworldPalette_WishiwashiSolo
-const u16 gShinyOverworldPalette_WishiwashiSolo[] = INCBIN_U16("graphics/pokemon/wishiwashi/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_WoChien gShinyOverworldPalette_WoChien
-const u16 gShinyOverworldPalette_WoChien[] = INCBIN_U16("graphics/pokemon/wo_chien/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Woobat gShinyOverworldPalette_Woobat
-const u16 gShinyOverworldPalette_Woobat[] = INCBIN_U16("graphics/pokemon/woobat/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Wooloo gShinyOverworldPalette_Wooloo
-const u16 gShinyOverworldPalette_Wooloo[] = INCBIN_U16("graphics/pokemon/wooloo/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_WooperPaldea gShinyOverworldPalette_WooperPaldea
-const u16 gShinyOverworldPalette_WooperPaldea[] = INCBIN_U16("graphics/pokemon/wooper/paldea/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_WormadamPlant gShinyOverworldPalette_WormadamPlant
-const u16 gShinyOverworldPalette_WormadamPlant[] = INCBIN_U16("graphics/pokemon/wormadam/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_WormadamSandy gShinyOverworldPalette_WormadamSandy
-const u16 gShinyOverworldPalette_WormadamSandy[] = INCBIN_U16("graphics/pokemon/wormadam/sandy/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_WormadamTrash gShinyOverworldPalette_WormadamTrash
-const u16 gShinyOverworldPalette_WormadamTrash[] = INCBIN_U16("graphics/pokemon/wormadam/trash/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Wugtrio gShinyOverworldPalette_Wugtrio
-const u16 gShinyOverworldPalette_Wugtrio[] = INCBIN_U16("graphics/pokemon/wugtrio/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Wyrdeer gShinyOverworldPalette_Wyrdeer
-const u16 gShinyOverworldPalette_Wyrdeer[] = INCBIN_U16("graphics/pokemon/wyrdeer/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_XerneasNeutral gShinyOverworldPalette_XerneasNeutral
-extern const __typeof__(gOverworldPalette_XerneasNeutral) gShinyOverworldPalette_XerneasNeutral __attribute__((alias("gOverworldPalette_XerneasNeutral")));
-#define gShinyOverworldPalette_Xurkitree gShinyOverworldPalette_Xurkitree
-const u16 gShinyOverworldPalette_Xurkitree[] = INCBIN_U16("graphics/pokemon/xurkitree/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Yamask gShinyOverworldPalette_Yamask
-const u16 gShinyOverworldPalette_Yamask[] = INCBIN_U16("graphics/pokemon/yamask/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_YamaskGalar gShinyOverworldPalette_YamaskGalar
-const u16 gShinyOverworldPalette_YamaskGalar[] = INCBIN_U16("graphics/pokemon/yamask/galar/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_YamaskLL gShinyOverworldPalette_YamaskLL
-extern const __typeof__(gOverworldPalette_YamaskLL) gShinyOverworldPalette_YamaskLL __attribute__((alias("gOverworldPalette_YamaskLL")));
-#define gShinyOverworldPalette_Yamper gShinyOverworldPalette_Yamper
-const u16 gShinyOverworldPalette_Yamper[] = INCBIN_U16("graphics/pokemon/yamper/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Yanmega gShinyOverworldPalette_Yanmega
-const u16 gShinyOverworldPalette_Yanmega[] = INCBIN_U16("graphics/pokemon/yanmega/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Yungoos gShinyOverworldPalette_Yungoos
-const u16 gShinyOverworldPalette_Yungoos[] = INCBIN_U16("graphics/pokemon/yungoos/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Yveltal gShinyOverworldPalette_Yveltal
-extern const __typeof__(gOverworldPalette_Yveltal) gShinyOverworldPalette_Yveltal __attribute__((alias("gOverworldPalette_Yveltal")));
-#define gShinyOverworldPalette_ZacianCrowned gShinyOverworldPalette_ZacianCrowned
-const u16 gShinyOverworldPalette_ZacianCrowned[] = INCBIN_U16("graphics/pokemon/zacian/crowned_sword/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_ZacianHero gShinyOverworldPalette_ZacianHero
-const u16 gShinyOverworldPalette_ZacianHero[] = INCBIN_U16("graphics/pokemon/zacian/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_ZamazentaCrowned gShinyOverworldPalette_ZamazentaCrowned
-const u16 gShinyOverworldPalette_ZamazentaCrowned[] = INCBIN_U16("graphics/pokemon/zamazenta/crowned_shield/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_ZamazentaHero gShinyOverworldPalette_ZamazentaHero
-const u16 gShinyOverworldPalette_ZamazentaHero[] = INCBIN_U16("graphics/pokemon/zamazenta/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_ZapdosGalar gShinyOverworldPalette_ZapdosGalar
-const u16 gShinyOverworldPalette_ZapdosGalar[] = INCBIN_U16("graphics/pokemon/zapdos/galar/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Zarude gShinyOverworldPalette_Zarude
-const u16 gShinyOverworldPalette_Zarude[] = INCBIN_U16("graphics/pokemon/zarude/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Zebstrika gShinyOverworldPalette_Zebstrika
-const u16 gShinyOverworldPalette_Zebstrika[] = INCBIN_U16("graphics/pokemon/zebstrika/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Zekrom gShinyOverworldPalette_Zekrom
-const u16 gShinyOverworldPalette_Zekrom[] = INCBIN_U16("graphics/pokemon/zekrom/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Zeraora gShinyOverworldPalette_Zeraora
-const u16 gShinyOverworldPalette_Zeraora[] = INCBIN_U16("graphics/pokemon/zeraora/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_ZigzagoonGalar gShinyOverworldPalette_ZigzagoonGalar
-const u16 gShinyOverworldPalette_ZigzagoonGalar[] = INCBIN_U16("graphics/pokemon/zigzagoon/galar/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Zoroark gShinyOverworldPalette_Zoroark
-const u16 gShinyOverworldPalette_Zoroark[] = INCBIN_U16("graphics/pokemon/zoroark/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_ZoroarkHisui gShinyOverworldPalette_ZoroarkHisui
-const u16 gShinyOverworldPalette_ZoroarkHisui[] = INCBIN_U16("graphics/pokemon/zoroark/hisui/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Zorua gShinyOverworldPalette_Zorua
-extern const __typeof__(gOverworldPalette_Zorua) gShinyOverworldPalette_Zorua __attribute__((alias("gOverworldPalette_Zorua")));
-#define gShinyOverworldPalette_ZoruaHisui gShinyOverworldPalette_ZoruaHisui
-const u16 gShinyOverworldPalette_ZoruaHisui[] = INCBIN_U16("graphics/pokemon/zorua/hisui/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Zweilous gShinyOverworldPalette_Zweilous
-extern const __typeof__(gOverworldPalette_Zweilous) gShinyOverworldPalette_Zweilous __attribute__((alias("gOverworldPalette_Zweilous")));
-#define gShinyOverworldPalette_Zygarde10 gShinyOverworldPalette_Zygarde10
-const u16 gShinyOverworldPalette_Zygarde10[] = INCBIN_U16("graphics/pokemon/zygarde/10_percent/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_Zygarde50 gShinyOverworldPalette_Zygarde50
-const u16 gShinyOverworldPalette_Zygarde50[] = INCBIN_U16("graphics/pokemon/zygarde/overworld_shiny.gbapal");
-#define gShinyOverworldPalette_ZygardeComplete gShinyOverworldPalette_ZygardeComplete
-const u16 gShinyOverworldPalette_ZygardeComplete[] = INCBIN_U16("graphics/pokemon/zygarde/complete/overworld_shiny.gbapal");
-
-    extern const u8 gMonFootprint_Ogerpon[32] __attribute__((alias("gMonFootprint_OgerponTeal")));
-
-    extern const u8 gMonFootprint_Oinkologne[32] __attribute__((alias("gMonFootprint_OinkologneM")));
-
-    extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Palafin __attribute__((alias("gMonFootprint_Metapod")));
-
-    extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Tatsugiri __attribute__((alias("gMonFootprint_Metapod")));
-
-    extern const __typeof__(gMonFootprint_Metapod) gMonFootprint_Vivillon __attribute__((alias("gMonFootprint_Metapod")));
-
-#if OW_POKEMON_OBJECT_EVENTS
-
-const u16 gOverworldPalette_Penpin[] = INCBIN_U16("graphics/pokemon/penpin/overworld_normal.gbapal");
-const u16 gShinyOverworldPalette_Penpin[] = INCBIN_U16("graphics/pokemon/penpin/overworld_shiny.gbapal");
-#endif
-
-#if OW_POKEMON_OBJECT_EVENTS
-
-const u16 gOverworldPalette_Kujatta[] = INCBIN_U16("graphics/pokemon/kujatta/overworld_normal.gbapal");
-const u16 gShinyOverworldPalette_Kujatta[] = INCBIN_U16("graphics/pokemon/kujatta/overworld_shiny.gbapal");
-#endif
-
-#if OW_POKEMON_OBJECT_EVENTS
-
-const u16 gOverworldPalette_Bii[] = INCBIN_U16("graphics/pokemon/bii/overworld_normal.gbapal");
-const u16 gShinyOverworldPalette_Bii[] = INCBIN_U16("graphics/pokemon/bii/overworld_shiny.gbapal");
-#endif
-
-#if OW_POKEMON_OBJECT_EVENTS
-
-const u16 gOverworldPalette_Troiika[] = INCBIN_U16("graphics/pokemon/troiika/overworld_normal.gbapal");
-const u16 gShinyOverworldPalette_Troiika[] = INCBIN_U16("graphics/pokemon/troiika/overworld_shiny.gbapal");
-#endif
-
-#if OW_POKEMON_OBJECT_EVENTS
-
-const u16 gOverworldPalette_Monolysk[] = INCBIN_U16("graphics/pokemon/monolysk/overworld_normal.gbapal");
-const u16 gShinyOverworldPalette_Monolysk[] = INCBIN_U16("graphics/pokemon/monolysk/overworld_shiny.gbapal");
-#endif
-
-#if OW_POKEMON_OBJECT_EVENTS
-
-const u16 gOverworldPalette_DittoAZFollower[] = INCBIN_U16("graphics/pokemon/ditto_az/follower_normal.gbapal");
-#endif
-
-#if OW_POKEMON_OBJECT_EVENTS
-
-const u16 gOverworldPalette_Kaktos[] = INCBIN_U16("graphics/pokemon/kaktos/overworld_normal.gbapal");
-const u16 gShinyOverworldPalette_Kaktos[] = INCBIN_U16("graphics/pokemon/kaktos/overworld_shiny.gbapal");
-#endif
-
-const u16 gOverworldPalette_HoothootLL[] = INCBIN_U16("graphics/pokemon/hoothoot_ll/overworld_normal.gbapal");
-const u16 gShinyOverworldPalette_HoothootLL[] = INCBIN_U16("graphics/pokemon/hoothoot_ll/overworld_shiny.gbapal");
-
-const u16 gOverworldPalette_NoctowlLL[] = INCBIN_U16("graphics/pokemon/noctowl_ll/overworld_normal.gbapal");
-const u16 gShinyOverworldPalette_NoctowlLL[] = INCBIN_U16("graphics/pokemon/noctowl_ll/overworld_shiny.gbapal");
-
-const u16 gOverworldPalette_Enchantowl[] = INCBIN_U16("graphics/pokemon/enchantowl/overworld_normal.gbapal");
-const u16 gShinyOverworldPalette_Enchantowl[] = INCBIN_U16("graphics/pokemon/enchantowl/overworld_shiny.gbapal");
-
-const u16 gOverworldPalette_ArrokudaAZ[] = INCBIN_U16("graphics/pokemon/arrokuda_az/overworld_normal.gbapal");
-const u16 gShinyOverworldPalette_ArrokudaAZ[] = INCBIN_U16("graphics/pokemon/arrokuda_az/overworld_shiny.gbapal");
-
-const u16 gOverworldPalette_BarraskewdaAZ[] = INCBIN_U16("graphics/pokemon/barraskewda_az/overworld_normal.gbapal");
-const u16 gShinyOverworldPalette_BarraskewdaAZ[] = INCBIN_U16("graphics/pokemon/barraskewda_az/overworld_shiny.gbapal");
-
-const u16 gOverworldPalette_SpinarakLL[] = INCBIN_U16("graphics/pokemon/spinarak_ll/overworld_normal.gbapal");
-const u16 gShinyOverworldPalette_SpinarakLL[] = INCBIN_U16("graphics/pokemon/spinarak_ll/overworld_shiny.gbapal");
-
-const u16 gOverworldPalette_CuboneAlola[] = INCBIN_U16("graphics/pokemon/cubone_alola/overworld_normal.gbapal");
-const u16 gShinyOverworldPalette_CuboneAlola[] = INCBIN_U16("graphics/pokemon/cubone_alola/overworld_shiny.gbapal");
-
-extern const __typeof__(gMonFrontPic_GiratinaAltered) gTrainerFrontPic_Giratina __attribute__((alias("gMonFrontPic_GiratinaAltered")));
-
-extern const __typeof__(gMonFrontPic_Vespiquen) gTrainerFrontPic_Vespiquen __attribute__((alias("gMonFrontPic_Vespiquen")));
-
-const u16 gOverworldPalette_PhantumpAZ[] = INCBIN_U16("graphics/pokemon/phantump_az/overworld_normal.gbapal");
-const u16 gShinyOverworldPalette_PhantumpAZ[] = INCBIN_U16("graphics/pokemon/phantump_az/overworld_shiny.gbapal");
-
-const u16 gOverworldPalette_TrevenantAZ[] = INCBIN_U16("graphics/pokemon/trevenant_az/overworld_normal.gbapal");
-const u16 gShinyOverworldPalette_TrevenantAZ[] = INCBIN_U16("graphics/pokemon/trevenant_az/overworld_shiny.gbapal");
-
 const u32 gMonBackPic_Abomasnow[] = INCBIN_U32("graphics/pokemon/abomasnow/back.4bpp.smol");
 const u32 gMonBackPic_AbomasnowMega[] = INCBIN_U32("graphics/pokemon/abomasnow/mega/back.4bpp.smol");
 const u32 gMonBackPic_Abra[] = INCBIN_U32("graphics/pokemon/abra/back.4bpp.smol");
@@ -7261,6 +1024,7 @@ const u32 gMonBackPic_Misdreavus[] = INCBIN_U32("graphics/pokemon/misdreavus/bac
 const u32 gMonBackPic_MisdreavusAZ[] = INCBIN_U32("graphics/pokemon/misdreavus_az/back.4bpp.smol");
 const u32 gMonBackPic_Mismagius[] = INCBIN_U32("graphics/pokemon/mismagius/back.4bpp.smol");
 const u32 gMonBackPic_MismagiusAZ[] = INCBIN_U32("graphics/pokemon/mismagius_az/back.4bpp.smol");
+const u32 gMonBackPic_Mollux[] = INCBIN_U32("graphics/pokemon/mollux/back.4bpp.smol");
 const u32 gMonBackPic_Moltres[] = INCBIN_U32("graphics/pokemon/moltres/back.4bpp.smol");
 const u32 gMonBackPic_MoltresGalar[] = INCBIN_U32("graphics/pokemon/moltres/galar/back.4bpp.smol");
 const u32 gMonBackPic_Monferno[] = INCBIN_U32("graphics/pokemon/monferno/back.4bpp.smol");
@@ -8115,11 +1879,14 @@ const u8 gMonFootprint_Aipom[] = INCBIN_U8("graphics/pokemon/aipom/footprint.1bp
 const u8 gMonFootprint_Alakazam[] = INCBIN_U8("graphics/pokemon/alakazam/footprint.1bpp");
 const u8 gMonFootprint_Altaria[] = INCBIN_U8("graphics/pokemon/altaria/footprint.1bpp");
 const u8 gMonFootprint_Ampharos[] = INCBIN_U8("graphics/pokemon/ampharos/footprint.1bpp");
+const u8 gMonFootprint_Anorith[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_Arbok[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Arboliva[] = INCBIN_U8("graphics/pokemon/arboliva/footprint.1bpp");
 const u8 gMonFootprint_Arcanine[] = INCBIN_U8("graphics/pokemon/arcanine/footprint.1bpp");
 const u8 gMonFootprint_Arceus[] = INCBIN_U8("graphics/pokemon/arceus/footprint.1bpp");
 const u8 gMonFootprint_Arctibax[] = INCBIN_U8("graphics/pokemon/arctibax/footprint.1bpp");
 const u8 gMonFootprint_Ariados[] = INCBIN_U8("graphics/pokemon/ariados/footprint.1bpp");
+const u8 gMonFootprint_AriadosAZ[] = INCBIN_U8("graphics/pokemon/ariados/footprint.1bpp");
 const u8 gMonFootprint_Armaldo[] = INCBIN_U8("graphics/pokemon/armaldo/footprint.1bpp");
 const u8 gMonFootprint_Armarouge[] = INCBIN_U8("graphics/pokemon/armarouge/footprint.1bpp");
 const u8 gMonFootprint_Aron[] = INCBIN_U8("graphics/pokemon/aron/footprint.1bpp");
@@ -8127,19 +1894,25 @@ const u8 gMonFootprint_Articuno[] = INCBIN_U8("graphics/pokemon/articuno/footpri
 const u8 gMonFootprint_Azumarill[] = INCBIN_U8("graphics/pokemon/azumarill/footprint.1bpp");
 const u8 gMonFootprint_Azurill[] = INCBIN_U8("graphics/pokemon/azurill/footprint.1bpp");
 const u8 gMonFootprint_Bagon[] = INCBIN_U8("graphics/pokemon/bagon/footprint.1bpp");
+const u8 gMonFootprint_Baltoy[] = INCBIN_U8("graphics/pokemon/venomoth/footprint.1bpp");
+const u8 gMonFootprint_BaltoyAZ[] = INCBIN_U8("graphics/pokemon/venomoth/footprint.1bpp");
 const u8 gMonFootprint_Banette[] = INCBIN_U8("graphics/pokemon/banette/footprint.1bpp");
+const u8 gMonFootprint_Barboach[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Baxcalibur[] = INCBIN_U8("graphics/pokemon/baxcalibur/footprint.1bpp");
 const u8 gMonFootprint_Bayleef[] = INCBIN_U8("graphics/pokemon/bayleef/footprint.1bpp");
 const u8 gMonFootprint_Beautifly[] = INCBIN_U8("graphics/pokemon/beautifly/footprint.1bpp");
 const u8 gMonFootprint_Beedrill[] = INCBIN_U8("graphics/pokemon/beedrill/footprint.1bpp");
 const u8 gMonFootprint_Beldum[] = INCBIN_U8("graphics/pokemon/beldum/footprint.1bpp");
 const u8 gMonFootprint_Bellibolt[] = INCBIN_U8("graphics/pokemon/bellibolt/footprint.1bpp");
+const u8 gMonFootprint_Bellossom[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Bellsprout[] = INCBIN_U8("graphics/pokemon/bellsprout/footprint.1bpp");
 const u8 gMonFootprint_Blastoise[] = INCBIN_U8("graphics/pokemon/blastoise/footprint.1bpp");
 const u8 gMonFootprint_Blaziken[] = INCBIN_U8("graphics/pokemon/blaziken/footprint.1bpp");
 const u8 gMonFootprint_Blissey[] = INCBIN_U8("graphics/pokemon/blissey/footprint.1bpp");
 const u8 gMonFootprint_BoldoreAZ[] = INCBIN_U8("graphics/pokemon/boldore_az/footprint.1bpp");
 const u8 gMonFootprint_Bombirdier[] = INCBIN_U8("graphics/pokemon/bombirdier/footprint.1bpp");
+const u8 gMonFootprint_Brambleghast[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_Bramblin[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Breloom[] = INCBIN_U8("graphics/pokemon/breloom/footprint.1bpp");
 const u8 gMonFootprint_BruteBonnet[] = INCBIN_U8("graphics/pokemon/brute_bonnet/footprint.1bpp");
 const u8 gMonFootprint_Bulbasaur[] = INCBIN_U8("graphics/pokemon/bulbasaur/footprint.1bpp");
@@ -8148,31 +1921,45 @@ const u8 gMonFootprint_Cacnea[] = INCBIN_U8("graphics/pokemon/cacnea/footprint.1
 const u8 gMonFootprint_Cacturne[] = INCBIN_U8("graphics/pokemon/cacturne/footprint.1bpp");
 const u8 gMonFootprint_Camerupt[] = INCBIN_U8("graphics/pokemon/camerupt/footprint.1bpp");
 const u8 gMonFootprint_Capsakid[] = INCBIN_U8("graphics/pokemon/capsakid/footprint.1bpp");
+const u8 gMonFootprint_Carvanha[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_CarvanhaAZ[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_CarvanhaLL[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_Cascoon[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_Castform[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Caterpie[] = INCBIN_U8("graphics/pokemon/caterpie/footprint.1bpp");
 const u8 gMonFootprint_Celebi[] = INCBIN_U8("graphics/pokemon/celebi/footprint.1bpp");
 const u8 gMonFootprint_Ceruledge[] = INCBIN_U8("graphics/pokemon/ceruledge/footprint.1bpp");
 const u8 gMonFootprint_Cetitan[] = INCBIN_U8("graphics/pokemon/cetitan/footprint.1bpp");
 const u8 gMonFootprint_Cetoddle[] = INCBIN_U8("graphics/pokemon/cetoddle/footprint.1bpp");
+const u8 gMonFootprint_ChandelureAZ[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_Chandelure_azMega[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Chansey[] = INCBIN_U8("graphics/pokemon/chansey/footprint.1bpp");
 const u8 gMonFootprint_Charcadet[] = INCBIN_U8("graphics/pokemon/charcadet/footprint.1bpp");
 const u8 gMonFootprint_Charizard[] = INCBIN_U8("graphics/pokemon/charizard/footprint.1bpp");
 const u8 gMonFootprint_Charmander[] = INCBIN_U8("graphics/pokemon/charmander/footprint.1bpp");
 const u8 gMonFootprint_Charmeleon[] = INCBIN_U8("graphics/pokemon/charmeleon/footprint.1bpp");
 const u8 gMonFootprint_Chespin[] = INCBIN_U8("graphics/pokemon/chespin/footprint.1bpp");
+const u8 gMonFootprint_ChiYu[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_ChienPao[] = INCBIN_U8("graphics/pokemon/chien_pao/footprint.1bpp");
 const u8 gMonFootprint_Chikorita[] = INCBIN_U8("graphics/pokemon/chikorita/footprint.1bpp");
 const u8 gMonFootprint_Chimchar[] = INCBIN_U8("graphics/pokemon/chimchar/footprint.1bpp");
+const u8 gMonFootprint_Chimecho[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_Chinchou[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_CinccinoAZ[] = INCBIN_U8("graphics/pokemon/cinccino_az/footprint.1bpp");
+const u8 gMonFootprint_Clamperl[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Claydol[] = INCBIN_U8("graphics/pokemon/claydol/footprint.1bpp");
+const u8 gMonFootprint_ClaydolAZ[] = INCBIN_U8("graphics/pokemon/claydol/footprint.1bpp");
 const u8 gMonFootprint_Clefable[] = INCBIN_U8("graphics/pokemon/clefable/footprint.1bpp");
 const u8 gMonFootprint_Clefairy[] = INCBIN_U8("graphics/pokemon/clefairy/footprint.1bpp");
 const u8 gMonFootprint_Cleffa[] = INCBIN_U8("graphics/pokemon/cleffa/footprint.1bpp");
+const u8 gMonFootprint_Cloyster[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Combusken[] = INCBIN_U8("graphics/pokemon/combusken/footprint.1bpp");
 const u8 gMonFootprint_ConkeldurrAZ[] = INCBIN_U8("graphics/pokemon/conkeldurr_az/footprint.1bpp");
 const u8 gMonFootprint_Corphish[] = INCBIN_U8("graphics/pokemon/corphish/footprint.1bpp");
 const u8 gMonFootprint_Corsola[] = INCBIN_U8("graphics/pokemon/corsola/footprint.1bpp");
 const u8 gMonFootprint_Cradily[] = INCBIN_U8("graphics/pokemon/cradily/footprint.1bpp");
 const u8 gMonFootprint_Crawdaunt[] = INCBIN_U8("graphics/pokemon/crawdaunt/footprint.1bpp");
+const u8 gMonFootprint_Crobat[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Crocalor[] = INCBIN_U8("graphics/pokemon/crocalor/footprint.1bpp");
 const u8 gMonFootprint_Croconaw[] = INCBIN_U8("graphics/pokemon/croconaw/footprint.1bpp");
 const u8 gMonFootprint_Cubone[] = INCBIN_U8("graphics/pokemon/cubone/footprint.1bpp");
@@ -8182,66 +1969,103 @@ const u8 gMonFootprint_Dachsbun[] = INCBIN_U8("graphics/pokemon/dachsbun/footpri
 const u8 gMonFootprint_Delcatty[] = INCBIN_U8("graphics/pokemon/delcatty/footprint.1bpp");
 const u8 gMonFootprint_Delibird[] = INCBIN_U8("graphics/pokemon/delibird/footprint.1bpp");
 const u8 gMonFootprint_Deoxys[] = INCBIN_U8("graphics/pokemon/deoxys/footprint.1bpp");
+const u8 gMonFootprint_Dewgong[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_DewgongAZ[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_Diglett[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_Ditto[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_DittoAZ[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Dodrio[] = INCBIN_U8("graphics/pokemon/dodrio/footprint.1bpp");
 const u8 gMonFootprint_Doduo[] = INCBIN_U8("graphics/pokemon/doduo/footprint.1bpp");
 const u8 gMonFootprint_Dolliv[] = INCBIN_U8("graphics/pokemon/dolliv/footprint.1bpp");
+const u8 gMonFootprint_Dondozo[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Donphan[] = INCBIN_U8("graphics/pokemon/donphan/footprint.1bpp");
+const u8 gMonFootprint_Dragonair[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Dragonite[] = INCBIN_U8("graphics/pokemon/dragonite/footprint.1bpp");
+const u8 gMonFootprint_Dratini[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Drowzee[] = INCBIN_U8("graphics/pokemon/drowzee/footprint.1bpp");
 const u8 gMonFootprint_DucklettAZ[] = INCBIN_U8("graphics/pokemon/ducklett_az/footprint.1bpp");
+const u8 gMonFootprint_Dugtrio[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_Dunsparce[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Dusclops[] = INCBIN_U8("graphics/pokemon/dusclops/footprint.1bpp");
+const u8 gMonFootprint_Duskull[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Dustox[] = INCBIN_U8("graphics/pokemon/dustox/footprint.1bpp");
 const u8 gMonFootprint_Eevee[] = INCBIN_U8("graphics/pokemon/eevee/footprint.1bpp");
+const u8 gMonFootprint_Ekans[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Electabuzz[] = INCBIN_U8("graphics/pokemon/electabuzz/footprint.1bpp");
 const u8 gMonFootprint_Electrike[] = INCBIN_U8("graphics/pokemon/electrike/footprint.1bpp");
+const u8 gMonFootprint_Electrode[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Elekid[] = INCBIN_U8("graphics/pokemon/elekid/footprint.1bpp");
 const u8 gMonFootprint_Entei[] = INCBIN_U8("graphics/pokemon/entei/footprint.1bpp");
 const u8 gMonFootprint_Espathra[] = INCBIN_U8("graphics/pokemon/espathra/footprint.1bpp");
 const u8 gMonFootprint_Espeon[] = INCBIN_U8("graphics/pokemon/espeon/footprint.1bpp");
+const u8 gMonFootprint_Exeggcute[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Exeggutor[] = INCBIN_U8("graphics/pokemon/exeggutor/footprint.1bpp");
 const u8 gMonFootprint_Exploud[] = INCBIN_U8("graphics/pokemon/exploud/footprint.1bpp");
 const u8 gMonFootprint_Farfetchd[] = INCBIN_U8("graphics/pokemon/farfetchd/footprint.1bpp");
 const u8 gMonFootprint_Fearow[] = INCBIN_U8("graphics/pokemon/fearow/footprint.1bpp");
+const u8 gMonFootprint_Feebas[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_Fennekin[] = INCBIN_U8("graphics/pokemon/caterpie/footprint.1bpp");
 const u8 gMonFootprint_Feraligatr[] = INCBIN_U8("graphics/pokemon/feraligatr/footprint.1bpp");
 const u8 gMonFootprint_Fezandipiti[] = INCBIN_U8("graphics/pokemon/fezandipiti/footprint.1bpp");
 const u8 gMonFootprint_Fidough[] = INCBIN_U8("graphics/pokemon/fidough/footprint.1bpp");
+const u8 gMonFootprint_Finizen[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Flaaffy[] = INCBIN_U8("graphics/pokemon/flaaffy/footprint.1bpp");
 const u8 gMonFootprint_Flamigo[] = INCBIN_U8("graphics/pokemon/flamigo/footprint.1bpp");
 const u8 gMonFootprint_Flareon[] = INCBIN_U8("graphics/pokemon/flareon/footprint.1bpp");
+const u8 gMonFootprint_Flittle[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Floragato[] = INCBIN_U8("graphics/pokemon/floragato/footprint.1bpp");
+const u8 gMonFootprint_FlutterMane[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Flygon[] = INCBIN_U8("graphics/pokemon/flygon/footprint.1bpp");
+const u8 gMonFootprint_Forretress[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Frigibax[] = INCBIN_U8("graphics/pokemon/frigibax/footprint.1bpp");
 const u8 gMonFootprint_Froakie[] = INCBIN_U8("graphics/pokemon/froakie/footprint.1bpp");
+const u8 gMonFootprint_FroslassAZ[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_Froslass_azMega[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Fuecoco[] = INCBIN_U8("graphics/pokemon/fuecoco/footprint.1bpp");
 const u8 gMonFootprint_Furret[] = INCBIN_U8("graphics/pokemon/furret/footprint.1bpp");
 const u8 gMonFootprint_Gardevoir[] = INCBIN_U8("graphics/pokemon/gardevoir/footprint.1bpp");
 const u8 gMonFootprint_Garganacl[] = INCBIN_U8("graphics/pokemon/garganacl/footprint.1bpp");
+const u8 gMonFootprint_Gastly[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Gengar[] = INCBIN_U8("graphics/pokemon/gengar/footprint.1bpp");
+const u8 gMonFootprint_Geodude[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Gholdengo[] = INCBIN_U8("graphics/pokemon/gholdengo/footprint.1bpp");
 const u8 gMonFootprint_GigalithAZ[] = INCBIN_U8("graphics/pokemon/gigalith_az/footprint.1bpp");
+const u8 gMonFootprint_GimmighoulChest[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_GimmighoulRoaming[] = INCBIN_U8("graphics/pokemon/gimmighoul/roaming/footprint.1bpp");
 const u8 gMonFootprint_Girafarig[] = INCBIN_U8("graphics/pokemon/girafarig/footprint.1bpp");
+const u8 gMonFootprint_Glalie[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_GlalieAZ[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_Glalie_azMega[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Gligar[] = INCBIN_U8("graphics/pokemon/gligar/footprint.1bpp");
+const u8 gMonFootprint_GligarAZ[] = INCBIN_U8("graphics/pokemon/gligar/footprint.1bpp");
+const u8 gMonFootprint_Glimmet[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_Glimmora[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_GliscorAZ[] = INCBIN_U8("graphics/pokemon/gliscor_az/footprint.1bpp");
 const u8 gMonFootprint_Gloom[] = INCBIN_U8("graphics/pokemon/gloom/footprint.1bpp");
 const u8 gMonFootprint_Golbat[] = INCBIN_U8("graphics/pokemon/golbat/footprint.1bpp");
+const u8 gMonFootprint_Goldeen[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Golduck[] = INCBIN_U8("graphics/pokemon/golduck/footprint.1bpp");
 const u8 gMonFootprint_Golem[] = INCBIN_U8("graphics/pokemon/golem/footprint.1bpp");
 const u8 gMonFootprint_GolettAZ[] = INCBIN_U8("graphics/pokemon/golett_az/footprint.1bpp");
 const u8 gMonFootprint_GolurkAZ[] = INCBIN_U8("graphics/pokemon/golurk_az/footprint.1bpp");
+const u8 gMonFootprint_Gorebyss[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_GougingFire[] = INCBIN_U8("graphics/pokemon/gouging_fire/footprint.1bpp");
 const u8 gMonFootprint_Grafaiai[] = INCBIN_U8("graphics/pokemon/grafaiai/footprint.1bpp");
 const u8 gMonFootprint_Granbull[] = INCBIN_U8("graphics/pokemon/granbull/footprint.1bpp");
 const u8 gMonFootprint_Graveler[] = INCBIN_U8("graphics/pokemon/graveler/footprint.1bpp");
 const u8 gMonFootprint_GreatTusk[] = INCBIN_U8("graphics/pokemon/great_tusk/footprint.1bpp");
 const u8 gMonFootprint_Greavard[] = INCBIN_U8("graphics/pokemon/greavard/footprint.1bpp");
+const u8 gMonFootprint_Grimer[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Grookey[] = INCBIN_U8("graphics/pokemon/grookey/footprint.1bpp");
 const u8 gMonFootprint_Groudon[] = INCBIN_U8("graphics/pokemon/groudon/footprint.1bpp");
 const u8 gMonFootprint_Grovyle[] = INCBIN_U8("graphics/pokemon/grovyle/footprint.1bpp");
 const u8 gMonFootprint_Growlithe[] = INCBIN_U8("graphics/pokemon/growlithe/footprint.1bpp");
 const u8 gMonFootprint_Grumpig[] = INCBIN_U8("graphics/pokemon/grumpig/footprint.1bpp");
+const u8 gMonFootprint_Gulpin[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_GurdurrAZ[] = INCBIN_U8("graphics/pokemon/gurdurr_az/footprint.1bpp");
+const u8 gMonFootprint_Gyarados[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Hariyama[] = INCBIN_U8("graphics/pokemon/hariyama/footprint.1bpp");
+const u8 gMonFootprint_Haunter[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Heracross[] = INCBIN_U8("graphics/pokemon/heracross/footprint.1bpp");
 const u8 gMonFootprint_HerdierAZ[] = INCBIN_U8("graphics/pokemon/herdier_az/footprint.1bpp");
 const u8 gMonFootprint_Hitmonchan[] = INCBIN_U8("graphics/pokemon/hitmonchan/footprint.1bpp");
@@ -8250,10 +2074,13 @@ const u8 gMonFootprint_Hitmontop[] = INCBIN_U8("graphics/pokemon/hitmontop/footp
 const u8 gMonFootprint_HoOh[] = INCBIN_U8("graphics/pokemon/ho_oh/footprint.1bpp");
 const u8 gMonFootprint_HonchkrowAZ[] = INCBIN_U8("graphics/pokemon/honchkrow_az/footprint.1bpp");
 const u8 gMonFootprint_Hoothoot[] = INCBIN_U8("graphics/pokemon/hoothoot/footprint.1bpp");
+const u8 gMonFootprint_HoothootAZ[] = INCBIN_U8("graphics/pokemon/hoothoot/footprint.1bpp");
 const u8 gMonFootprint_Hoppip[] = INCBIN_U8("graphics/pokemon/hoppip/footprint.1bpp");
+const u8 gMonFootprint_Horsea[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Houndoom[] = INCBIN_U8("graphics/pokemon/houndoom/footprint.1bpp");
 const u8 gMonFootprint_Houndour[] = INCBIN_U8("graphics/pokemon/houndour/footprint.1bpp");
 const u8 gMonFootprint_Houndstone[] = INCBIN_U8("graphics/pokemon/houndstone/footprint.1bpp");
+const u8 gMonFootprint_Huntail[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Hypno[] = INCBIN_U8("graphics/pokemon/hypno/footprint.1bpp");
 const u8 gMonFootprint_Igglybuff[] = INCBIN_U8("graphics/pokemon/igglybuff/footprint.1bpp");
 const u8 gMonFootprint_Illumise[] = INCBIN_U8("graphics/pokemon/illumise/footprint.1bpp");
@@ -8261,7 +2088,9 @@ const u8 gMonFootprint_IronBoulder[] = INCBIN_U8("graphics/pokemon/iron_boulder/
 const u8 gMonFootprint_IronBundle[] = INCBIN_U8("graphics/pokemon/iron_bundle/footprint.1bpp");
 const u8 gMonFootprint_IronCrown[] = INCBIN_U8("graphics/pokemon/iron_crown/footprint.1bpp");
 const u8 gMonFootprint_IronHands[] = INCBIN_U8("graphics/pokemon/iron_hands/footprint.1bpp");
+const u8 gMonFootprint_IronJugulis[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_IronLeaves[] = INCBIN_U8("graphics/pokemon/iron_leaves/footprint.1bpp");
+const u8 gMonFootprint_IronMoth[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_IronThorns[] = INCBIN_U8("graphics/pokemon/iron_thorns/footprint.1bpp");
 const u8 gMonFootprint_IronTreads[] = INCBIN_U8("graphics/pokemon/iron_treads/footprint.1bpp");
 const u8 gMonFootprint_IronValiant[] = INCBIN_U8("graphics/pokemon/iron_valiant/footprint.1bpp");
@@ -8270,17 +2099,27 @@ const u8 gMonFootprint_Jigglypuff[] = INCBIN_U8("graphics/pokemon/jigglypuff/foo
 const u8 gMonFootprint_Jirachi[] = INCBIN_U8("graphics/pokemon/jirachi/footprint.1bpp");
 const u8 gMonFootprint_Jolteon[] = INCBIN_U8("graphics/pokemon/jolteon/footprint.1bpp");
 const u8 gMonFootprint_Jumpluff[] = INCBIN_U8("graphics/pokemon/jumpluff/footprint.1bpp");
+const u8 gMonFootprint_Jynx[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_Kabuto[] = INCBIN_U8("graphics/pokemon/venomoth/footprint.1bpp");
 const u8 gMonFootprint_Kabutops[] = INCBIN_U8("graphics/pokemon/kabutops/footprint.1bpp");
 const u8 gMonFootprint_Kadabra[] = INCBIN_U8("graphics/pokemon/kadabra/footprint.1bpp");
+const u8 gMonFootprint_Kakuna[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Kangaskhan[] = INCBIN_U8("graphics/pokemon/kangaskhan/footprint.1bpp");
 const u8 gMonFootprint_Kecleon[] = INCBIN_U8("graphics/pokemon/kecleon/footprint.1bpp");
 const u8 gMonFootprint_Kilowattrel[] = INCBIN_U8("graphics/pokemon/kilowattrel/footprint.1bpp");
+const u8 gMonFootprint_Kingdra[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Kingler[] = INCBIN_U8("graphics/pokemon/kingler/footprint.1bpp");
+const u8 gMonFootprint_Kirlia[] = INCBIN_U8("graphics/pokemon/caterpie/footprint.1bpp");
 const u8 gMonFootprint_Klawf[] = INCBIN_U8("graphics/pokemon/klawf/footprint.1bpp");
+const u8 gMonFootprint_Koffing[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_KoffingAz[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Koraidon[] = INCBIN_U8("graphics/pokemon/koraidon/footprint.1bpp");
 const u8 gMonFootprint_Krabby[] = INCBIN_U8("graphics/pokemon/krabby/footprint.1bpp");
 const u8 gMonFootprint_Kyogre[] = INCBIN_U8("graphics/pokemon/kyogre/footprint.1bpp");
 const u8 gMonFootprint_Lairon[] = INCBIN_U8("graphics/pokemon/lairon/footprint.1bpp");
+const u8 gMonFootprint_LampentAZ[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_Lanturn[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_Lapras[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Larvitar[] = INCBIN_U8("graphics/pokemon/larvitar/footprint.1bpp");
 const u8 gMonFootprint_Latias[] = INCBIN_U8("graphics/pokemon/latias/footprint.1bpp");
 const u8 gMonFootprint_Latios[] = INCBIN_U8("graphics/pokemon/latios/footprint.1bpp");
@@ -8289,30 +2128,41 @@ const u8 gMonFootprint_Ledian[] = INCBIN_U8("graphics/pokemon/ledian/footprint.1
 const u8 gMonFootprint_Ledyba[] = INCBIN_U8("graphics/pokemon/ledyba/footprint.1bpp");
 const u8 gMonFootprint_Lickitung[] = INCBIN_U8("graphics/pokemon/lickitung/footprint.1bpp");
 const u8 gMonFootprint_Lileep[] = INCBIN_U8("graphics/pokemon/lileep/footprint.1bpp");
+const u8 gMonFootprint_LillipupAZ[] = INCBIN_U8("graphics/pokemon/herdier_az/footprint.1bpp");
 const u8 gMonFootprint_Linoone[] = INCBIN_U8("graphics/pokemon/linoone/footprint.1bpp");
 const u8 gMonFootprint_Litten[] = INCBIN_U8("graphics/pokemon/litten/footprint.1bpp");
+const u8 gMonFootprint_LitwickAZ[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Lokix[] = INCBIN_U8("graphics/pokemon/lokix/footprint.1bpp");
 const u8 gMonFootprint_Lombre[] = INCBIN_U8("graphics/pokemon/lombre/footprint.1bpp");
 const u8 gMonFootprint_Lotad[] = INCBIN_U8("graphics/pokemon/lotad/footprint.1bpp");
 const u8 gMonFootprint_Loudred[] = INCBIN_U8("graphics/pokemon/loudred/footprint.1bpp");
 const u8 gMonFootprint_Ludicolo[] = INCBIN_U8("graphics/pokemon/ludicolo/footprint.1bpp");
 const u8 gMonFootprint_Lugia[] = INCBIN_U8("graphics/pokemon/lugia/footprint.1bpp");
+const u8 gMonFootprint_Lunatone[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_LunatoneAZ[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_Luvdisc[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Mabosstiff[] = INCBIN_U8("graphics/pokemon/mabosstiff/footprint.1bpp");
 const u8 gMonFootprint_Machamp[] = INCBIN_U8("graphics/pokemon/machamp/footprint.1bpp");
 const u8 gMonFootprint_Machoke[] = INCBIN_U8("graphics/pokemon/machoke/footprint.1bpp");
 const u8 gMonFootprint_Machop[] = INCBIN_U8("graphics/pokemon/machop/footprint.1bpp");
 const u8 gMonFootprint_Magby[] = INCBIN_U8("graphics/pokemon/magby/footprint.1bpp");
+const u8 gMonFootprint_Magcargo[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_MagcargoAZ[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_MagcargoLL[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_Magikarp[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Magmar[] = INCBIN_U8("graphics/pokemon/magmar/footprint.1bpp");
 const u8 gMonFootprint_Magnemite[] = INCBIN_U8("graphics/pokemon/magnemite/footprint.1bpp");
 const u8 gMonFootprint_Magneton[] = INCBIN_U8("graphics/pokemon/magneton/footprint.1bpp");
 const u8 gMonFootprint_Makuhita[] = INCBIN_U8("graphics/pokemon/makuhita/footprint.1bpp");
 const u8 gMonFootprint_Manectric[] = INCBIN_U8("graphics/pokemon/manectric/footprint.1bpp");
 const u8 gMonFootprint_Mankey[] = INCBIN_U8("graphics/pokemon/mankey/footprint.1bpp");
+const u8 gMonFootprint_Mantine[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Mareep[] = INCBIN_U8("graphics/pokemon/mareep/footprint.1bpp");
 const u8 gMonFootprint_Marill[] = INCBIN_U8("graphics/pokemon/marill/footprint.1bpp");
 const u8 gMonFootprint_Marowak[] = INCBIN_U8("graphics/pokemon/marowak/footprint.1bpp");
 const u8 gMonFootprint_Marshtomp[] = INCBIN_U8("graphics/pokemon/marshtomp/footprint.1bpp");
 const u8 gMonFootprint_Maschiff[] = INCBIN_U8("graphics/pokemon/maschiff/footprint.1bpp");
+const u8 gMonFootprint_Masquerain[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_MausholdThree[] = INCBIN_U8("graphics/pokemon/maushold/footprint.1bpp");
 const u8 gMonFootprint_Mawile[] = INCBIN_U8("graphics/pokemon/mawile/footprint.1bpp");
 const u8 gMonFootprint_Medicham[] = INCBIN_U8("graphics/pokemon/medicham/footprint.1bpp");
@@ -8325,16 +2175,25 @@ const u8 gMonFootprint_Metapod[] = INCBIN_U8("graphics/pokemon/metapod/footprint
 const u8 gMonFootprint_Mew[] = INCBIN_U8("graphics/pokemon/mew/footprint.1bpp");
 const u8 gMonFootprint_Mewtwo[] = INCBIN_U8("graphics/pokemon/mewtwo/footprint.1bpp");
 const u8 gMonFootprint_Mightyena[] = INCBIN_U8("graphics/pokemon/mightyena/footprint.1bpp");
+const u8 gMonFootprint_Milotic[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Miltank[] = INCBIN_U8("graphics/pokemon/miltank/footprint.1bpp");
 const u8 gMonFootprint_MinccinoAZ[] = INCBIN_U8("graphics/pokemon/minccino_az/footprint.1bpp");
+const u8 gMonFootprint_Minun[] = INCBIN_U8("graphics/pokemon/plusle/footprint.1bpp");
+const u8 gMonFootprint_Miraidon[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_Misdreavus[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_MisdreavusAZ[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_MismagiusAZ[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Moltres[] = INCBIN_U8("graphics/pokemon/moltres/footprint.1bpp");
 const u8 gMonFootprint_MrMime[] = INCBIN_U8("graphics/pokemon/mr_mime/footprint.1bpp");
 const u8 gMonFootprint_Mudkip[] = INCBIN_U8("graphics/pokemon/mudkip/footprint.1bpp");
+const u8 gMonFootprint_Muk[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Munkidori[] = INCBIN_U8("graphics/pokemon/munkidori/footprint.1bpp");
 const u8 gMonFootprint_Murkrow[] = INCBIN_U8("graphics/pokemon/murkrow/footprint.1bpp");
+const u8 gMonFootprint_MurkrowAZ[] = INCBIN_U8("graphics/pokemon/murkrow/footprint.1bpp");
 const u8 gMonFootprint_Nacli[] = INCBIN_U8("graphics/pokemon/nacli/footprint.1bpp");
 const u8 gMonFootprint_Naclstack[] = INCBIN_U8("graphics/pokemon/naclstack/footprint.1bpp");
 const u8 gMonFootprint_Natu[] = INCBIN_U8("graphics/pokemon/natu/footprint.1bpp");
+const u8 gMonFootprint_NatuAZ[] = INCBIN_U8("graphics/pokemon/natu/footprint.1bpp");
 const u8 gMonFootprint_Nidoking[] = INCBIN_U8("graphics/pokemon/nidoking/footprint.1bpp");
 const u8 gMonFootprint_Nidoqueen[] = INCBIN_U8("graphics/pokemon/nidoqueen/footprint.1bpp");
 const u8 gMonFootprint_NidoranF[] = INCBIN_U8("graphics/pokemon/nidoran_f/footprint.1bpp");
@@ -8345,7 +2204,9 @@ const u8 gMonFootprint_Nincada[] = INCBIN_U8("graphics/pokemon/nincada/footprint
 const u8 gMonFootprint_Ninetales[] = INCBIN_U8("graphics/pokemon/ninetales/footprint.1bpp");
 const u8 gMonFootprint_Ninjask[] = INCBIN_U8("graphics/pokemon/ninjask/footprint.1bpp");
 const u8 gMonFootprint_Noctowl[] = INCBIN_U8("graphics/pokemon/noctowl/footprint.1bpp");
+const u8 gMonFootprint_NoctowlAZ[] = INCBIN_U8("graphics/pokemon/noctowl/footprint.1bpp");
 const u8 gMonFootprint_Nosepass[] = INCBIN_U8("graphics/pokemon/nosepass/footprint.1bpp");
+const u8 gMonFootprint_NosepassAZ[] = INCBIN_U8("graphics/pokemon/nosepass/footprint.1bpp");
 const u8 gMonFootprint_Numel[] = INCBIN_U8("graphics/pokemon/numel/footprint.1bpp");
 const u8 gMonFootprint_Nuzleaf[] = INCBIN_U8("graphics/pokemon/nuzleaf/footprint.1bpp");
 const u8 gMonFootprint_Nymble[] = INCBIN_U8("graphics/pokemon/nymble/footprint.1bpp");
@@ -8356,11 +2217,18 @@ const u8 gMonFootprint_OinkologneM[] = INCBIN_U8("graphics/pokemon/oinkologne/fo
 const u8 gMonFootprint_Okidogi[] = INCBIN_U8("graphics/pokemon/okidogi/footprint.1bpp");
 const u8 gMonFootprint_Omanyte[] = INCBIN_U8("graphics/pokemon/omanyte/footprint.1bpp");
 const u8 gMonFootprint_Omastar[] = INCBIN_U8("graphics/pokemon/omastar/footprint.1bpp");
+const u8 gMonFootprint_Onix[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_Orthworm[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Oshawott[] = INCBIN_U8("graphics/pokemon/oshawott/footprint.1bpp");
+const u8 gMonFootprint_Palafin[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_PalafinZero[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_PalossandAZ[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Paras[] = INCBIN_U8("graphics/pokemon/paras/footprint.1bpp");
 const u8 gMonFootprint_Parasect[] = INCBIN_U8("graphics/pokemon/parasect/footprint.1bpp");
 const u8 gMonFootprint_Pawmi[] = INCBIN_U8("graphics/pokemon/pawmi/footprint.1bpp");
 const u8 gMonFootprint_Pawmo[] = INCBIN_U8("graphics/pokemon/pawmo/footprint.1bpp");
+const u8 gMonFootprint_Pawmot[] = INCBIN_U8("graphics/pokemon/clefairy/footprint.1bpp");
+const u8 gMonFootprint_Pecharunt[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Pelipper[] = INCBIN_U8("graphics/pokemon/pelipper/footprint.1bpp");
 const u8 gMonFootprint_Persian[] = INCBIN_U8("graphics/pokemon/persian/footprint.1bpp");
 const u8 gMonFootprint_Phanpy[] = INCBIN_U8("graphics/pokemon/phanpy/footprint.1bpp");
@@ -8370,6 +2238,7 @@ const u8 gMonFootprint_Pidgeotto[] = INCBIN_U8("graphics/pokemon/pidgeotto/footp
 const u8 gMonFootprint_Pidgey[] = INCBIN_U8("graphics/pokemon/pidgey/footprint.1bpp");
 const u8 gMonFootprint_Pikachu[] = INCBIN_U8("graphics/pokemon/pikachu/footprint.1bpp");
 const u8 gMonFootprint_Piloswine[] = INCBIN_U8("graphics/pokemon/piloswine/footprint.1bpp");
+const u8 gMonFootprint_Pineco[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Pinsir[] = INCBIN_U8("graphics/pokemon/pinsir/footprint.1bpp");
 const u8 gMonFootprint_Piplup[] = INCBIN_U8("graphics/pokemon/piplup/footprint.1bpp");
 const u8 gMonFootprint_Plusle[] = INCBIN_U8("graphics/pokemon/plusle/footprint.1bpp");
@@ -8377,50 +2246,76 @@ const u8 gMonFootprint_Politoed[] = INCBIN_U8("graphics/pokemon/politoed/footpri
 const u8 gMonFootprint_Poliwag[] = INCBIN_U8("graphics/pokemon/poliwag/footprint.1bpp");
 const u8 gMonFootprint_Poliwhirl[] = INCBIN_U8("graphics/pokemon/poliwhirl/footprint.1bpp");
 const u8 gMonFootprint_Poliwrath[] = INCBIN_U8("graphics/pokemon/poliwrath/footprint.1bpp");
+const u8 gMonFootprint_Poltchageist[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Ponyta[] = INCBIN_U8("graphics/pokemon/ponyta/footprint.1bpp");
 const u8 gMonFootprint_Poochyena[] = INCBIN_U8("graphics/pokemon/poochyena/footprint.1bpp");
+const u8 gMonFootprint_Popplio[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Porygon[] = INCBIN_U8("graphics/pokemon/porygon/footprint.1bpp");
 const u8 gMonFootprint_Porygon2[] = INCBIN_U8("graphics/pokemon/porygon2/footprint.1bpp");
 const u8 gMonFootprint_Primeape[] = INCBIN_U8("graphics/pokemon/primeape/footprint.1bpp");
 const u8 gMonFootprint_ProbopassAZ[] = INCBIN_U8("graphics/pokemon/probopass_az/footprint.1bpp");
 const u8 gMonFootprint_Psyduck[] = INCBIN_U8("graphics/pokemon/psyduck/footprint.1bpp");
+const u8 gMonFootprint_Pupitar[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Quagsire[] = INCBIN_U8("graphics/pokemon/quagsire/footprint.1bpp");
 const u8 gMonFootprint_Quaquaval[] = INCBIN_U8("graphics/pokemon/quaquaval/footprint.1bpp");
 const u8 gMonFootprint_Quaxly[] = INCBIN_U8("graphics/pokemon/quaxly/footprint.1bpp");
 const u8 gMonFootprint_Quaxwell[] = INCBIN_U8("graphics/pokemon/quaxwell/footprint.1bpp");
 const u8 gMonFootprint_Quilava[] = INCBIN_U8("graphics/pokemon/quilava/footprint.1bpp");
+const u8 gMonFootprint_Qwilfish[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_Rabsca[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_RagingBolt[] = INCBIN_U8("graphics/pokemon/raging_bolt/footprint.1bpp");
 const u8 gMonFootprint_Raichu[] = INCBIN_U8("graphics/pokemon/raichu/footprint.1bpp");
 const u8 gMonFootprint_Raikou[] = INCBIN_U8("graphics/pokemon/raikou/footprint.1bpp");
+const u8 gMonFootprint_Ralts[] = INCBIN_U8("graphics/pokemon/venomoth/footprint.1bpp");
 const u8 gMonFootprint_Rapidash[] = INCBIN_U8("graphics/pokemon/rapidash/footprint.1bpp");
 const u8 gMonFootprint_Raticate[] = INCBIN_U8("graphics/pokemon/raticate/footprint.1bpp");
 const u8 gMonFootprint_Rattata[] = INCBIN_U8("graphics/pokemon/rattata/footprint.1bpp");
+const u8 gMonFootprint_Rayquaza[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_Regice[] = INCBIN_U8("graphics/pokemon/venomoth/footprint.1bpp");
 const u8 gMonFootprint_Regirock[] = INCBIN_U8("graphics/pokemon/regirock/footprint.1bpp");
 const u8 gMonFootprint_Registeel[] = INCBIN_U8("graphics/pokemon/registeel/footprint.1bpp");
+const u8 gMonFootprint_Relicanth[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Rellor[] = INCBIN_U8("graphics/pokemon/rellor/footprint.1bpp");
+const u8 gMonFootprint_Remoraid[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_Revavroom[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Rhydon[] = INCBIN_U8("graphics/pokemon/rhydon/footprint.1bpp");
 const u8 gMonFootprint_Rhyhorn[] = INCBIN_U8("graphics/pokemon/rhyhorn/footprint.1bpp");
 const u8 gMonFootprint_RoaringMoon[] = INCBIN_U8("graphics/pokemon/roaring_moon/footprint.1bpp");
 const u8 gMonFootprint_RoggenrolaAZ[] = INCBIN_U8("graphics/pokemon/roggenrola_az/footprint.1bpp");
 const u8 gMonFootprint_Roselia[] = INCBIN_U8("graphics/pokemon/roselia/footprint.1bpp");
+const u8 gMonFootprint_Rowlet[] = INCBIN_U8("graphics/pokemon/pidgey/footprint.1bpp");
 const u8 gMonFootprint_Sableye[] = INCBIN_U8("graphics/pokemon/sableye/footprint.1bpp");
 const u8 gMonFootprint_Salamence[] = INCBIN_U8("graphics/pokemon/salamence/footprint.1bpp");
 const u8 gMonFootprint_Sandshrew[] = INCBIN_U8("graphics/pokemon/sandshrew/footprint.1bpp");
 const u8 gMonFootprint_Sandslash[] = INCBIN_U8("graphics/pokemon/sandslash/footprint.1bpp");
 const u8 gMonFootprint_SandyShocks[] = INCBIN_U8("graphics/pokemon/sandy_shocks/footprint.1bpp");
+const u8 gMonFootprint_SandygastAZ[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Sceptile[] = INCBIN_U8("graphics/pokemon/sceptile/footprint.1bpp");
 const u8 gMonFootprint_Scizor[] = INCBIN_U8("graphics/pokemon/scizor/footprint.1bpp");
 const u8 gMonFootprint_Scorbunny[] = INCBIN_U8("graphics/pokemon/scorbunny/footprint.1bpp");
 const u8 gMonFootprint_Scovillain[] = INCBIN_U8("graphics/pokemon/scovillain/footprint.1bpp");
 const u8 gMonFootprint_ScreamTail[] = INCBIN_U8("graphics/pokemon/scream_tail/footprint.1bpp");
 const u8 gMonFootprint_Scyther[] = INCBIN_U8("graphics/pokemon/scyther/footprint.1bpp");
+const u8 gMonFootprint_Seadra[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_Seaking[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_Sealeo[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Seedot[] = INCBIN_U8("graphics/pokemon/seedot/footprint.1bpp");
+const u8 gMonFootprint_Seel[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_SeelAZ[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Sentret[] = INCBIN_U8("graphics/pokemon/sentret/footprint.1bpp");
+const u8 gMonFootprint_Seviper[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_Sharpedo[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_SharpedoAZ[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_SharpedoLL[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Shedinja[] = INCBIN_U8("graphics/pokemon/shedinja/footprint.1bpp");
 const u8 gMonFootprint_Shelgon[] = INCBIN_U8("graphics/pokemon/shelgon/footprint.1bpp");
+const u8 gMonFootprint_Shellder[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Shiftry[] = INCBIN_U8("graphics/pokemon/shiftry/footprint.1bpp");
 const u8 gMonFootprint_Shroomish[] = INCBIN_U8("graphics/pokemon/shroomish/footprint.1bpp");
 const u8 gMonFootprint_Shuckle[] = INCBIN_U8("graphics/pokemon/shuckle/footprint.1bpp");
+const u8 gMonFootprint_Shuppet[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_Silcoon[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_Sinistcha[] = INCBIN_U8("graphics/pokemon/caterpie/footprint.1bpp");
 const u8 gMonFootprint_Skarmory[] = INCBIN_U8("graphics/pokemon/skarmory/footprint.1bpp");
 const u8 gMonFootprint_Skeledirge[] = INCBIN_U8("graphics/pokemon/skeledirge/footprint.1bpp");
 const u8 gMonFootprint_Skiploom[] = INCBIN_U8("graphics/pokemon/skiploom/footprint.1bpp");
@@ -8431,6 +2326,9 @@ const u8 gMonFootprint_SlitherWing[] = INCBIN_U8("graphics/pokemon/slither_wing/
 const u8 gMonFootprint_Slowbro[] = INCBIN_U8("graphics/pokemon/slowbro/footprint.1bpp");
 const u8 gMonFootprint_Slowking[] = INCBIN_U8("graphics/pokemon/slowking/footprint.1bpp");
 const u8 gMonFootprint_Slowpoke[] = INCBIN_U8("graphics/pokemon/slowpoke/footprint.1bpp");
+const u8 gMonFootprint_Slugma[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_SlugmaAZ[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_SlugmaLL[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Smeargle[] = INCBIN_U8("graphics/pokemon/smeargle/footprint.1bpp");
 const u8 gMonFootprint_Smoliv[] = INCBIN_U8("graphics/pokemon/smoliv/footprint.1bpp");
 const u8 gMonFootprint_Smoochum[] = INCBIN_U8("graphics/pokemon/smoochum/footprint.1bpp");
@@ -8438,32 +2336,54 @@ const u8 gMonFootprint_Sneasel[] = INCBIN_U8("graphics/pokemon/sneasel/footprint
 const u8 gMonFootprint_Snivy[] = INCBIN_U8("graphics/pokemon/snivy/footprint.1bpp");
 const u8 gMonFootprint_Snorlax[] = INCBIN_U8("graphics/pokemon/snorlax/footprint.1bpp");
 const u8 gMonFootprint_Snorunt[] = INCBIN_U8("graphics/pokemon/snorunt/footprint.1bpp");
+const u8 gMonFootprint_SnoruntAZ[] = INCBIN_U8("graphics/pokemon/snorunt/footprint.1bpp");
 const u8 gMonFootprint_Snubbull[] = INCBIN_U8("graphics/pokemon/snubbull/footprint.1bpp");
 const u8 gMonFootprint_Sobble[] = INCBIN_U8("graphics/pokemon/sobble/footprint.1bpp");
+const u8 gMonFootprint_Solrock[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_Spearow[] = INCBIN_U8("graphics/pokemon/pidgey/footprint.1bpp");
+const u8 gMonFootprint_Spheal[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Spidops[] = INCBIN_U8("graphics/pokemon/spidops/footprint.1bpp");
+const u8 gMonFootprint_Spinarak[] = INCBIN_U8("graphics/pokemon/venomoth/footprint.1bpp");
+const u8 gMonFootprint_SpinarakAZ[] = INCBIN_U8("graphics/pokemon/venomoth/footprint.1bpp");
 const u8 gMonFootprint_Spinda[] = INCBIN_U8("graphics/pokemon/spinda/footprint.1bpp");
+const u8 gMonFootprint_Spoink[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Sprigatito[] = INCBIN_U8("graphics/pokemon/sprigatito/footprint.1bpp");
 const u8 gMonFootprint_Squawkabilly[] = INCBIN_U8("graphics/pokemon/squawkabilly/footprint.1bpp");
 const u8 gMonFootprint_Squirtle[] = INCBIN_U8("graphics/pokemon/squirtle/footprint.1bpp");
 const u8 gMonFootprint_Stantler[] = INCBIN_U8("graphics/pokemon/stantler/footprint.1bpp");
+const u8 gMonFootprint_Starmie[] = INCBIN_U8("graphics/pokemon/caterpie/footprint.1bpp");
+const u8 gMonFootprint_Staryu[] = INCBIN_U8("graphics/pokemon/caterpie/footprint.1bpp");
+const u8 gMonFootprint_Steelix[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_StoutlandAZ[] = INCBIN_U8("graphics/pokemon/herdier_az/footprint.1bpp");
 const u8 gMonFootprint_Sudowoodo[] = INCBIN_U8("graphics/pokemon/sudowoodo/footprint.1bpp");
 const u8 gMonFootprint_Suicune[] = INCBIN_U8("graphics/pokemon/suicune/footprint.1bpp");
 const u8 gMonFootprint_Sunflora[] = INCBIN_U8("graphics/pokemon/sunflora/footprint.1bpp");
+const u8 gMonFootprint_Sunkern[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Surskit[] = INCBIN_U8("graphics/pokemon/surskit/footprint.1bpp");
 const u8 gMonFootprint_Swablu[] = INCBIN_U8("graphics/pokemon/swablu/footprint.1bpp");
+const u8 gMonFootprint_Swalot[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Swampert[] = INCBIN_U8("graphics/pokemon/swampert/footprint.1bpp");
 const u8 gMonFootprint_SwannaAZ[] = INCBIN_U8("graphics/pokemon/swanna_az/footprint.1bpp");
 const u8 gMonFootprint_Swellow[] = INCBIN_U8("graphics/pokemon/swellow/footprint.1bpp");
 const u8 gMonFootprint_Swinub[] = INCBIN_U8("graphics/pokemon/swinub/footprint.1bpp");
 const u8 gMonFootprint_SwoobatAZ[] = INCBIN_U8("graphics/pokemon/swoobat_az/footprint.1bpp");
+const u8 gMonFootprint_Tadbulb[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Taillow[] = INCBIN_U8("graphics/pokemon/taillow/footprint.1bpp");
 const u8 gMonFootprint_Tandemaus[] = INCBIN_U8("graphics/pokemon/tandemaus/footprint.1bpp");
 const u8 gMonFootprint_Tangela[] = INCBIN_U8("graphics/pokemon/tangela/footprint.1bpp");
+const u8 gMonFootprint_TangelaAZ[] = INCBIN_U8("graphics/pokemon/tangela/footprint.1bpp");
 const u8 gMonFootprint_TangrowthAZ[] = INCBIN_U8("graphics/pokemon/tangrowth_az/footprint.1bpp");
+const u8 gMonFootprint_Tarountula[] = INCBIN_U8("graphics/pokemon/caterpie/footprint.1bpp");
+const u8 gMonFootprint_Tatsugiri[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_TatsugiriCurly[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Tauros[] = INCBIN_U8("graphics/pokemon/tauros/footprint.1bpp");
 const u8 gMonFootprint_Teddiursa[] = INCBIN_U8("graphics/pokemon/teddiursa/footprint.1bpp");
+const u8 gMonFootprint_Tentacool[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_Tentacruel[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Tepig[] = INCBIN_U8("graphics/pokemon/tepig/footprint.1bpp");
 const u8 gMonFootprint_TerapagosNormal[] = INCBIN_U8("graphics/pokemon/terapagos/footprint.1bpp");
+const u8 gMonFootprint_TerapagosStellar[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_TerapagosTerastal[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_TimburrAZ[] = INCBIN_U8("graphics/pokemon/timburr_az/footprint.1bpp");
 const u8 gMonFootprint_TingLu[] = INCBIN_U8("graphics/pokemon/ting_lu/footprint.1bpp");
 const u8 gMonFootprint_Tinkatink[] = INCBIN_U8("graphics/pokemon/tinkatink/footprint.1bpp");
@@ -8484,30 +2404,54 @@ const u8 gMonFootprint_Typhlosion[] = INCBIN_U8("graphics/pokemon/typhlosion/foo
 const u8 gMonFootprint_Tyranitar[] = INCBIN_U8("graphics/pokemon/tyranitar/footprint.1bpp");
 const u8 gMonFootprint_Tyrogue[] = INCBIN_U8("graphics/pokemon/tyrogue/footprint.1bpp");
 const u8 gMonFootprint_Umbreon[] = INCBIN_U8("graphics/pokemon/umbreon/footprint.1bpp");
+const u8 gMonFootprint_Unown[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Ursaring[] = INCBIN_U8("graphics/pokemon/ursaring/footprint.1bpp");
 const u8 gMonFootprint_Vaporeon[] = INCBIN_U8("graphics/pokemon/vaporeon/footprint.1bpp");
+const u8 gMonFootprint_Varoom[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_Veluza[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Venomoth[] = INCBIN_U8("graphics/pokemon/venomoth/footprint.1bpp");
 const u8 gMonFootprint_Venonat[] = INCBIN_U8("graphics/pokemon/venonat/footprint.1bpp");
 const u8 gMonFootprint_Venusaur[] = INCBIN_U8("graphics/pokemon/venusaur/footprint.1bpp");
 const u8 gMonFootprint_Vibrava[] = INCBIN_U8("graphics/pokemon/vibrava/footprint.1bpp");
+const u8 gMonFootprint_Victreebel[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Vigoroth[] = INCBIN_U8("graphics/pokemon/vigoroth/footprint.1bpp");
 const u8 gMonFootprint_Vileplume[] = INCBIN_U8("graphics/pokemon/vileplume/footprint.1bpp");
+const u8 gMonFootprint_Vivillon[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_VivillonIcySnow[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Volbeat[] = INCBIN_U8("graphics/pokemon/volbeat/footprint.1bpp");
+const u8 gMonFootprint_Voltorb[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Vulpix[] = INCBIN_U8("graphics/pokemon/vulpix/footprint.1bpp");
+const u8 gMonFootprint_Wailmer[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_WailmerAZ[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_Wailord[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_WailordAZ[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_WalkingWake[] = INCBIN_U8("graphics/pokemon/walking_wake/footprint.1bpp");
+const u8 gMonFootprint_Walrein[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Wartortle[] = INCBIN_U8("graphics/pokemon/wartortle/footprint.1bpp");
 const u8 gMonFootprint_Wattrel[] = INCBIN_U8("graphics/pokemon/wattrel/footprint.1bpp");
+const u8 gMonFootprint_Weedle[] = INCBIN_U8("graphics/pokemon/caterpie/footprint.1bpp");
+const u8 gMonFootprint_Weepinbell[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_Weezing[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_WeezingAz[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_Whiscash[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Whismur[] = INCBIN_U8("graphics/pokemon/whismur/footprint.1bpp");
 const u8 gMonFootprint_Wigglytuff[] = INCBIN_U8("graphics/pokemon/wigglytuff/footprint.1bpp");
+const u8 gMonFootprint_Wiglett[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Wingull[] = INCBIN_U8("graphics/pokemon/wingull/footprint.1bpp");
+const u8 gMonFootprint_WoChien[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Wobbuffet[] = INCBIN_U8("graphics/pokemon/wobbuffet/footprint.1bpp");
+const u8 gMonFootprint_WoobatAZ[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u8 gMonFootprint_Wooper[] = INCBIN_U8("graphics/pokemon/wooper/footprint.1bpp");
+const u8 gMonFootprint_Wugtrio[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
+const u8 gMonFootprint_Wurmple[] = INCBIN_U8("graphics/pokemon/chikorita/footprint.1bpp");
 const u8 gMonFootprint_Wynaut[] = INCBIN_U8("graphics/pokemon/wynaut/footprint.1bpp");
 const u8 gMonFootprint_Xatu[] = INCBIN_U8("graphics/pokemon/xatu/footprint.1bpp");
+const u8 gMonFootprint_XatuAZ[] = INCBIN_U8("graphics/pokemon/xatu/footprint.1bpp");
 const u8 gMonFootprint_Yanma[] = INCBIN_U8("graphics/pokemon/yanma/footprint.1bpp");
 const u8 gMonFootprint_Zangoose[] = INCBIN_U8("graphics/pokemon/zangoose/footprint.1bpp");
 const u8 gMonFootprint_Zapdos[] = INCBIN_U8("graphics/pokemon/zapdos/footprint.1bpp");
 const u8 gMonFootprint_Zigzagoon[] = INCBIN_U8("graphics/pokemon/zigzagoon/footprint.1bpp");
+const u8 gMonFootprint_Zubat[] = INCBIN_U8("graphics/pokemon/metapod/footprint.1bpp");
 const u32 gMonFrontPic_Abomasnow[] = INCBIN_U32("graphics/pokemon/abomasnow/anim_front.4bpp.smol");
 const u32 gMonFrontPic_AbomasnowF[] = INCBIN_U32("graphics/pokemon/abomasnow/anim_frontf.4bpp.smol");
 const u32 gMonFrontPic_AbomasnowMega[] = INCBIN_U32("graphics/pokemon/abomasnow/mega/front.4bpp.lz");
@@ -9511,6 +3455,7 @@ const u32 gMonFrontPic_MinunAZ[] = INCBIN_U32("graphics/pokemon/minun_az/front.4
 const u32 gMonFrontPic_Miraidon[] = INCBIN_U32("graphics/pokemon/miraidon/front.4bpp.lz");
 const u32 gMonFrontPic_Misdreavus[] = INCBIN_U32("graphics/pokemon/misdreavus/front.4bpp.smol");
 const u32 gMonFrontPic_Mismagius[] = INCBIN_U32("graphics/pokemon/mismagius/anim_front.4bpp.smol");
+const u32 gMonFrontPic_Mollux[] = INCBIN_U32("graphics/pokemon/mollux/front.4bpp.smol");
 const u32 gMonFrontPic_Moltres[] = INCBIN_U32("graphics/pokemon/moltres/front.4bpp.smol");
 const u32 gMonFrontPic_MoltresGalar[] = INCBIN_U32("graphics/pokemon/moltres/galar/front.4bpp.smol");
 const u32 gMonFrontPic_Monferno[] = INCBIN_U32("graphics/pokemon/monferno/anim_front.4bpp.smol");
@@ -10509,7 +4454,7 @@ const u16 gMonIconPalette_GigalithAZMega[] = INCBIN_U16("graphics/pokemon/gigali
 const u16 gMonIconPalette_GigalithAzMega[] = INCBIN_U16("graphics/pokemon/gigalith_az/mega/icon_palette.gbapal");
 const u16 gMonIconPalette_GlalieAZ[] = INCBIN_U16("graphics/pokemon/glalie_az/icon_palette.gbapal");
 const u16 gMonIconPalette_GlalieAzMega[] = INCBIN_U16("graphics/pokemon/glalie_az_mega/icon_palette.gbapal");
-const u16 gMonIconPalette_Glalie_azMega[] = INCBIN_U16("graphics/pokemon/glalie_az/mega/icon_palette.gbapal");
+const u16 gMonIconPalette_Glalie_azMega[] = INCBIN_U16("graphics/pokemon/glalie_az_mega/icon_palette.gbapal");
 const u16 gMonIconPalette_Gliburn[] = INCBIN_U16("graphics/pokemon/gliburn/icon_palette.gbapal");
 const u16 gMonIconPalette_GligarAZ[] = INCBIN_U16("graphics/pokemon/gligar_az/icon_palette.gbapal");
 const u16 gMonIconPalette_GliscorAZ[] = INCBIN_U16("graphics/pokemon/gliscor_az/icon_palette.gbapal");
@@ -10607,6 +4552,7 @@ const u16 gMonIconPalette_MinccinoAZ[] = INCBIN_U16("graphics/pokemon/minccino_a
 const u16 gMonIconPalette_MinunAZ[] = INCBIN_U16("graphics/pokemon/minun_az/icon_palette.gbapal");
 const u16 gMonIconPalette_MisdreavusAZ[] = INCBIN_U16("graphics/pokemon/misdreavus_az/icon_palette.gbapal");
 const u16 gMonIconPalette_MismagiusAZ[] = INCBIN_U16("graphics/pokemon/mismagius_az/icon_palette.gbapal");
+const u16 gMonIconPalette_Mollux[] = INCBIN_U16("graphics/pokemon/mollux/icon_palette.gbapal");
 const u16 gMonIconPalette_MonfernoAZ[] = INCBIN_U16("graphics/pokemon/monferno_az/icon_palette.gbapal");
 const u16 gMonIconPalette_Monolysk[] = INCBIN_U16("graphics/pokemon/monolysk/icon_palette.gbapal");
 const u16 gMonIconPalette_MorelullAZ[] = INCBIN_U16("graphics/pokemon/morelull_az/icon_palette.gbapal");
@@ -11391,9 +5337,9 @@ const u8 gMonIcon_GiratinaOrigin[] = INCBIN_U8("graphics/pokemon/giratina/origin
 const u8 gMonIcon_Glaceon[] = INCBIN_U8("graphics/pokemon/glaceon/icon.4bpp");
 const u8 gMonIcon_Glalie[] = INCBIN_U8("graphics/pokemon/glalie/icon.4bpp");
 const u8 gMonIcon_GlalieAZ[] = INCBIN_U8("graphics/pokemon/glalie_az/icon.4bpp");
-const u8 gMonIcon_GlalieAzMega[] = INCBIN_U8("graphics/pokemon/glalie_az_mega/icon.4bpp");
+const u8 gMonIcon_GlalieAzMega[] = INCBIN_U8("graphics/pokemon/glalie_az_mega/icon_gba.4bpp");
 const u8 gMonIcon_GlalieMega[] = INCBIN_U8("graphics/pokemon/glalie/icon.4bpp");
-const u8 gMonIcon_Glalie_azMega[] = INCBIN_U8("graphics/pokemon/glalie_az_mega/icon.4bpp");
+const u8 gMonIcon_Glalie_azMega[] = INCBIN_U8("graphics/pokemon/glalie_az_mega/icon_gba.4bpp");
 const u8 gMonIcon_Glameow[] = INCBIN_U8("graphics/pokemon/glameow/icon.4bpp");
 const u8 gMonIcon_Glastrier[] = INCBIN_U8("graphics/pokemon/glastrier/icon.4bpp");
 const u8 gMonIcon_Gliburn[] = INCBIN_U8("graphics/pokemon/gliburn/icon.4bpp");
@@ -11796,6 +5742,7 @@ const u8 gMonIcon_Misdreavus[] = INCBIN_U8("graphics/pokemon/misdreavus/icon.4bp
 const u8 gMonIcon_MisdreavusAZ[] = INCBIN_U8("graphics/pokemon/misdreavus_az/icon.4bpp");
 const u8 gMonIcon_Mismagius[] = INCBIN_U8("graphics/pokemon/mismagius/icon.4bpp");
 const u8 gMonIcon_MismagiusAZ[] = INCBIN_U8("graphics/pokemon/mismagius_az/icon.4bpp");
+const u8 gMonIcon_Mollux[] = INCBIN_U8("graphics/pokemon/mollux/icon.4bpp");
 const u8 gMonIcon_Moltres[] = INCBIN_U8("graphics/pokemon/moltres/icon.4bpp");
 const u8 gMonIcon_MoltresGalar[] = INCBIN_U8("graphics/pokemon/moltres/galar/icon.4bpp");
 const u8 gMonIcon_Monferno[] = INCBIN_U8("graphics/pokemon/monferno/icon.4bpp");
@@ -13681,6 +7628,7 @@ const u32 gMonPalette_Misdreavus[] = INCBIN_U32("graphics/pokemon/misdreavus/nor
 const u32 gMonPalette_MisdreavusAZ[] = INCBIN_U32("graphics/pokemon/misdreavus_az/normal.gbapal.lz");
 const u32 gMonPalette_Mismagius[] = INCBIN_U32("graphics/pokemon/mismagius/normal.gbapal.lz");
 const u32 gMonPalette_MismagiusAZ[] = INCBIN_U32("graphics/pokemon/mismagius_az/normal.gbapal.lz");
+const u32 gMonPalette_Mollux[] = INCBIN_U32("graphics/pokemon/mollux/normal.gbapal.lz");
 const u32 gMonPalette_Moltres[] = INCBIN_U32("graphics/pokemon/moltres/normal.gbapal.lz");
 const u32 gMonPalette_MoltresGalar[] = INCBIN_U32("graphics/pokemon/moltres/galar/normal.gbapal.lz");
 const u32 gMonPalette_Monferno[] = INCBIN_U32("graphics/pokemon/monferno/normal.gbapal.lz");
@@ -14743,7 +8691,7 @@ const u32 gMonShinyPalette_ChikoritaAZ[] = INCBIN_U32("graphics/pokemon/chikorit
 const u32 gMonShinyPalette_Chimchar[] = INCBIN_U32("graphics/pokemon/chimchar/shiny.gbapal.lz");
 const u32 gMonShinyPalette_ChimcharAZ[] = INCBIN_U32("graphics/pokemon/chimchar_az/shiny.gbapal.lz");
 const u32 gMonShinyPalette_Chimecho[] = INCBIN_U32("graphics/pokemon/chimecho/shiny.gbapal.lz");
-const u32 gMonShinyPalette_ChimechoMega[] = INCBIN_U32("graphics/pokemon/chimecho/shiny.gbapal.lz");
+const u32 gMonShinyPalette_ChimechoMega[] = INCBIN_U32("graphics/pokemon/chimecho/mega/shiny.gbapal.lz");
 const u32 gMonShinyPalette_Chinchou[] = INCBIN_U32("graphics/pokemon/chinchou/shiny.gbapal.lz");
 const u32 gMonShinyPalette_ChinchouAz[] = INCBIN_U32("graphics/pokemon/chinchou_az_sinnoh/shiny.gbapal.lz");
 const u32 gMonShinyPalette_Chingling[] = INCBIN_U32("graphics/pokemon/chingling/shiny.gbapal.lz");
@@ -14975,7 +8923,7 @@ const u32 gMonShinyPalette_Fennekin[] = INCBIN_U32("graphics/pokemon/fennekin/sh
 const u32 gMonShinyPalette_FennekinAZ[] = INCBIN_U32("graphics/pokemon/fennekin_az/shiny.gbapal.lz");
 const u32 gMonShinyPalette_Feraligatr[] = INCBIN_U32("graphics/pokemon/feraligatr/shiny.gbapal.lz");
 const u32 gMonShinyPalette_FeraligatrAZ[] = INCBIN_U32("graphics/pokemon/feraligatr_az/shiny.gbapal.lz");
-const u32 gMonShinyPalette_FeraligatrMega[] = INCBIN_U32("graphics/pokemon/feraligatr/shiny.gbapal.lz");
+const u32 gMonShinyPalette_FeraligatrMega[] = INCBIN_U32("graphics/pokemon/feraligatr/mega/shiny.gbapal.lz");
 const u32 gMonShinyPalette_Ferroseed[] = INCBIN_U32("graphics/pokemon/ferroseed/shiny.gbapal.lz");
 const u32 gMonShinyPalette_Ferrothorn[] = INCBIN_U32("graphics/pokemon/ferrothorn/shiny.gbapal.lz");
 const u32 gMonShinyPalette_Fezandipiti[] = INCBIN_U32("graphics/pokemon/fezandipiti/shiny.gbapal.lz");
@@ -15142,8 +9090,8 @@ const u32 gMonShinyPalette_Grafaiai[] = INCBIN_U32("graphics/pokemon/grafaiai/sh
 const u32 gMonShinyPalette_Granbull[] = INCBIN_U32("graphics/pokemon/granbull/shiny.gbapal.lz");
 const u32 gMonShinyPalette_Grapploct[] = INCBIN_U32("graphics/pokemon/grapploct/shiny.gbapal.lz");
 const u32 gMonShinyPalette_Graveler[] = INCBIN_U32("graphics/pokemon/graveler/shiny.gbapal.lz");
-const u32 gMonShinyPalette_GravelerAlola[] = INCBIN_U32("graphics/pokemon/graveler/alola/shiny.gbapal.lz");
 const u32 gMonShinyPalette_GravelerAZCustom[] = INCBIN_U32("graphics/pokemon/graveler_az/shiny.gbapal.lz");
+const u32 gMonShinyPalette_GravelerAlola[] = INCBIN_U32("graphics/pokemon/graveler/alola/shiny.gbapal.lz");
 const u32 gMonShinyPalette_GravelerLL[] = INCBIN_U32("graphics/pokemon/graveler_ll/shiny.gbapal.lz");
 const u32 gMonShinyPalette_GreatTusk[] = INCBIN_U32("graphics/pokemon/great_tusk/shiny.gbapal.lz");
 const u32 gMonShinyPalette_Greavard[] = INCBIN_U32("graphics/pokemon/greavard/shiny.gbapal.lz");
@@ -15443,7 +9391,7 @@ const u32 gMonShinyPalette_Meditite[] = INCBIN_U32("graphics/pokemon/meditite/sh
 const u32 gMonShinyPalette_MedititeAz[] = INCBIN_U32("graphics/pokemon/meditite_az_sinnoh/shiny.gbapal.lz");
 const u32 gMonShinyPalette_Meganium[] = INCBIN_U32("graphics/pokemon/meganium/shiny.gbapal.lz");
 const u32 gMonShinyPalette_MeganiumAZ[] = INCBIN_U32("graphics/pokemon/meganium_az/shiny.gbapal.lz");
-const u32 gMonShinyPalette_MeganiumMega[] = INCBIN_U32("graphics/pokemon/meganium/shiny.gbapal.lz");
+const u32 gMonShinyPalette_MeganiumMega[] = INCBIN_U32("graphics/pokemon/meganium/mega/shiny.gbapal.lz");
 const u32 gMonShinyPalette_Melmetal[] = INCBIN_U32("graphics/pokemon/melmetal/shiny.gbapal.lz");
 const u32 gMonShinyPalette_MelmetalGmax[] = INCBIN_U32("graphics/pokemon/melmetal/gmax/shiny.gbapal.lz");
 const u32 gMonShinyPalette_MeloettaAria[] = INCBIN_U32("graphics/pokemon/meloetta/shiny.gbapal.lz");
@@ -15473,7 +9421,7 @@ const u32 gMonShinyPalette_MightyenaAz[] = INCBIN_U32("graphics/pokemon/poochyen
 const u32 gMonShinyPalette_Milcery[] = INCBIN_U32("graphics/pokemon/milcery/shiny.gbapal.lz");
 const u32 gMonShinyPalette_Milotic[] = INCBIN_U32("graphics/pokemon/milotic/shiny.gbapal.lz");
 const u32 gMonShinyPalette_MiloticAz[] = INCBIN_U32("graphics/pokemon/milotic_az/shiny.gbapal.lz");
-const u32 gMonShinyPalette_MiloticMega[] = INCBIN_U32("graphics/pokemon/milotic/shiny.gbapal.lz");
+const u32 gMonShinyPalette_MiloticMega[] = INCBIN_U32("graphics/pokemon/milotic/mega/shiny.gbapal.lz");
 const u32 gMonShinyPalette_Miltank[] = INCBIN_U32("graphics/pokemon/miltank/shiny.gbapal.lz");
 const u32 gMonShinyPalette_MimeJr[] = INCBIN_U32("graphics/pokemon/mime_jr/shiny.gbapal.lz");
 const u32 gMonShinyPalette_MimikyuAZBusted[] = INCBIN_U32("graphics/pokemon/mimikyu_az/busted/shiny.gbapal.lz");
@@ -15491,6 +9439,7 @@ const u32 gMonShinyPalette_Misdreavus[] = INCBIN_U32("graphics/pokemon/misdreavu
 const u32 gMonShinyPalette_MisdreavusAZ[] = INCBIN_U32("graphics/pokemon/misdreavus_az/shiny.gbapal.lz");
 const u32 gMonShinyPalette_Mismagius[] = INCBIN_U32("graphics/pokemon/mismagius/shiny.gbapal.lz");
 const u32 gMonShinyPalette_MismagiusAZ[] = INCBIN_U32("graphics/pokemon/mismagius_az/shiny.gbapal.lz");
+const u32 gMonShinyPalette_Mollux[] = INCBIN_U32("graphics/pokemon/mollux/shiny.gbapal.lz");
 const u32 gMonShinyPalette_Moltres[] = INCBIN_U32("graphics/pokemon/moltres/shiny.gbapal.lz");
 const u32 gMonShinyPalette_MoltresGalar[] = INCBIN_U32("graphics/pokemon/moltres/galar/shiny.gbapal.lz");
 const u32 gMonShinyPalette_Monferno[] = INCBIN_U32("graphics/pokemon/monferno/shiny.gbapal.lz");
@@ -16049,7 +9998,7 @@ const u32 gMonShinyPalette_Tentacool[] = INCBIN_U32("graphics/pokemon/tentacool/
 const u32 gMonShinyPalette_TentacoolAZ[] = INCBIN_U32("graphics/pokemon/tentacool_az/shiny.gbapal.lz");
 const u32 gMonShinyPalette_Tentacruel[] = INCBIN_U32("graphics/pokemon/tentacruel/shiny.gbapal.lz");
 const u32 gMonShinyPalette_TentacruelAZ[] = INCBIN_U32("graphics/pokemon/tentacruel_az/shiny.gbapal.lz");
-const u32 gMonShinyPalette_TentacruelMega[] = INCBIN_U32("graphics/pokemon/tentacruel/shiny.gbapal.lz");
+const u32 gMonShinyPalette_TentacruelMega[] = INCBIN_U32("graphics/pokemon/tentacruel/mega/shiny.gbapal.lz");
 const u32 gMonShinyPalette_Tepig[] = INCBIN_U32("graphics/pokemon/tepig/shiny.gbapal.lz");
 const u32 gMonShinyPalette_TerapagosNormal[] = INCBIN_U32("graphics/pokemon/terapagos/shiny.gbapal.lz");
 const u32 gMonShinyPalette_TerapagosStellar[] = INCBIN_U32("graphics/pokemon/terapagos/stellar/normal.gbapal.lz");
@@ -16118,7 +10067,7 @@ const u32 gMonShinyPalette_Tynamo[] = INCBIN_U32("graphics/pokemon/tynamo/shiny.
 const u32 gMonShinyPalette_TypeNull[] = INCBIN_U32("graphics/pokemon/type_null/shiny.gbapal.lz");
 const u32 gMonShinyPalette_Typhlosion[] = INCBIN_U32("graphics/pokemon/typhlosion/shiny.gbapal.lz");
 const u32 gMonShinyPalette_TyphlosionHisui[] = INCBIN_U32("graphics/pokemon/typhlosion/hisui/shiny.gbapal.lz");
-const u32 gMonShinyPalette_TyphlosionMega[] = INCBIN_U32("graphics/pokemon/typhlosion/shiny.gbapal.lz");
+const u32 gMonShinyPalette_TyphlosionMega[] = INCBIN_U32("graphics/pokemon/typhlosion/mega/shiny.gbapal.lz");
 const u32 gMonShinyPalette_Tyranitar[] = INCBIN_U32("graphics/pokemon/tyranitar/shiny.gbapal.lz");
 const u32 gMonShinyPalette_TyranitarMega[] = INCBIN_U32("graphics/pokemon/tyranitar/mega/shiny.gbapal.lz");
 const u32 gMonShinyPalette_Tyrantrum[] = INCBIN_U32("graphics/pokemon/tyrantrum/shiny.gbapal.lz");
@@ -17177,7 +11126,24 @@ const u32 gObjectEventPic_Arbok[] = INCBIN_COMP("graphics/pokemon/arbok/overworl
 const u32 gObjectEventPic_Arboliva[] = INCBIN_COMP("graphics/pokemon/arboliva/overworld.4bpp");
 const u32 gObjectEventPic_Arcanine[] = INCBIN_COMP("graphics/pokemon/arcanine/overworld.4bpp");
 const u32 gObjectEventPic_ArcanineHisui[] = INCBIN_COMP("graphics/pokemon/arcanine/hisui/overworld.4bpp");
+const u32 gObjectEventPic_ArceusBug[] = INCBIN_COMP("graphics/pokemon/arceus/overworld.4bpp");
+const u32 gObjectEventPic_ArceusDark[] = INCBIN_COMP("graphics/pokemon/arceus/overworld.4bpp");
+const u32 gObjectEventPic_ArceusDragon[] = INCBIN_COMP("graphics/pokemon/arceus/overworld.4bpp");
+const u32 gObjectEventPic_ArceusElectric[] = INCBIN_COMP("graphics/pokemon/arceus/overworld.4bpp");
+const u32 gObjectEventPic_ArceusFairy[] = INCBIN_COMP("graphics/pokemon/arceus/overworld.4bpp");
+const u32 gObjectEventPic_ArceusFighting[] = INCBIN_COMP("graphics/pokemon/arceus/overworld.4bpp");
+const u32 gObjectEventPic_ArceusFire[] = INCBIN_COMP("graphics/pokemon/arceus/overworld.4bpp");
+const u32 gObjectEventPic_ArceusFlying[] = INCBIN_COMP("graphics/pokemon/arceus/overworld.4bpp");
+const u32 gObjectEventPic_ArceusGhost[] = INCBIN_COMP("graphics/pokemon/arceus/overworld.4bpp");
+const u32 gObjectEventPic_ArceusGrass[] = INCBIN_COMP("graphics/pokemon/arceus/overworld.4bpp");
+const u32 gObjectEventPic_ArceusGround[] = INCBIN_COMP("graphics/pokemon/arceus/overworld.4bpp");
+const u32 gObjectEventPic_ArceusIce[] = INCBIN_COMP("graphics/pokemon/arceus/overworld.4bpp");
 const u32 gObjectEventPic_ArceusNormal[] = INCBIN_COMP("graphics/pokemon/arceus/overworld.4bpp");
+const u32 gObjectEventPic_ArceusPoison[] = INCBIN_COMP("graphics/pokemon/arceus/overworld.4bpp");
+const u32 gObjectEventPic_ArceusPsychic[] = INCBIN_COMP("graphics/pokemon/arceus/overworld.4bpp");
+const u32 gObjectEventPic_ArceusRock[] = INCBIN_COMP("graphics/pokemon/arceus/overworld.4bpp");
+const u32 gObjectEventPic_ArceusSteel[] = INCBIN_COMP("graphics/pokemon/arceus/overworld.4bpp");
+const u32 gObjectEventPic_ArceusWater[] = INCBIN_COMP("graphics/pokemon/arceus/overworld.4bpp");
 const u32 gObjectEventPic_Archaludon[] = INCBIN_COMP("graphics/pokemon/archaludon/overworld.4bpp");
 const u32 gObjectEventPic_Archen[] = INCBIN_COMP("graphics/pokemon/archen/overworld.4bpp");
 const u32 gObjectEventPic_Archeops[] = INCBIN_COMP("graphics/pokemon/archeops/overworld.4bpp");
@@ -17504,6 +11470,7 @@ const u32 gObjectEventPic_Finneon[] = INCBIN_COMP("graphics/pokemon/finneon/over
 const u32 gObjectEventPic_FinneonF[] = INCBIN_COMP("graphics/pokemon/finneon/overworldf.4bpp");
 const u32 gObjectEventPic_Flaaffy[] = INCBIN_COMP("graphics/pokemon/flaaffy/overworld.4bpp");
 const u32 gObjectEventPic_FlabebeBlue[] = INCBIN_COMP("graphics/pokemon/flabebe/blue/overworld.4bpp");
+const u32 gObjectEventPic_FlabebeOrange[] = INCBIN_COMP("graphics/pokemon/flabebe/yellow/overworld.4bpp");
 const u32 gObjectEventPic_FlabebeRed[] = INCBIN_COMP("graphics/pokemon/flabebe/overworld.4bpp");
 const u32 gObjectEventPic_FlabebeWhite[] = INCBIN_COMP("graphics/pokemon/flabebe/white/overworld.4bpp");
 const u32 gObjectEventPic_FlabebeYellow[] = INCBIN_COMP("graphics/pokemon/flabebe/yellow/overworld.4bpp");
@@ -17515,11 +11482,17 @@ const u32 gObjectEventPic_Fletchling[] = INCBIN_COMP("graphics/pokemon/fletchlin
 const u32 gObjectEventPic_Flittle[] = INCBIN_COMP("graphics/pokemon/flittle/overworld.4bpp");
 const u32 gObjectEventPic_Floatzel[] = INCBIN_COMP("graphics/pokemon/floatzel/overworld.4bpp");
 const u32 gObjectEventPic_FloatzelF[] = INCBIN_COMP("graphics/pokemon/floatzel/overworldf.4bpp");
+const u32 gObjectEventPic_FloetteBlue[] = INCBIN_COMP("graphics/pokemon/floette/overworld.4bpp");
 const u32 gObjectEventPic_FloetteEternal[] = INCBIN_COMP("graphics/pokemon/floette/eternal/overworld.4bpp");
+const u32 gObjectEventPic_FloetteOrange[] = INCBIN_COMP("graphics/pokemon/floette/overworld.4bpp");
 const u32 gObjectEventPic_FloetteRed[] = INCBIN_COMP("graphics/pokemon/floette/overworld.4bpp");
 const u32 gObjectEventPic_FloetteWhite[] = INCBIN_COMP("graphics/pokemon/floette/white/overworld.4bpp");
+const u32 gObjectEventPic_FloetteYellow[] = INCBIN_COMP("graphics/pokemon/floette/overworld.4bpp");
 const u32 gObjectEventPic_Floragato[] = INCBIN_COMP("graphics/pokemon/floragato/overworld.4bpp");
+const u32 gObjectEventPic_FlorgesBlue[] = INCBIN_COMP("graphics/pokemon/florges/overworld.4bpp");
+const u32 gObjectEventPic_FlorgesOrange[] = INCBIN_COMP("graphics/pokemon/florges/overworld.4bpp");
 const u32 gObjectEventPic_FlorgesRed[] = INCBIN_COMP("graphics/pokemon/florges/overworld.4bpp");
+const u32 gObjectEventPic_FlorgesWhite[] = INCBIN_COMP("graphics/pokemon/florges/overworld.4bpp");
 const u32 gObjectEventPic_FlorgesYellow[] = INCBIN_COMP("graphics/pokemon/florges/yellow/overworld.4bpp");
 const u32 gObjectEventPic_FlutterMane[] = INCBIN_COMP("graphics/pokemon/flutter_mane/overworld.4bpp");
 const u32 gObjectEventPic_Flygon[] = INCBIN_COMP("graphics/pokemon/flygon/overworld.4bpp");
@@ -17763,6 +11736,7 @@ const u32 gObjectEventPic_Larvitar[] = INCBIN_COMP("graphics/pokemon/larvitar/ov
 const u32 gObjectEventPic_Latias[] = INCBIN_COMP("graphics/pokemon/latias/overworld.4bpp");
 const u32 gObjectEventPic_LatiasMega[] = INCBIN_COMP("graphics/pokemon/latias/mega/overworld.4bpp");
 const u32 gObjectEventPic_Latios[] = INCBIN_COMP("graphics/pokemon/latios/overworld.4bpp");
+const u32 gObjectEventPic_LatiosMega[] = INCBIN_COMP("graphics/pokemon/latias/mega/overworld.4bpp");
 const u32 gObjectEventPic_Leafeon[] = INCBIN_COMP("graphics/pokemon/leafeon/overworld.4bpp");
 const u32 gObjectEventPic_Leavanny[] = INCBIN_COMP("graphics/pokemon/leavanny/overworld.4bpp");
 const u32 gObjectEventPic_Lechonk[] = INCBIN_COMP("graphics/pokemon/lechonk/overworld.4bpp");
@@ -17944,9 +11918,13 @@ const u32 gObjectEventPic_Octillery[] = INCBIN_COMP("graphics/pokemon/octillery/
 const u32 gObjectEventPic_OctilleryF[] = INCBIN_COMP("graphics/pokemon/octillery/overworldf.4bpp");
 const u32 gObjectEventPic_Oddish[] = INCBIN_COMP("graphics/pokemon/oddish/overworld.4bpp");
 const u32 gObjectEventPic_OgerponCornerstone[] = INCBIN_COMP("graphics/pokemon/ogerpon/cornerstone/overworld.4bpp");
+const u32 gObjectEventPic_OgerponCornerstoneTera[] = INCBIN_COMP("graphics/pokemon/ogerpon/cornerstone/overworld.4bpp");
 const u32 gObjectEventPic_OgerponHearthflame[] = INCBIN_COMP("graphics/pokemon/ogerpon/hearthflame/overworld.4bpp");
+const u32 gObjectEventPic_OgerponHearthflameTera[] = INCBIN_COMP("graphics/pokemon/ogerpon/hearthflame/overworld.4bpp");
 const u32 gObjectEventPic_OgerponTeal[] = INCBIN_COMP("graphics/pokemon/ogerpon/overworld.4bpp");
+const u32 gObjectEventPic_OgerponTealTera[] = INCBIN_COMP("graphics/pokemon/ogerpon/overworld.4bpp");
 const u32 gObjectEventPic_OgerponWellspring[] = INCBIN_COMP("graphics/pokemon/ogerpon/wellspring/overworld.4bpp");
+const u32 gObjectEventPic_OgerponWellspringTera[] = INCBIN_COMP("graphics/pokemon/ogerpon/wellspring/overworld.4bpp");
 const u32 gObjectEventPic_OinkologneF[] = INCBIN_COMP("graphics/pokemon/oinkologne/f/overworld.4bpp");
 const u32 gObjectEventPic_OinkologneM[] = INCBIN_COMP("graphics/pokemon/oinkologne/overworld.4bpp");
 const u32 gObjectEventPic_Okidogi[] = INCBIN_COMP("graphics/pokemon/okidogi/overworld.4bpp");
@@ -18245,7 +12223,10 @@ const u32 gObjectEventPic_Spiritomb[] = INCBIN_COMP("graphics/pokemon/spiritomb/
 const u32 gObjectEventPic_Spoink[] = INCBIN_COMP("graphics/pokemon/spoink/overworld.4bpp");
 const u32 gObjectEventPic_Sprigatito[] = INCBIN_COMP("graphics/pokemon/sprigatito/overworld.4bpp");
 const u32 gObjectEventPic_Spritzee[] = INCBIN_COMP("graphics/pokemon/spritzee/overworld.4bpp");
+const u32 gObjectEventPic_SquawkabillyBlue[] = INCBIN_COMP("graphics/pokemon/squawkabilly/overworld.4bpp");
 const u32 gObjectEventPic_SquawkabillyGreen[] = INCBIN_COMP("graphics/pokemon/squawkabilly/overworld.4bpp");
+const u32 gObjectEventPic_SquawkabillyWhite[] = INCBIN_COMP("graphics/pokemon/squawkabilly/overworld.4bpp");
+const u32 gObjectEventPic_SquawkabillyYellow[] = INCBIN_COMP("graphics/pokemon/squawkabilly/overworld.4bpp");
 const u32 gObjectEventPic_Squirtle[] = INCBIN_COMP("graphics/pokemon/squirtle/overworld.4bpp");
 const u32 gObjectEventPic_Stakataka[] = INCBIN_COMP("graphics/pokemon/stakataka/overworld.4bpp");
 const u32 gObjectEventPic_Stantler[] = INCBIN_COMP("graphics/pokemon/stantler/overworld.4bpp");
@@ -18525,3 +12506,5 @@ const u32 gObjectEventPic_Zweilous[] = INCBIN_COMP("graphics/pokemon/zweilous/ov
 const u32 gObjectEventPic_Zygarde10[] = INCBIN_COMP("graphics/pokemon/zygarde/10_percent/overworld.4bpp");
 const u32 gObjectEventPic_Zygarde50[] = INCBIN_COMP("graphics/pokemon/zygarde/overworld.4bpp");
 const u32 gObjectEventPic_ZygardeComplete[] = INCBIN_COMP("graphics/pokemon/zygarde/complete/overworld.4bpp");
+const u32 gTrainerFrontPic_Giratina[] = INCBIN_U32("graphics/pokemon/giratina/anim_front.4bpp.lz");
+const u32 gTrainerFrontPic_Vespiquen[] = INCBIN_U32("graphics/pokemon/vespiquen/anim_front.4bpp.lz");
