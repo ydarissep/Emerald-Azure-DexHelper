@@ -1946,6 +1946,15 @@ const struct LevelUpMove *const gLevelUpLearnsets[NUM_SPECIES] =
     [SPECIES_STARMIE_LL] = sStarmieLlLevelUpLearnset,
     [SPECIES_TROPIUS_AZ] = sTropiusAzLevelUpLearnset,
     [SPECIES_MOLLUX] = sMolluxLevelUpLearnset,
+    [SPECIES_CARIBOLT] = sCariboltLevelUpLearnset,
+    [SPECIES_COLOSSOIL] = sColossoilLevelUpLearnset,
+    [SPECIES_CRUCIBELLE] = sCrucibelleLevelUpLearnset,
+    [SPECIES_CRUCIBELLE_MEGA] = sCrucibelleLevelUpLearnset,
+    [SPECIES_CHUGGON] = sChuggonLevelUpLearnset,
+    [SPECIES_DRAGGALONG] = sDraggalongLevelUpLearnset,
+    [SPECIES_CHUGGALONG] = sChuggalongLevelUpLearnset,
+    [SPECIES_TROPIUS_LL] = sTropiusLlLevelUpLearnset,
+    [SPECIES_ORTHWORM_AZ] = sOrthwormAzLevelUpLearnset,
 };
 
 #endif

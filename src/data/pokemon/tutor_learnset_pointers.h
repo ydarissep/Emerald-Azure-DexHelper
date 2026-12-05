@@ -1946,6 +1946,15 @@ const u16 *const gTutorLearnsets[NUM_SPECIES] =
     [SPECIES_STARMIE_LL] = sStarmieLLTutorLearnset,
     [SPECIES_TROPIUS_AZ] = sTropiusAZTutorLearnset,
     [SPECIES_MOLLUX] = sMolluxTutorLearnset,
+    [SPECIES_CARIBOLT] = sCariboltTutorLearnset,
+    [SPECIES_COLOSSOIL] = sColossoilTutorLearnset,
+    [SPECIES_CRUCIBELLE] = sCrucibelleTutorLearnset,
+    [SPECIES_CRUCIBELLE_MEGA] = sCrucibelleMegaTutorLearnset,
+    [SPECIES_CHUGGON] = sChuggonTutorLearnset,
+    [SPECIES_DRAGGALONG] = sDraggalongTutorLearnset,
+    [SPECIES_CHUGGALONG] = sChuggalongTutorLearnset,
+    [SPECIES_TROPIUS_LL] = sTropiusLLTutorLearnset,
+    [SPECIES_ORTHWORM_AZ] = sOrthwormAZTutorLearnset,
 };
 
 #endif

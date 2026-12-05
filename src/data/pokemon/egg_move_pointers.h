@@ -1946,6 +1946,15 @@ const u16 *const gEggMoves[NUM_SPECIES] =
     [SPECIES_STARMIE_LL] = sNoneEggMoveLearnset,
     [SPECIES_TROPIUS_AZ] = sTropiusAzEggMoveLearnset,
     [SPECIES_MOLLUX] = sMolluxEggMoveLearnset,
+    [SPECIES_CARIBOLT] = sCariboltEggMoveLearnset,
+    [SPECIES_COLOSSOIL] = sColossoilEggMoveLearnset,
+    [SPECIES_CRUCIBELLE] = sCrucibelleEggMoveLearnset,
+    [SPECIES_CRUCIBELLE_MEGA] = sCrucibelleEggMoveLearnset,
+    [SPECIES_CHUGGON] = sChuggonEggMoveLearnset,
+    [SPECIES_DRAGGALONG] = sDraggalongEggMoveLearnset,
+    [SPECIES_CHUGGALONG] = sChuggalongEggMoveLearnset,
+    [SPECIES_TROPIUS_LL] = sTropiusLlEggMoveLearnset,
+    [SPECIES_ORTHWORM_AZ] = sOrthwormAzEggMoveLearnset,
 };
 
 #endif

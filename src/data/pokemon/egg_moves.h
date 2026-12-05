@@ -1411,6 +1411,19 @@ static const u16 sCapsakidEggMoveLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
+static const u16 sCariboltEggMoveLearnset[] = {
+    MOVE_DOUBLE_EDGE,
+    MOVE_DOUBLE_KICK,
+    MOVE_ENDEAVOR,
+    MOVE_NATURAL_GIFT,
+    MOVE_POWER_WHIP,
+    MOVE_PRESENT,
+    MOVE_RAPID_SPIN,
+    MOVE_SPOTLIGHT,
+    MOVE_UPROAR,
+    MOVE_UNAVAILABLE,
+};
+
 static const u16 sCarkolEggMoveLearnset[] = {
     MOVE_EXPLOSION,
     MOVE_MUD_SLAP,
@@ -1843,6 +1856,26 @@ static const u16 sChinglingEggMoveLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
+static const u16 sChuggalongEggMoveLearnset[] = {
+    MOVE_DESTINY_BOND,
+    MOVE_DRAGON_RUSH,
+    MOVE_ENTRAINMENT,
+    MOVE_HEAL_BELL,
+    MOVE_LAST_RESORT,
+    MOVE_NOBLE_ROAR,
+    MOVE_UNAVAILABLE,
+};
+
+static const u16 sChuggonEggMoveLearnset[] = {
+    MOVE_DESTINY_BOND,
+    MOVE_DRAGON_RUSH,
+    MOVE_ENTRAINMENT,
+    MOVE_HEAL_BELL,
+    MOVE_LAST_RESORT,
+    MOVE_NOBLE_ROAR,
+    MOVE_UNAVAILABLE,
+};
+
 static const u16 sCinccinoAZEggMoveLearnset[] = {
     MOVE_DREAM_EATER,
     MOVE_FAKE_TEARS,
@@ -2028,6 +2061,25 @@ static const u16 sCofagrigusEggMoveLearnset[] = {
     MOVE_ALLY_SWITCH,
     MOVE_TOXIC_SPIKES,
     MOVE_CRAFTY_SHIELD,
+    MOVE_UNAVAILABLE,
+};
+
+static const u16 sColossoilEggMoveLearnset[] = {
+    MOVE_AQUA_TAIL,
+    MOVE_BLOCK,
+    MOVE_CHIP_AWAY,
+    MOVE_DOUBLE_EDGE,
+    MOVE_ENCORE,
+    MOVE_FAKE_OUT,
+    MOVE_FIRE_FANG,
+    MOVE_FISSURE,
+    MOVE_FLAIL,
+    MOVE_SAND_TOMB,
+    MOVE_SCREECH,
+    MOVE_SUCKER_PUNCH,
+    MOVE_SUPERPOWER,
+    MOVE_THUNDER_FANG,
+    MOVE_WIDE_GUARD,
     MOVE_UNAVAILABLE,
 };
 
@@ -2319,6 +2371,17 @@ static const u16 sCroconawEggMoveLearnset[] = {
     MOVE_BLOCK,
     MOVE_WATER_PULSE,
     MOVE_FLATTER,
+    MOVE_UNAVAILABLE,
+};
+
+static const u16 sCrucibelleEggMoveLearnset[] = {
+    MOVE_BLOCK,
+    MOVE_COIL,
+    MOVE_DEFENSE_CURL,
+    MOVE_KNOCK_OFF,
+    MOVE_ROCK_POLISH,
+    MOVE_ROLLOUT,
+    MOVE_WOOD_HAMMER,
     MOVE_UNAVAILABLE,
 };
 
@@ -2842,6 +2905,16 @@ static const u16 sDragapultEggMoveLearnset[] = {
     MOVE_DISABLE,
     MOVE_DRAGON_TAIL,
     MOVE_SUCKER_PUNCH,
+    MOVE_UNAVAILABLE,
+};
+
+static const u16 sDraggalongEggMoveLearnset[] = {
+    MOVE_DESTINY_BOND,
+    MOVE_DRAGON_RUSH,
+    MOVE_ENTRAINMENT,
+    MOVE_HEAL_BELL,
+    MOVE_LAST_RESORT,
+    MOVE_NOBLE_ROAR,
     MOVE_UNAVAILABLE,
 };
 
@@ -8587,6 +8660,17 @@ static const u16 sOricorioEggMoveLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
+static const u16 sOrthwormAzEggMoveLearnset[] = {
+    MOVE_YAWN,
+    MOVE_SANDSTORM,
+    MOVE_RAIN_DANCE,
+    MOVE_AQUA_RING,
+    MOVE_WHIRLPOOL,
+    MOVE_DETECT,
+    MOVE_COUNTER,
+    MOVE_UNAVAILABLE,
+};
+
 static const u16 sOrthwormEggMoveLearnset[] = {
     MOVE_COIL,
     MOVE_CURSE,
@@ -13090,6 +13174,14 @@ static const u16 sTropiusEggMoveLearnset[] = {
     MOVE_BULLET_SEED,
     MOVE_NATURAL_GIFT,
     MOVE_DRAGON_HAMMER,
+    MOVE_UNAVAILABLE,
+};
+
+static const u16 sTropiusLlEggMoveLearnset[] = {
+    MOVE_YAWN,
+    MOVE_AURA_SPHERE,
+    MOVE_VENOSHOCK,
+    MOVE_FLAME_GUARD,
     MOVE_UNAVAILABLE,
 };
 

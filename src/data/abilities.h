@@ -3190,7 +3190,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     },
     [ABILITY_SIZZLING_SLEEP] = {
         .name = _("Sizzling Sleep"),
-        .description = COMPOUND_STRING("Burns sleeping foes; Fire\nhits them harder."),
+        .description = COMPOUND_STRING("Hurts statused foes. Fire\nhits them harder."),
         .aiRating = 8,
     },
     [ABILITY_TORCHSONG] = {
@@ -3439,6 +3439,22 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_BLACKOUT] = {
         .name = _("Blackout"),
         .description = COMPOUND_STRING("Dark/Electric hits ignore\nfoes' raised defenses."),
+        .aiRating = 7,
+    },
+    [ABILITY_REBOUND] = {
+        .name = _("Rebound"),
+        .description = COMPOUND_STRING("Reflects status moves\non switching in."),
+        .aiRating = 6,
+        .breakable = TRUE,
+    },
+    [ABILITY_GULP] = {
+        .name = _("Gulp"),
+        .description = COMPOUND_STRING("Gulps an item on debut.\nBites hit 20% harder."),
+        .aiRating = 8,
+    },
+    [ABILITY_BROILER_PRESSURE] = {
+        .name = _("Broiler Pressure"),
+        .description = COMPOUND_STRING("Pay HP to boost the next\nsound attack by 50%."),
         .aiRating = 7,
     },
     [ABILITY_ELECTRIC_GLARE] = {
