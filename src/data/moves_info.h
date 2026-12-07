@@ -21430,6 +21430,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .argument = { .absorbPercentage = 50 },
         .makesContact = TRUE,
         .healingMove = TRUE,
+        .bitingMove = TRUE,
         .battleAnimScript = gBattleAnimMove_LeechFang,
     },
 
@@ -23131,7 +23132,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
             "A vicious bite that causes\n"
             "the foe to bleed."),
         .effect = EFFECT_HIT,
-        .power = 20,
+        .power = 35,
         .type = TYPE_DARK,
         .accuracy = 100,
         .pp = 15,
@@ -23498,8 +23499,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Stone Shroud"),
         .description = COMPOUND_STRING(
-            "Gains +2 Def and\n"
-            "creates substitute."),
+            "Spends half max HP for\n"
+            "a decoy and +2 Def."),
         .effect = EFFECT_SUBSTITUTE,
         .power = 0,
         .type = TYPE_ROCK,
@@ -23511,7 +23512,6 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .additionalEffects = ADDITIONAL_EFFECTS({
             .moveEffect = MOVE_EFFECT_DEF_PLUS_2,
             .self = TRUE,
-            .chance = 100,
         }),
         .snatchAffected = TRUE,
         .battleAnimScript = gBattleAnimMove_StoneShroud,
@@ -25604,6 +25604,139 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .target = MOVE_TARGET_SELECTED, .category = DAMAGE_CATEGORY_SPECIAL,
         .battleAnimScript = gBattleAnimMove_FlutterBlast,
     },
+    [MOVE_SEDUCTION] =
+    {
+        .name = COMPOUND_STRING("Seduction"),
+        .description = COMPOUND_STRING("Attracts any gender.\nDarkrai-AZ is more accurate."),
+        .effect = EFFECT_ATTRACT,
+        .power = 0,
+        .type = TYPE_FAIRY,
+        .accuracy = 50,
+        .pp = 5,
+        .target = MOVE_TARGET_SELECTED,
+        .category = DAMAGE_CATEGORY_STATUS,
+        .magicCoatAffected = TRUE,
+        .battleAnimScript = gBattleAnimMove_Seduction,
+    },
+
+    [MOVE_SIRENS_EMBRACE] =
+    {
+        .name = COMPOUND_STRING("Siren's Embrace"),
+        .description = COMPOUND_STRING("Drains half the damage if\nthe target is infatuated."),
+        .effect = EFFECT_ABSORB,
+        .power = 90,
+        .type = TYPE_FAIRY,
+        .accuracy = 100,
+        .pp = 10,
+        .target = MOVE_TARGET_SELECTED,
+        .category = DAMAGE_CATEGORY_PHYSICAL,
+        .makesContact = TRUE,
+        .argument = { .absorbPercentage = 50 },
+        .battleAnimScript = gBattleAnimMove_SirensEmbrace,
+    },
+
+    [MOVE_DREAMTIDE] =
+    {
+        .name = COMPOUND_STRING("Dreamtide"),
+        .description = COMPOUND_STRING("Doubles power on sleeping\ntargets and wakes them."),
+        .effect = EFFECT_DOUBLE_POWER_ON_ARG_STATUS,
+        .power = 80,
+        .type = TYPE_WATER,
+        .accuracy = 100,
+        .pp = 10,
+        .target = MOVE_TARGET_SELECTED,
+        .category = DAMAGE_CATEGORY_PHYSICAL,
+        .argument = { .status = STATUS1_SLEEP },
+        .additionalEffects = ADDITIONAL_EFFECTS({ .moveEffect = MOVE_EFFECT_REMOVE_STATUS }),
+        .battleAnimScript = gBattleAnimMove_Dreamtide,
+    },
+
+    [MOVE_SIRENS_SERENADE] =
+    {
+        .name = COMPOUND_STRING("Siren's Serenade"),
+        .description = COMPOUND_STRING("A song that lulls everyone\nbut the user to sleep."),
+        .effect = EFFECT_NON_VOLATILE_STATUS,
+        .power = 0,
+        .type = TYPE_FAIRY,
+        .accuracy = 65,
+        .pp = 10,
+        .target = MOVE_TARGET_FOES_AND_ALLY,
+        .category = DAMAGE_CATEGORY_STATUS,
+        .argument = { .nonVolatileStatus = MOVE_EFFECT_SLEEP },
+        .soundMove = TRUE,
+        .magicCoatAffected = TRUE,
+        .battleAnimScript = gBattleAnimMove_SirensSerenade,
+    },
+
+    [MOVE_SHADOW_HEALING] =
+    {
+        .name = COMPOUND_STRING("Shadow Healing"),
+        .description = COMPOUND_STRING(
+            "Heals 1/5 of the user's\n"
+            "and foe's max HP combined."),
+        .effect = EFFECT_RESTORE_HP,
+        .type = TYPE_DARK,
+        .accuracy = 0,
+        .pp = 2,
+        .target = MOVE_TARGET_USER,
+        .category = DAMAGE_CATEGORY_STATUS,
+        .ignoresProtect = TRUE,
+        .mirrorMoveBanned = TRUE,
+        .healingMove = TRUE,
+        .snatchAffected = TRUE,
+        .battleAnimScript = gBattleAnimMove_ShadowHealing,
+    },
+    [MOVE_WATER_BOLT] =
+    {
+        .name = COMPOUND_STRING("Water Bolt"),
+        .description = COMPOUND_STRING(
+            "A bolt of water that may\n"
+            "turn the foe Water-type."),
+        .effect = EFFECT_HIT,
+        .power = 70,
+        .type = TYPE_WATER,
+        .accuracy = 100,
+        .pp = 10,
+        .target = MOVE_TARGET_SELECTED,
+        .category = DAMAGE_CATEGORY_SPECIAL,
+        .additionalEffects = ADDITIONAL_EFFECTS({
+            .moveEffect = MOVE_EFFECT_SOAK_TARGET,
+            .chance = 5,
+        }),
+        .battleAnimScript = gBattleAnimMove_WaterBolt,
+    },
+    [MOVE_MUD_CHOMP] =
+    {
+        .name = COMPOUND_STRING("Mud Chomp"),
+        .description = COMPOUND_STRING("A bite that hits 50%\nharder in a sandstorm."),
+        .effect = EFFECT_HIT,
+        .power = 80,
+        .type = TYPE_GROUND,
+        .accuracy = 100,
+        .pp = 10,
+        .target = MOVE_TARGET_SELECTED,
+        .category = DAMAGE_CATEGORY_PHYSICAL,
+        .makesContact = TRUE,
+        .bitingMove = TRUE,
+        .battleAnimScript = gBattleAnimMove_MudChomp,
+    },
+
+    [MOVE_DROWNING_DEPTHS] =
+    {
+        .name = COMPOUND_STRING("Drowning Depths"),
+        .description = COMPOUND_STRING("A crushing dive that drops\nthe user's Defense and Sp. Def."),
+        .effect = EFFECT_HIT,
+        .power = 120,
+        .type = TYPE_WATER,
+        .accuracy = 90,
+        .pp = 10,
+        .target = MOVE_TARGET_SELECTED,
+        .category = DAMAGE_CATEGORY_PHYSICAL,
+        .makesContact = TRUE,
+        .additionalEffects = ADDITIONAL_EFFECTS({ .moveEffect = MOVE_EFFECT_DEF_SPDEF_DOWN, .self = TRUE }),
+        .battleAnimScript = gBattleAnimMove_DrowningDepths,
+    },
+
     [MOVE_FIRE_STAMPEDE] = {
         .name = COMPOUND_STRING("Fire Stampede"),
         .description = COMPOUND_STRING("Hits 2-6 times. May make\nthe foe flinch once."),

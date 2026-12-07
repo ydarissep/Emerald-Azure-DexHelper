@@ -739,6 +739,8 @@ static const u16 sKangaskhanFormSpeciesIdTable[] = {
 
 static const u16 sTropiusFormSpeciesIdTable[] = { SPECIES_TROPIUS, SPECIES_TROPIUS_AZ, SPECIES_TROPIUS_LL, FORM_SPECIES_END };
 static const u16 sOrthwormFormSpeciesIdTable[] = { SPECIES_ORTHWORM, SPECIES_ORTHWORM_AZ, FORM_SPECIES_END };
+static const u16 sDarkraiFormSpeciesIdTable[] = { SPECIES_DARKRAI, SPECIES_DARKRAI_AZ, FORM_SPECIES_END };
+static const u16 sKecleonFormSpeciesIdTable[] = { SPECIES_KECLEON, SPECIES_KECLEON_AZ, FORM_SPECIES_END };
 
 #if P_FAMILY_STARYU
 static const u16 sStaryuFormSpeciesIdTable[] = {

@@ -1666,7 +1666,7 @@ const struct LevelUpMove *const gLevelUpLearnsets[NUM_SPECIES] =
     [SPECIES_CHANDELURE_AZ] = sVariantBuffs62LevelUpLearnset,
     [SPECIES_CHANDELURE_AZ_MEGA] = sChandelureAZLevelUpLearnset,
     [SPECIES_SEEL_AZ] = sVariantBuffs88LevelUpLearnset,
-    [SPECIES_DEWGONG_AZ] = sVariantBuffs88LevelUpLearnset,
+    [SPECIES_DEWGONG_AZ] = sDewgongAZLevelUpLearnset,
     [SPECIES_CARVANHA_AZ] = sVariantBuffs55LevelUpLearnset,
     [SPECIES_SHARPEDO_AZ] = sVariantBuffs55LevelUpLearnset,
     [SPECIES_SHARPEDO_AZ_MEGA] = sSharpedoAZLevelUpLearnset,
@@ -1797,7 +1797,7 @@ const struct LevelUpMove *const gLevelUpLearnsets[NUM_SPECIES] =
     [SPECIES_SERPERIOR_AZ] = sSerperiorAZLevelUpLearnset,
     [SPECIES_TOTODILE_AZ] = sVariantBuffs79LevelUpLearnset,
     [SPECIES_CROCONAW_AZ] = sVariantBuffs79LevelUpLearnset,
-    [SPECIES_FERALIGATR_AZ] = sVariantBuffs79LevelUpLearnset,
+    [SPECIES_FERALIGATR_AZ] = sFeraligatrAZLevelUpLearnset,
     [SPECIES_ARIADOS_MEGA] = sAriadosMegaLevelUpLearnset,
     [SPECIES_LANTURN_MEGA] = sLanturnMegaLevelUpLearnset,
     [SPECIES_MAGCARGO_MEGA] = sMagcargoLevelUpLearnset,
@@ -1899,7 +1899,7 @@ const struct LevelUpMove *const gLevelUpLearnsets[NUM_SPECIES] =
     [SPECIES_PINECO_AZ] = sPinecoAzLevelUpLearnset,
     [SPECIES_FORRETRESS_AZ] = sPinecoAzLevelUpLearnset,
     [SPECIES_SENTRET_AZ] = sSentretAzLevelUpLearnset,
-    [SPECIES_FURRET_AZ] = sSentretAzLevelUpLearnset,
+    [SPECIES_FURRET_AZ] = sFurretAzLevelUpLearnset,
     [SPECIES_LUNATONE_LL] = sLunatoneLlLevelUpLearnset,
     [SPECIES_GLIBURN] = sGliburnLevelUpLearnset,
     [SPECIES_MEDITITE_AZ] = sMedititeAzLevelUpLearnset,
@@ -1955,6 +1955,8 @@ const struct LevelUpMove *const gLevelUpLearnsets[NUM_SPECIES] =
     [SPECIES_CHUGGALONG] = sChuggalongLevelUpLearnset,
     [SPECIES_TROPIUS_LL] = sTropiusLlLevelUpLearnset,
     [SPECIES_ORTHWORM_AZ] = sOrthwormAzLevelUpLearnset,
+    [SPECIES_DARKRAI_AZ] = sDarkraiAzLevelUpLearnset,
+    [SPECIES_KECLEON_AZ] = sKecleonAzLevelUpLearnset,
 };
 
 #endif

@@ -2694,7 +2694,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_EXPLOSIVE] =
     {
         .name = _("Explosive"),
-        .description = COMPOUND_STRING("Hits twice; the second\nhit uses Sp. Atk."),
+        .description = COMPOUND_STRING("Hits twice; the second\nhit uses Attack."),
         .aiRating = 5,
     },
 
@@ -2779,7 +2779,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_LANDMINE] =
     {
         .name = _("Landmine"),
-        .description = COMPOUND_STRING("Contact attackers\nlose HP."),
+        .description = COMPOUND_STRING("Contact costs attackers\n1/6 of their max HP."),
         .aiRating = 4,
     },
 
@@ -3447,6 +3447,36 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .aiRating = 6,
         .breakable = TRUE,
     },
+    [ABILITY_SIRENS_SONG] = {
+        .name = _("Siren's Song"),
+        .description = COMPOUND_STRING("May charm foes of any\nsex after each turn."),
+        .aiRating = 8,
+    },
+    [ABILITY_GHOSTLY_LULL] = {
+        .name = _("Ghostly Lull"),
+        .description = COMPOUND_STRING("Clears status and stat\nchanges once on entry."),
+        .aiRating = 7,
+    },
+    [ABILITY_BLOOM] = {
+        .name = _("Bloom"),
+        .description = COMPOUND_STRING("Rain raises both defenses\nand heals 1/8 HP a turn."),
+        .aiRating = 9,
+    },
+    [ABILITY_CHIA_GROWTH] = {
+        .name = _("Chia Growth"),
+        .description = COMPOUND_STRING("Sun doubles Speed\nand raises Sp. Atk."),
+        .aiRating = 8,
+    },
+    [ABILITY_SNO_ESCAPE] = {
+        .name = _("SnoEscape"),
+        .description = COMPOUND_STRING("Snow/hail traps non-Ice.\nUps Sp. Atk and Sp. Def."),
+        .aiRating = 9,
+    },
+    [ABILITY_SWEET_DREAMS] = {
+        .name = _("Sweet Dreams"),
+        .description = COMPOUND_STRING("Prolongs sleep. Sleepers\ntake double damage."),
+        .aiRating = 9,
+    },
     [ABILITY_GULP] = {
         .name = _("Gulp"),
         .description = COMPOUND_STRING("Gulps an item on debut.\nBites hit 20% harder."),
@@ -3466,6 +3496,21 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .name = _("Flowery Wind"),
         .description = COMPOUND_STRING("Tailwind speeds up\nflower moves."),
         .aiRating = 7,
+    },
+    [ABILITY_SHADOW_MAGE] = {
+        .name = _("Shadow Mage"),
+        .description = COMPOUND_STRING("In darkness, attacks hit\ntwice and cost no PP."),
+        .aiRating = 9,
+    },
+    [ABILITY_LIZARDRY] = {
+        .name = _("Lizardry"),
+        .description = COMPOUND_STRING("Remaining PP boosts\nthe power of attacks."),
+        .aiRating = 9,
+    },
+    [ABILITY_SPELLCASTER] = {
+        .name = _("Spellcaster"),
+        .description = COMPOUND_STRING("Sets Future Sight on\nits first entry."),
+        .aiRating = 8,
     },
     [ABILITY_SHADOW_REFRACTION] = {
         .name = _("Shadow Refract."),

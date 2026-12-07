@@ -15997,6 +15997,21 @@ static const u16 sKartanaTutorLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
+static const u16 sKecleonAZTutorLearnset[] = {
+    MOVE_DREAM_EATER,
+    MOVE_WONDER_ROOM,
+    MOVE_TELEKINESIS,
+    MOVE_SPEED_SWAP,
+    MOVE_SKILL_SWAP,
+    MOVE_POWER_SWAP,
+    MOVE_GRAVITY,
+    MOVE_TRICK_ROOM,
+    MOVE_MAGIC_COAT,
+    MOVE_DISABLE,
+    MOVE_SNORE,
+    MOVE_UNAVAILABLE,
+};
+
 static const u16 sKecleonTutorLearnset[] = {
     MOVE_MEGA_PUNCH,
     MOVE_MEGA_KICK,

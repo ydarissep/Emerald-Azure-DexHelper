@@ -1955,6 +1955,8 @@ const u16 *const gTeachableLearnsets[NUM_SPECIES] =
     [SPECIES_CHUGGALONG] = sChuggalongTeachableLearnset,
     [SPECIES_TROPIUS_LL] = sTropiusLlTeachableLearnset,
     [SPECIES_ORTHWORM_AZ] = sOrthwormAzTeachableLearnset,
+    [SPECIES_DARKRAI_AZ] = sDarkraiAzTeachableLearnset,
+    [SPECIES_KECLEON_AZ] = sKecleonAzTeachableLearnset,
 };
 
 #endif
