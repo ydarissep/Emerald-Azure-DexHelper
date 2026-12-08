@@ -1957,6 +1957,7 @@ const u16 *const gTutorLearnsets[NUM_SPECIES] =
     [SPECIES_ORTHWORM_AZ] = sOrthwormAZTutorLearnset,
     [SPECIES_DARKRAI_AZ] = sNoneTutorLearnset,
     [SPECIES_KECLEON_AZ] = sKecleonAZTutorLearnset,
+    [SPECIES_NUVOLEON] = sNuvoleonTutorLearnset,
 };
 
 #endif

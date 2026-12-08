@@ -1939,6 +1939,7 @@ const struct CompressedSpriteSheet gMonFrontPicTable[] =
     SPECIES_SPRITE(ORTHWORM_AZ, gMonFrontPic_OrthwormAz),
     SPECIES_SPRITE(DARKRAI_AZ, gMonFrontPic_DarkraiAz),
     SPECIES_SPRITE(KECLEON_AZ, gMonFrontPic_KecleonAz),
+    SPECIES_SPRITE(NUVOLEON, gMonFrontPic_Nuvoleon),
     SPECIES_SPRITE(JIGGLYPUFF_AZ, gMonFrontPic_JigglypuffAz),
     SPECIES_SPRITE(WIGGLYTUFF_AZ, gMonFrontPic_WigglytuffAz),
     SPECIES_SPRITE(FEEBAS_AZ, gMonFrontPic_FeebasAz),

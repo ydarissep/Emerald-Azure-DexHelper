@@ -3507,6 +3507,11 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .description = COMPOUND_STRING("Remaining PP boosts\nthe power of attacks."),
         .aiRating = 9,
     },
+    [ABILITY_WEATHER_TIME] = {
+        .name = _("Weather Time"),
+        .description = COMPOUND_STRING("Starts random weather\non entering battle."),
+        .aiRating = 6,
+    },
     [ABILITY_SPELLCASTER] = {
         .name = _("Spellcaster"),
         .description = COMPOUND_STRING("Sets Future Sight on\nits first entry."),

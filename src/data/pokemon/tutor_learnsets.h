@@ -21985,6 +21985,14 @@ static const u16 sNumelTutorLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
+static const u16 sNuvoleonTutorLearnset[] = {
+    MOVE_RAIN_DANCE,
+    MOVE_SOAK,
+    MOVE_AQUA_RING,
+    MOVE_SNORE,
+    MOVE_UNAVAILABLE,
+};
+
 static const u16 sNuzleafTutorLearnset[] = {
     MOVE_SWORDS_DANCE,
     MOVE_MEGA_KICK,

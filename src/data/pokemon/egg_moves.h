@@ -8480,6 +8480,28 @@ static const u16 sNumelEggMoveLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
+static const u16 sNuvoleonEggMoveLearnset[] = {
+    MOVE_PLAY_ROUGH,
+    MOVE_VOLT_TACKLE,
+    MOVE_PSYCHIC_TAIL,
+    MOVE_WISH,
+    MOVE_YAWN,
+    MOVE_CURSE,
+    MOVE_ENDURE,
+    MOVE_FLAIL,
+    MOVE_CHARM,
+    MOVE_TICKLE,
+    MOVE_FAKE_TEARS,
+    MOVE_COVET,
+    MOVE_DETECT,
+    MOVE_NATURAL_GIFT,
+    MOVE_STORED_POWER,
+    MOVE_SYNCHRONOISE,
+    MOVE_CAPTIVATE,
+    MOVE_ACROBATICS,
+    MOVE_UNAVAILABLE,
+};
+
 static const u16 sNuzleafEggMoveLearnset[] = {
     MOVE_LEECH_SEED,
     MOVE_AMNESIA,
