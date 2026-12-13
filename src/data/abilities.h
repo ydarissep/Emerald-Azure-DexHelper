@@ -3074,7 +3074,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_WARM_SCALES] =
     {
         .name = _("Warm Scales"),
-        .description = COMPOUND_STRING("Sun raises both defenses\nonce per battle."),
+        .description = COMPOUND_STRING("Sun raises both defenses\nand heals HP each turn."),
         .aiRating = 7,
     },
 
@@ -3506,6 +3506,16 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .name = _("Lizardry"),
         .description = COMPOUND_STRING("Remaining PP boosts\nthe power of attacks."),
         .aiRating = 9,
+    },
+    [ABILITY_CONDUCTIVITY] = {
+        .name = _("Conductivity"),
+        .description = COMPOUND_STRING("Electric hits Ground and\nhits Steel harder."),
+        .aiRating = 8,
+    },
+    [ABILITY_SURGE_BREAKER] = {
+        .name = _("Surge Breaker"),
+        .description = COMPOUND_STRING("Attacks gain priority\nagainst Steel types."),
+        .aiRating = 8,
     },
     [ABILITY_WEATHER_TIME] = {
         .name = _("Weather Time"),
