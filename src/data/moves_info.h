@@ -25686,6 +25686,24 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .snatchAffected = TRUE,
         .battleAnimScript = gBattleAnimMove_ShadowHealing,
     },
+    [MOVE_CRYSTAL_SPIKES] =
+    {
+        .name = COMPOUND_STRING("Crystal Spikes"),
+        .description = COMPOUND_STRING(
+            "Sharp crystals make foes\n"
+            "bleed. Fairies absorb them."),
+        .effect = EFFECT_CRYSTAL_SPIKES,
+        .power = 0,
+        .type = TYPE_FAIRY,
+        .accuracy = 0,
+        .pp = 5,
+        .target = MOVE_TARGET_OPPONENTS_FIELD,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_STATUS,
+        .magicCoatAffected = TRUE,
+        .battleAnimScript = gBattleAnimMove_CrystalSpikes,
+    },
+
     [MOVE_WATER_BOLT] =
     {
         .name = COMPOUND_STRING("Water Bolt"),

@@ -1958,6 +1958,7 @@ const u16 *const gEggMoves[NUM_SPECIES] =
     [SPECIES_DARKRAI_AZ] = sNoneEggMoveLearnset,
     [SPECIES_KECLEON_AZ] = sNoneEggMoveLearnset,
     [SPECIES_NUVOLEON] = sNuvoleonEggMoveLearnset,
+    [SPECIES_TWINKLETUFF] = sTwinkletuffEggMoveLearnset,
 };
 
 #endif

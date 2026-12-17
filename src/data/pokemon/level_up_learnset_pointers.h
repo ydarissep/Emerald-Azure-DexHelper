@@ -1958,6 +1958,7 @@ const struct LevelUpMove *const gLevelUpLearnsets[NUM_SPECIES] =
     [SPECIES_DARKRAI_AZ] = sDarkraiAzLevelUpLearnset,
     [SPECIES_KECLEON_AZ] = sKecleonAzLevelUpLearnset,
     [SPECIES_NUVOLEON] = sNuvoleonLevelUpLearnset,
+    [SPECIES_TWINKLETUFF] = sTwinkletuffLevelUpLearnset,
 };
 
 #endif

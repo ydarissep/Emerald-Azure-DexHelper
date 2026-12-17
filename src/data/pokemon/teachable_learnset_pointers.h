@@ -1958,6 +1958,7 @@ const u16 *const gTeachableLearnsets[NUM_SPECIES] =
     [SPECIES_DARKRAI_AZ] = sDarkraiAzTeachableLearnset,
     [SPECIES_KECLEON_AZ] = sKecleonAzTeachableLearnset,
     [SPECIES_NUVOLEON] = sNuvoleonTeachableLearnset,
+    [SPECIES_TWINKLETUFF] = sTwinkletuffTeachableLearnset,
 };
 
 #endif

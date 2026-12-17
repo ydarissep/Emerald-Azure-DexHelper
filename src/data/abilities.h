@@ -3512,6 +3512,21 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .description = COMPOUND_STRING("Electric hits Ground and\nhits Steel harder."),
         .aiRating = 8,
     },
+    [ABILITY_CRYSTALINE_SHARDS] = {
+        .name = _("Crystaline Shards"),
+        .description = COMPOUND_STRING("Contact sets spikes.\nWeak to Fighting."),
+        .aiRating = 7,
+    },
+    [ABILITY_RHINESTONE_EYES] = {
+        .name = _("Rhinestone Eyes"),
+        .description = COMPOUND_STRING("Boosts Rock & Fairy.\nMay charm any gender."),
+        .aiRating = 9,
+    },
+    [ABILITY_BEJEWELED] = {
+        .name = _("Bejeweled"),
+        .description = COMPOUND_STRING("Halves damage from\nSteel-type moves."),
+        .aiRating = 7,
+    },
     [ABILITY_SURGE_BREAKER] = {
         .name = _("Surge Breaker"),
         .description = COMPOUND_STRING("Attacks gain priority\nagainst Steel types."),

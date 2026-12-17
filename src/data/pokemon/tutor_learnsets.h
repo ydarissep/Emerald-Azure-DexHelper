@@ -32807,6 +32807,17 @@ static const u16 sTurtwigTutorLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
+static const u16 sTwinkletuffTutorLearnset[] = {
+    MOVE_CRAFTY_SHIELD,
+    MOVE_MAGIC_ROOM,
+    MOVE_POWER_SWAP,
+    MOVE_SKILL_SWAP,
+    MOVE_SPEED_SWAP,
+    MOVE_POWER_TRICK,
+    MOVE_STOMPING_TANTRUM,
+    MOVE_UNAVAILABLE,
+};
+
 static const u16 sTympoleTutorLearnset[] = {
     MOVE_MIMIC,
     MOVE_SUBSTITUTE,
